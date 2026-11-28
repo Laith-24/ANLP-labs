@@ -1,0 +1,386 @@
+{
+  "source_documents": 7,
+  "l2_fragments": 28,
+  "reports": [
+    {
+      "document_id": "6cdbc659-197b-5474-9f1f-6b0c5fb9c34a",
+      "kind": "topic_report",
+      "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:06:00Z",
+      "task_id": "505c3577501f6b2469ae2d49aafd97f4",
+      "current_path": "data/_reports/topics_6cdbc659-197b-5474-9f1f-6b0c5fb9c34a.md",
+      "title": "Corpus topics \u2014 2026-11-28T02:06:00.124674+00:00 \u2014 complete",
+      "content_hash": "5f45d77fdd3617e50d9670be05fc922cf214f821eb1f1d0f20a1495c6afb7146",
+      "period": "2026-11-28T02:06:00.124674+00:00",
+      "status": "complete",
+      "covered": 6,
+      "total": 6,
+      "unread": [],
+      "read_more": "read_report(document_id, offset, length)"
+    },
+    {
+      "document_id": "330f242c-cdce-55a7-8ec8-294a38f7633a",
+      "kind": "topic_report",
+      "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:09:00Z",
+      "task_id": "570c544c6f817ebb6bb44c1eb2e7121f",
+      "current_path": "data/_reports/topics_330f242c-cdce-55a7-8ec8-294a38f7633a.md",
+      "title": "Corpus topics \u2014 2026-11-28T02:09:00.104036+00:00 \u2014 complete",
+      "content_hash": "6eb46eada9add6dcd6fd13bddc1f3f46eb66c5a314196d65e3caccf26145ea9e",
+      "period": "2026-11-28T02:09:00.104036+00:00",
+      "status": "complete",
+      "covered": 7,
+      "total": 7,
+      "unread": [],
+      "read_more": "read_report(document_id, offset, length)"
+    },
+    {
+      "document_id": "df9ba931-957a-5b24-b881-1f522a6dcc17",
+      "kind": "topic_report",
+      "workflow_id": "itmo-lab4-demo-budget-stop",
+      "task_id": "ba569a29d2e515a8096eaf9dbb01f1ef",
+      "current_path": "data/_reports/topics_df9ba931-957a-5b24-b881-1f522a6dcc17.md",
+      "title": "Corpus topics \u2014 2026-11-28T02:11:17.429900+00:00 \u2014 partial",
+      "content_hash": "a2e3ceaac76e2238122e8282b2b958e38a6344173e59b866ca8a745cf8003604",
+      "period": "2026-11-28T02:11:17.429900+00:00",
+      "status": "partial",
+      "covered": 0,
+      "total": 7,
+      "unread": [
+        "431d916c-cbe3-4d3f-9f85-0a0388958093",
+        "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+        "96981814-58f5-464a-b12a-70c9048e24e1",
+        "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+        "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+        "f2264103-21fc-4545-b24f-0c4c47e5fcd7"
+      ],
+      "read_more": "read_report(document_id, offset, length)"
+    },
+    {
+      "document_id": "22b4640d-9ca9-5431-b482-b84538764ebb",
+      "kind": "topic_report",
+      "workflow_id": "itmo-lab4-demo-merged-run-2026-11-28T02:14:00Z",
+      "task_id": "a3e2318b93c9657bc21491fa1a4936d5",
+      "current_path": "data/_reports/topics_22b4640d-9ca9-5431-b482-b84538764ebb.md",
+      "title": "Corpus topics \u2014 2026-11-28T02:14:00.120404+00:00 \u2014 complete",
+      "content_hash": "a6ec3360639b50dcebde6b4cb79ca9a2d495541c8155309b422e6378569599c8",
+      "period": "2026-11-28T02:14:00.120404+00:00",
+      "status": "complete",
+      "covered": 7,
+      "total": 7,
+      "unread": [],
+      "read_more": "read_report(document_id, offset, length)"
+    }
+  ],
+  "tasks": [
+    {
+      "workflow_id": "itmo-lab4-demo-budget-stop",
+      "task_id": "ba569a29d2e515a8096eaf9dbb01f1ef",
+      "kind": "topics",
+      "status": "budget_limited",
+      "usage": {
+        "tokens": 0,
+        "steps": 0,
+        "tools": 0,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 0,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 0,
+      "reason": "LLM token or step budget cannot fit the next call (including parent budget)",
+      "frozen_documents": 7,
+      "l1_examined": 0,
+      "assessed": 0
+    },
+    {
+      "workflow_id": "itmo-lab4-demo-merged-run-2026-11-28T02:14:00Z",
+      "task_id": "a3e2318b93c9657bc21491fa1a4936d5",
+      "kind": "topics",
+      "status": "completed",
+      "usage": {
+        "tokens": 172921,
+        "steps": 38,
+        "tools": 29,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 29993,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 4,
+      "reason": "Every frozen L1 assessed and merged into source-backed topics",
+      "frozen_documents": 7,
+      "l1_examined": 7,
+      "assessed": 7
+    },
+    {
+      "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:06:00Z",
+      "task_id": "505c3577501f6b2469ae2d49aafd97f4",
+      "kind": "topics",
+      "status": "completed",
+      "usage": {
+        "tokens": 137929,
+        "steps": 32,
+        "tools": 25,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 24270,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 3,
+      "reason": "Every frozen L1 assessed and merged into source-backed topics",
+      "frozen_documents": 6,
+      "l1_examined": 6,
+      "assessed": 6
+    },
+    {
+      "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:09:00Z",
+      "task_id": "570c544c6f817ebb6bb44c1eb2e7121f",
+      "kind": "topics",
+      "status": "completed",
+      "usage": {
+        "tokens": 169348,
+        "steps": 37,
+        "tools": 29,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 28433,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 4,
+      "reason": "Every frozen L1 assessed and merged into source-backed topics",
+      "frozen_documents": 7,
+      "l1_examined": 7,
+      "assessed": 7
+    },
+    {
+      "workflow_id": "lab4-ingest-19c55d965f5ca0c137c1f1cadef0d46549512233e8a98bc14df176b4b8c5dc3f",
+      "task_id": "bf708cb034cd5ad00533317f8f892a8a",
+      "kind": "ingest",
+      "status": "completed",
+      "usage": {
+        "tokens": 38753,
+        "steps": 21,
+        "tools": 27,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 10457,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 1,
+      "reason": "All allowed incoming documents have complete L1/L2 records"
+    },
+    {
+      "workflow_id": "lab4-ingest-4d714031ebe0fc4e46d9a5f24a7dc030fd5e9d9789298ea87989e70a1ae78624",
+      "task_id": "c0b8b314564176b6267c1e4a00ec6c2e",
+      "kind": "ingest",
+      "status": "completed",
+      "usage": {
+        "tokens": 2046,
+        "steps": 2,
+        "tools": 4,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 0,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 0,
+      "reason": "All allowed incoming documents have complete L1/L2 records"
+    },
+    {
+      "workflow_id": "lab4-ingest-7c542498b9714c35d3f706d02eb4da4e3eb65d076e40b996d3d231bc2427a4cd",
+      "task_id": "61f75de0581389351aee34257399dd83",
+      "kind": "ingest",
+      "status": "completed",
+      "usage": {
+        "tokens": 3444,
+        "steps": 3,
+        "tools": 5,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 0,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 0,
+      "reason": "All allowed incoming documents have complete L1/L2 records"
+    },
+    {
+      "workflow_id": "lab4-ingest-a486d6814ae3cc7a36e3865b30ae7be1693e4d069bcacece71b82c7458c0d456",
+      "task_id": "c002522f187beb6ba967c190a709dea7",
+      "kind": "ingest",
+      "status": "completed",
+      "usage": {
+        "tokens": 3452,
+        "steps": 3,
+        "tools": 5,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 0,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 0,
+      "reason": "All allowed incoming documents have complete L1/L2 records"
+    },
+    {
+      "workflow_id": "lab4-ingest-caf09b34a279baa081a61aafb372aa1719716971e7584fa6a87668aa77986195",
+      "task_id": "71116747d5f2051ecc249f974e71385c",
+      "kind": "ingest",
+      "status": "completed",
+      "usage": {
+        "tokens": 3423,
+        "steps": 3,
+        "tools": 5,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 0,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 0,
+      "reason": "All allowed incoming documents have complete L1/L2 records"
+    },
+    {
+      "workflow_id": "lab4-ingest-eab1a5a8112fabb103addacbe95cdb717e860972ca8b04501bb350f1e31333fb",
+      "task_id": "b713d328484800762e60b98850886078",
+      "kind": "ingest",
+      "status": "completed",
+      "usage": {
+        "tokens": 2024,
+        "steps": 2,
+        "tools": 4,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 0,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 0,
+      "reason": "All allowed incoming documents have complete L1/L2 records"
+    },
+    {
+      "workflow_id": "lab4-ingest-f81558fb8fffe6d2ae66f93a656def07e4542ea633a9fc4de8e8a513e6d262a7",
+      "task_id": "daecfb5c9550e5a5fe9a49d9bd84252e",
+      "kind": "ingest",
+      "status": "completed",
+      "usage": {
+        "tokens": 1971,
+        "steps": 2,
+        "tools": 4,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 0,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 0,
+      "reason": "All allowed incoming documents have complete L1/L2 records"
+    }
+  ],
+  "workflow_executions": [
+    {
+      "workflow_id": "itmo-lab4-demo-merged-run-2026-11-28T02:14:00Z",
+      "run_id": "01a21fee-4a9e-7373-a373-10a71c23589f",
+      "status": "COMPLETED",
+      "history": "histories/d949fdd5ea5f170a0733e099.json"
+    },
+    {
+      "workflow_id": "itmo-lab4-demo-budget-stop",
+      "run_id": "01a21feb-cf06-752c-8705-ae3773bff964",
+      "status": "COMPLETED",
+      "history": "histories/2a1a6ba7ace4a4c4680a6ebe.json"
+    },
+    {
+      "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:09:00Z",
+      "run_id": "01a21fe9-b6b1-759e-81e8-11d449a2ad4f",
+      "status": "COMPLETED",
+      "history": "histories/986d7ae82e5cdb9fd614cf3d.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-f81558fb8fffe6d2ae66f93a656def07e4542ea633a9fc4de8e8a513e6d262a7",
+      "run_id": "01a21fe9-1c67-7b0b-9ba2-714cbfb27613",
+      "status": "COMPLETED",
+      "history": "histories/6d209ef0fc1bf48c941b178b.json"
+    },
+    {
+      "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:06:00Z",
+      "run_id": "01a21fe6-f7a3-750f-b728-73ec001ae640",
+      "status": "COMPLETED",
+      "history": "histories/63e6949903eebeeff8db7d14.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-19c55d965f5ca0c137c1f1cadef0d46549512233e8a98bc14df176b4b8c5dc3f",
+      "run_id": "831eda04-6973-4ef2-909d-10bb54c93dac",
+      "status": "COMPLETED",
+      "history": "histories/3e58de8c63445b417b19e6cf.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-19c55d965f5ca0c137c1f1cadef0d46549512233e8a98bc14df176b4b8c5dc3f",
+      "run_id": "01a21fe2-6d90-7b76-94fa-6d7c1b63bf50",
+      "status": "FAILED",
+      "history": "histories/4eac59f7906a0708ce7ac05e.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-eab1a5a8112fabb103addacbe95cdb717e860972ca8b04501bb350f1e31333fb",
+      "run_id": "01a21fe2-6d52-71f5-83f5-3afd4b2b4a9c",
+      "status": "COMPLETED",
+      "history": "histories/cb58e95058456f097aa59c51.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-caf09b34a279baa081a61aafb372aa1719716971e7584fa6a87668aa77986195",
+      "run_id": "6249976d-4a5a-4428-895c-226ed893128b",
+      "status": "COMPLETED",
+      "history": "histories/ea41e694a8ce999953b60bf2.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-7c542498b9714c35d3f706d02eb4da4e3eb65d076e40b996d3d231bc2427a4cd",
+      "run_id": "02de7d4f-4b01-43f5-bd86-f68e04a9073a",
+      "status": "COMPLETED",
+      "history": "histories/0cd180357ab8d670b4560a84.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-a486d6814ae3cc7a36e3865b30ae7be1693e4d069bcacece71b82c7458c0d456",
+      "run_id": "7dd819df-c763-4f0f-b082-a60f0211e90d",
+      "status": "COMPLETED",
+      "history": "histories/764686c8a3f8a04c63c473da.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-4d714031ebe0fc4e46d9a5f24a7dc030fd5e9d9789298ea87989e70a1ae78624",
+      "run_id": "929899fd-ff4b-4dc6-9c44-c60bd1e145fe",
+      "status": "COMPLETED",
+      "history": "histories/ba1ba23fd610535344130f10.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-a486d6814ae3cc7a36e3865b30ae7be1693e4d069bcacece71b82c7458c0d456",
+      "run_id": "01a21fdd-d18f-7ee4-9261-54d8917d72b4",
+      "status": "FAILED",
+      "history": "histories/594f52376d0e4bffde728547.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-caf09b34a279baa081a61aafb372aa1719716971e7584fa6a87668aa77986195",
+      "run_id": "01a21fdd-d21d-7e48-bde5-a94c636ef53a",
+      "status": "FAILED",
+      "history": "histories/ef7e72aae67d915051129e55.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-7c542498b9714c35d3f706d02eb4da4e3eb65d076e40b996d3d231bc2427a4cd",
+      "run_id": "01a21fdd-d1cb-7ccb-ae41-c687aad6578e",
+      "status": "FAILED",
+      "history": "histories/59e117df1a463b1787add9d5.json"
+    },
+    {
+      "workflow_id": "lab4-ingest-4d714031ebe0fc4e46d9a5f24a7dc030fd5e9d9789298ea87989e70a1ae78624",
+      "run_id": "01a21fdd-d14f-7f38-bea2-e778a65174c8",
+      "status": "FAILED",
+      "history": "histories/9ce296420affbf822579eeef.json"
+    }
+  ],
+  "source_and_index_integrity": true,
+  "report_opened_from_l0": true
+}

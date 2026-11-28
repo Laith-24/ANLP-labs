@@ -1,0 +1,32 @@
+{"timestamp": "2026-11-28T01:55:55.039486+00:00", "event": "process_started", "module": "lab4.worker", "process_id": 32528}
+{"timestamp": "2026-11-28T01:55:55.046983+00:00", "event": "process_started", "module": "lab4.detect_main", "process_id": 21104}
+{"timestamp": "2026-11-28T01:55:55.057131+00:00", "event": "user_added_file", "path": "input/checkpoint.md", "hash": "b62bb51ceeaf5de64157aa5ed469cf336fd89e1cfedbedb3b4e8a896d48825cf"}
+{"timestamp": "2026-11-28T01:55:55.066637+00:00", "event": "user_added_file", "path": "input/identity.md", "hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe"}
+{"timestamp": "2026-11-28T01:55:55.075031+00:00", "event": "user_added_file", "path": "input/audit.md", "hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08"}
+{"timestamp": "2026-11-28T01:55:55.081571+00:00", "event": "user_added_file", "path": "input/retrieval.md", "hash": "bfffde5c879cca2777cef7feb38f32c6a7817fb868ecc1355992e697c56a7546"}
+{"timestamp": "2026-11-28T02:00:57.082320+00:00", "event": "process_stopped", "process_id": 21104, "forced": false}
+{"timestamp": "2026-11-28T02:00:57.102109+00:00", "event": "user_added_file", "path": "input/arrival_retry.md", "hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef"}
+{"timestamp": "2026-11-28T02:00:57.109110+00:00", "event": "user_added_file", "path": "input/arrival_checkpoint.md", "hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987"}
+{"timestamp": "2026-11-28T02:00:57.114621+00:00", "event": "process_started", "module": "lab4.detect_main", "process_id": 16108}
+{"timestamp": "2026-11-28T02:05:16.188553+00:00", "event": "process_started", "module": "lab4.worker", "process_id": 30104}
+{"timestamp": "2026-11-28T02:05:16.193154+00:00", "event": "process_started", "module": "lab4.detect_main", "process_id": 19860}
+{"timestamp": "2026-11-28T02:05:16.200091+00:00", "event": "existing_source_retained", "source": "checkpoint.md"}
+{"timestamp": "2026-11-28T02:05:16.205104+00:00", "event": "existing_source_retained", "source": "identity.md"}
+{"timestamp": "2026-11-28T02:05:16.211490+00:00", "event": "existing_source_retained", "source": "audit.md"}
+{"timestamp": "2026-11-28T02:05:16.216664+00:00", "event": "existing_source_retained", "source": "retrieval.md"}
+{"timestamp": "2026-11-28T02:05:16.432022+00:00", "event": "process_stopped", "process_id": 19860, "forced": false}
+{"timestamp": "2026-11-28T02:05:16.442631+00:00", "event": "user_added_file", "path": "input/arrival_retry.md", "hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef"}
+{"timestamp": "2026-11-28T02:05:16.448626+00:00", "event": "existing_source_retained", "source": "arrival_checkpoint.md"}
+{"timestamp": "2026-11-28T02:05:16.452627+00:00", "event": "process_started", "module": "lab4.detect_main", "process_id": 29540}
+{"timestamp": "2026-11-28T02:05:28.529342+00:00", "event": "restart_rescan_complete", "documents": 6, "unfinished_file_ignored": true}
+{"timestamp": "2026-11-28T02:05:28.577447+00:00", "event": "duplicate_event_test", "workflow_id": "lab4-ingest-19c55d965f5ca0c137c1f1cadef0d46549512233e8a98bc14df176b4b8c5dc3f", "documents": 6}
+{"timestamp": "2026-11-28T02:05:28.622121+00:00", "event": "schedule_created", "schedule_id": "itmo-lab4-demo-topics", "interval": 60, "overlap": "SKIP"}
+{"timestamp": "2026-11-28T02:06:06.886106+00:00", "event": "before_worker_restart", "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:06:00Z", "run_id": "01a21fe6-f7a3-750f-b728-73ec001ae640", "task_id": "505c3577501f6b2469ae2d49aafd97f4", "usage": {"tokens": 1510, "steps": 1, "tools": 2, "search_calls": 0, "http_requests": 0, "compaction_tokens": 0, "failed_attempts": 0, "cache_hits": 0}}
+{"timestamp": "2026-11-28T02:06:07.183729+00:00", "event": "process_stopped", "process_id": 30104, "forced": true}
+{"timestamp": "2026-11-28T02:06:21.195196+00:00", "event": "process_started", "module": "lab4.worker", "process_id": 3348}
+{"timestamp": "2026-11-28T02:08:18.009047+00:00", "event": "first_scheduled_report", "report": {"document_id": "6cdbc659-197b-5474-9f1f-6b0c5fb9c34a", "kind": "topic_report", "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:06:00Z", "task_id": "505c3577501f6b2469ae2d49aafd97f4", "current_path": "data/_reports/topics_6cdbc659-197b-5474-9f1f-6b0c5fb9c34a.md", "title": "Corpus topics — 2026-11-28T02:06:00.124674+00:00 — complete", "content_hash": "85a0113c3d1df9c2621e0e350b4686b9492a69c5ba174ef9e1007a46d14ad569", "period": "2026-11-28T02:06:00.124674+00:00", "status": "complete", "covered": 6, "total": 6, "unread": [], "read_more": "read_report(document_id, offset, length)"}}
+{"timestamp": "2026-11-28T02:08:18.021881+00:00", "event": "user_added_file", "path": "input/growth_solar.md", "hash": "7763e8bcbd909b0c5488dda8a254ac2102256b5c2e3964c63ef0cde21733b259"}
+{"timestamp": "2026-11-28T02:11:17.362534+00:00", "event": "second_scheduled_report", "report": {"document_id": "330f242c-cdce-55a7-8ec8-294a38f7633a", "kind": "topic_report", "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:09:00Z", "task_id": "570c544c6f817ebb6bb44c1eb2e7121f", "current_path": "data/_reports/topics_330f242c-cdce-55a7-8ec8-294a38f7633a.md", "title": "Corpus topics — 2026-11-28T02:09:00.104036+00:00 — complete", "content_hash": "cf70605fe1d6fdb49da94a56ee96c3aadfec439418ad1e0758a602fc4358bee2", "period": "2026-11-28T02:09:00.104036+00:00", "status": "complete", "covered": 7, "total": 7, "unread": [], "read_more": "read_report(document_id, offset, length)"}}
+{"timestamp": "2026-11-28T02:11:23.872754+00:00", "event": "budget_failure_report", "result": {"covered": 0, "current_path": "data/_reports/topics_df9ba931-957a-5b24-b881-1f522a6dcc17.md", "document_id": "df9ba931-957a-5b24-b881-1f522a6dcc17", "status": "partial", "task_id": "ba569a29d2e515a8096eaf9dbb01f1ef", "total": 7}}
+{"timestamp": "2026-11-28T02:11:24.466149+00:00", "event": "process_stopped", "process_id": 29540, "forced": false}
+{"timestamp": "2026-11-28T02:11:24.709129+00:00", "event": "process_stopped", "process_id": 3348, "forced": false}

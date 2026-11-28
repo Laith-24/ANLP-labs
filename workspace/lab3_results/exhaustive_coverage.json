@@ -1,0 +1,362 @@
+{
+  "task_id": "5c8bce1404b34e1ba21d04c28b7ffd6f",
+  "request": "Perform a complete, exhaustive, all-source review of the finite folder data/lab3/audit. Read every document and every source part in that folder \u2014 do not skip, rank, top-k, summarize, or exclude any file or fragment. For every occurrence of the literal substring \"LIMIT-\" (case-sensitive, exactly the characters L-I-M-I-T-hyphen), record: (1) the exact full source line containing it (preserve original bytes/whitespace), (2) the document_id, (3) the fragment_id, (4) the file path, and (5) the exact line number(s) where it occurs. If a line contains \"LIMIT-\" more than once, count each occurrence. If a document or source part contains no occurrence, that is fine \u2014 but you must still have read it to confirm. At the end, provide: (a) the complete list of all occurrences with full provenance, (b) a coverage statement confirming which documents/source parts were read and that none were skipped, and (c) the total count of occurrences. Do not stop early. Do not use semantic search or vector retrieval as a substitute for full traversal \u2014 you must actually read the L2 text of every part in the folder.",
+  "configured": true,
+  "literal_pattern": "LIMIT-",
+  "scope": [
+    {
+      "document_id": "14a5dcda-72d3-4e28-b77f-a1de2add1d40",
+      "path": "data/lab3/audit/note_08.md",
+      "hash": "a56df8edc4bd824d4956e496f9f206b9bd4b3cbbe3d3a97ee97b0d637b618a63",
+      "fragments": [
+        "c5b7d117cced6d5d6bd36c6c4df76c01eed2003ddc53593cfa86c7b9ae915025",
+        "f7d7ab6c3085a27468ea123a07c2bae4f65a37537a532b2d6a32e85caefd1a23",
+        "ea34d05f7a11b46a83089fb0e3508c44d0f10d9ed3084825796763446dc6595b",
+        "d4d65f9303c8ce3211890c86ee81b2f0bf2408248c82693507f1f03d48b91120",
+        "87c44f249c49078d2edc402678092b0113c6c20be6f6ce07ec8741082477159d",
+        "7417a974e965e3c1a5249242b423a17b2df1a9b266080269b0360eff1abcd1ae",
+        "f515a58e486a6ea965ef398ddad348dc79612496a63669735d740a26fd751040",
+        "e4c7ddf65495b69e72f25c5efb8026ece542d842f4eab5b4d152ce8f8ca0300f",
+        "b51c21c0f681f20f73d7956ac14b889067478ead2f24d1f14c49c2998bd2634a"
+      ]
+    },
+    {
+      "document_id": "17ff15e9-5e7f-4f00-a3a5-2a81faf5e34c",
+      "path": "data/lab3/audit/note_03.md",
+      "hash": "a3b06b503e3904e0033771dbde72c8285e909dfd2a34798629b83648abea2ceb",
+      "fragments": [
+        "ebf26668ffc7ee164f852a8d915c88a56eefddf83e848f7562989b2c381e985d",
+        "919b545fefc7857a04cf51ac81e8cb54b7cc6513fc107ab3f7f79f0842ee7163",
+        "b2d6601e6705c93d1a549c946a897ee9ec247681bdf745cbf6db5328b9d911d9",
+        "d4b672bf8266adec2476d9d273c7e5e00b55fedf22068aba5c993a7f6b722222",
+        "d6921892a93eb33db54aa996f005f8bf58dcacc3c805f1e28abd9db10c15d819",
+        "0f873d255f0a8d7217f7d95edb689d3467771a570f38a59eabbafe41eae086f8",
+        "088ef2d372fecb7cc702e69923de8b4977e4d3c5b0998d13f9002614b9701a89",
+        "14e8b37442827413ef4312da8d1ea8ab45659762e564d214946666cc88680a68",
+        "34ce14374bab0d61558e5b9059c7e2a92a87f29509ad56cbf795cb6caebbfd2d"
+      ]
+    },
+    {
+      "document_id": "4fa7fde5-db50-45a5-b4a4-81b42418267c",
+      "path": "data/lab3/audit/note_05.md",
+      "hash": "b84b8c324eea82964cf06c57d1db28fed524e6556e5fb090819ac8ba5015c902",
+      "fragments": [
+        "9742532aec17ece2cf1bffd3a259e526e6bd58872a4e2a8500baae7d5888fdb0",
+        "da3a159b6d5b6470312ec0b7751ab56442a5c16c75a71a87577badec670e2052",
+        "bc3b815d6ad329ff02abf78c763e8e6f18beb86e80692fe4237f521752ae0757",
+        "86a6891dec3b14c319bcaac3167a503bfa31a605f6e1d895a800a91d6ad88e57",
+        "d840699b5cc76871479312eadf4190c338ba26fd47ce81062f64518672b0ec43",
+        "25eecf38db3a2888d33af5a97837521388db86852e6dab2891bb9fcc80216fd9",
+        "1f4d39e8748d6aa7747a8669db05a75ec3a9c7f64feb844ea768da2b528574a3",
+        "9e244e9aec7378a5d1bbb4a730491e819795582be8303a50bea2f4c8aee60091",
+        "94f6f1cd04e08ae564aff9a1013d256829eceabfd6197d8e883e401ed3c798a1"
+      ]
+    },
+    {
+      "document_id": "6a5559b3-90e1-4103-84cf-98d1acd6704f",
+      "path": "data/lab3/audit/note_02.md",
+      "hash": "a9f740dfdb18f17fc1f18c9759e235c4e5d5d7bc0748c54ae88de438996bcf2b",
+      "fragments": [
+        "c2fd125662818865e83ed337cfe81cde010c14836616e118e75028ac79721f53",
+        "33be5cf2ee7c238ae9bf68d462560be81c391fed5205f9498f2c492c4fc444f2",
+        "dcb1d97a31532694e8c4d0890568b1976a6576c9e5d974c290a2ca1998c8cfbf",
+        "c4c96df4676162383dc28a8e0f6f731e511d36b2dbeaddfa8a24c3f8e7ef3442",
+        "4ceeb884e27c0d8050fe2f6ccb25c108a0f1ddf594e283e39db789d95662e91f",
+        "c8aafda706b4d7454d2e0e75804b1ae71b57049232c41069af7dffc061d5b0b5",
+        "ef57c10b1b0ba7e4da2bd71758fc3b6934c96de38c85d2e75d2667e3ec7780d4",
+        "a52b4e87bd707963f0968709bf2a190af54ba5852d2a1ff4e866b55497540173",
+        "aba204c317af0a7bee579bd756bf31fbb2781a30030c8b1d16950ea102092bd1"
+      ]
+    },
+    {
+      "document_id": "6b4a45b0-8159-4ece-94e9-999b85a29437",
+      "path": "data/lab3/audit/note_07.md",
+      "hash": "b697cf7e14c3f6023165c227035de6055c12a952abb7b8c88f6efad323514c85",
+      "fragments": [
+        "6a5db00e177c6c87fa0e08ebb2f9615d260ef7d2405230abaca6d312d6f19232",
+        "292920526c30c76341d18caafb15fb21a5bafad492d2944c82647da309c1f661",
+        "224690198d3f7b12ef9e9efce288e6afedbb9164c89ff8e6c7c7bf493f1662b4",
+        "9e5e3642d53b0367e0dd7833a6b4988f728e9fb1a47e07da36c6e8b0ba655646",
+        "ce80ef7bb2922448d9f59e2c09f5d6a684e3719bfd8786ff54926e1a434f1210",
+        "16e614b8e142c0ad4bffb44f11cccd70b23fbd381a4991b838bb9b6ccbe6c09c",
+        "fe40e9d59ff7805f5b2030d4d4617a2b903509f71261c71968d35269c867cf1d",
+        "6609207e72585b319a7adfc2e23d0eae2a0cf6ce080ef04c20f83d51f32bae8b",
+        "d39558a15a05df1f9337ade8d273d6c2ac37965b41dfd7c07f314695c935a95f"
+      ]
+    },
+    {
+      "document_id": "7815da6c-44df-4b0b-bd78-c6c4af8959ac",
+      "path": "data/lab3/audit/note_01.md",
+      "hash": "4e94bdde14cd17f5f44b6be41638a901d9a7a9b4c02d2bff23f7d8a40b1d125d",
+      "fragments": [
+        "02cb45a241380ce704d556df74020741941114dd6f0195a93edfebe6ea8f13ff",
+        "65e4ef0dcfb03521e3bde8792de4a4d02d6dece19366cd12e2d2d2a57cd84eb6",
+        "bccfa303d3a3e3fa4f26a07fe3c8b54b9f82f9e5dee3be88f510bfb8fdd07816",
+        "2151596a33ffbb64a9e4a0742a2bd51f999ea79038607b013b90918e2ba43232",
+        "ff5dabdd924cdab42d8efe0c34278640f9bdc1d9c6b7f495e1352706546c23ae",
+        "8645c902451ea4bc4182d6026082b6b6e63668c55f0cebfe44cc95e57a8e78a2",
+        "7bf902cfa9abca699b422b658ae6f8fc266483d245b1b69e64c962f1a385c498",
+        "100fa218fd9bb472bcdcdc4dd80059f1334436581a6d9bb423a588442b742419",
+        "09548d1b238694bd0b040b69edebeef94f01189cfd9f98a01dd1634ccd11ba84"
+      ]
+    },
+    {
+      "document_id": "a4507ad6-c6bb-4685-8981-9a83009d9d9c",
+      "path": "data/lab3/audit/note_04.md",
+      "hash": "b8b03ea3b27987c7247189e7359cb8ddeb75fc92ba55bcf54946b59aee86802b",
+      "fragments": [
+        "8f067d9d283c648b9510228bab5a739524e35cb9886d58ed977c650698636089",
+        "0f058b015e2edc459ee24340a9bdb2551a1935c39416741604b10ea01e9ef292",
+        "22ef75f8a8061a686aaf233992939c1e693712d77839b1a46020d358f2867a8a",
+        "2cb3a505650386f45c013a62a14822f8dc5491cbd170b03716bd692867142bb8",
+        "1d76014d0fb991caeddf10d5b425bac4fe1e04c8969195a285690b1a6964f5eb",
+        "60b6f85b7b447d4d1bf201fd710b9309a8e7893798511e0680b95300f2412c28",
+        "30141275056dfe3fa8aba28176985b24cbf9967f5cbdee33fc87b2012228cf47",
+        "dd097cc5a06337e60f9fade813641c49a9e330e80d29f78ea5b29ee8b114b1f8",
+        "85dd80e26a751fa9864e85203b1e4abbf596f21d019bfe101e97b3fbaa8e3675"
+      ]
+    },
+    {
+      "document_id": "ea3542ec-8773-44d4-bbf3-09fe3f934a9c",
+      "path": "data/lab3/audit/note_06.md",
+      "hash": "7f0df22be2f902aecda76889f24a2aabe93afd5d784bfac46f7cde952b8c92cd",
+      "fragments": [
+        "46caa395d8aa1d8f71abde17b0f38ada2acd4bbc384719d32c09eddda5c3968c",
+        "280421c605bf6a464b189848e5edb1710f4b63cbe44ca4473c09c1a1ab294111",
+        "e93db0f10edd6b0c36e4f4804dac6e7e49919fdcd7a8c565b9089e0946eabf5a",
+        "85568c83ec0222504242c5c5431b8a1f773cb13edefdec033389f5a80d0bea47",
+        "41031a9ae50b006263c5f9124421579e7f91072cc093a41057c4340c0f85dda9",
+        "018957a862cb6ec5c5b2581cffb9cba749ea6f99d53a090e6170c05e5b0efab8",
+        "a631304d08252dbb87e44e8be7f1e85f2a581afdcd20dbc553f55048b0fb8bda",
+        "8772e25e3c3485c6dd39df987570c484218cc62c2c7ea5e6f21bc2a8fbe20b16",
+        "97a97405556456009075a5725d74a1a11ae21a1480cf13244fb865ee5151bf22"
+      ]
+    }
+  ],
+  "documents_total": 8,
+  "documents_checked": 8,
+  "fragments_total": 72,
+  "fragments_checked": 72,
+  "pending_fragments": [],
+  "issued_fragments": [],
+  "complete": true,
+  "findings": [
+    {
+      "quote": "LIMIT-A06-5: case 06 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 18 of data/lab3/audit/note_06.md contains the literal substring 'LIMIT-' once (in 'LIMIT-A06-5').",
+      "fragment_id": "018957a862cb6ec5c5b2581cffb9cba749ea6f99d53a090e6170c05e5b0efab8",
+      "document_id": "ea3542ec-8773-44d4-bbf3-09fe3f934a9c",
+      "current_path": "data/lab3/audit/note_06.md",
+      "start_line": 18,
+      "end_line": 18
+    },
+    {
+      "quote": "LIMIT-A01-8: case 01 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 27 of data/lab3/audit/note_01.md contains the literal substring LIMIT- exactly once (in LIMIT-A01-8).",
+      "fragment_id": "09548d1b238694bd0b040b69edebeef94f01189cfd9f98a01dd1634ccd11ba84",
+      "document_id": "7815da6c-44df-4b0b-bd78-c6c4af8959ac",
+      "current_path": "data/lab3/audit/note_01.md",
+      "start_line": 27,
+      "end_line": 27
+    },
+    {
+      "quote": "LIMIT-A03-5: case 03 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 18 of note_03.md contains LIMIT-A03-5.",
+      "fragment_id": "0f873d255f0a8d7217f7d95edb689d3467771a570f38a59eabbafe41eae086f8",
+      "document_id": "17ff15e9-5e7f-4f00-a3a5-2a81faf5e34c",
+      "current_path": "data/lab3/audit/note_03.md",
+      "start_line": 18,
+      "end_line": 18
+    },
+    {
+      "quote": "LIMIT-A07-5: case 07 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 18 of data/lab3/audit/note_07.md contains the literal substring LIMIT- once, in the token LIMIT-A07-5.",
+      "fragment_id": "16e614b8e142c0ad4bffb44f11cccd70b23fbd381a4991b838bb9b6ccbe6c09c",
+      "document_id": "6b4a45b0-8159-4ece-94e9-999b85a29437",
+      "current_path": "data/lab3/audit/note_07.md",
+      "start_line": 18,
+      "end_line": 18
+    },
+    {
+      "quote": "LIMIT-A07-2: case 07 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 9 contains LIMIT-A07-2, one occurrence of the literal substring LIMIT-.",
+      "fragment_id": "224690198d3f7b12ef9e9efce288e6afedbb9164c89ff8e6c7c7bf493f1662b4",
+      "document_id": "6b4a45b0-8159-4ece-94e9-999b85a29437",
+      "current_path": "data/lab3/audit/note_07.md",
+      "start_line": 9,
+      "end_line": 9
+    },
+    {
+      "quote": "LIMIT-A04-2: case 04 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 9 of data/lab3/audit/note_04.md contains one occurrence of the literal substring \"LIMIT-\" (in \"LIMIT-A04-2\").",
+      "fragment_id": "22ef75f8a8061a686aaf233992939c1e693712d77839b1a46020d358f2867a8a",
+      "document_id": "a4507ad6-c6bb-4685-8981-9a83009d9d9c",
+      "current_path": "data/lab3/audit/note_04.md",
+      "start_line": 9,
+      "end_line": 9
+    },
+    {
+      "quote": "LIMIT-A05-5: case 05 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 18 of note_05.md contains LIMIT-A05-5.",
+      "fragment_id": "25eecf38db3a2888d33af5a97837521388db86852e6dab2891bb9fcc80216fd9",
+      "document_id": "4fa7fde5-db50-45a5-b4a4-81b42418267c",
+      "current_path": "data/lab3/audit/note_05.md",
+      "start_line": 18,
+      "end_line": 18
+    },
+    {
+      "quote": "LIMIT-A03-8: case 03 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 27 of note_03.md contains LIMIT-A03-8.",
+      "fragment_id": "34ce14374bab0d61558e5b9059c7e2a92a87f29509ad56cbf795cb6caebbfd2d",
+      "document_id": "17ff15e9-5e7f-4f00-a3a5-2a81faf5e34c",
+      "current_path": "data/lab3/audit/note_03.md",
+      "start_line": 27,
+      "end_line": 27
+    },
+    {
+      "quote": "LIMIT-A04-5: case 04 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 18 of data/lab3/audit/note_04.md contains one occurrence of the literal substring \"LIMIT-\" (in \"LIMIT-A04-5\").",
+      "fragment_id": "60b6f85b7b447d4d1bf201fd710b9309a8e7893798511e0680b95300f2412c28",
+      "document_id": "a4507ad6-c6bb-4685-8981-9a83009d9d9c",
+      "current_path": "data/lab3/audit/note_04.md",
+      "start_line": 18,
+      "end_line": 18
+    },
+    {
+      "quote": "LIMIT-A08-5: case 08 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 18 of note_08.md contains LIMIT-A08-5.",
+      "fragment_id": "7417a974e965e3c1a5249242b423a17b2df1a9b266080269b0360eff1abcd1ae",
+      "document_id": "14a5dcda-72d3-4e28-b77f-a1de2add1d40",
+      "current_path": "data/lab3/audit/note_08.md",
+      "start_line": 18,
+      "end_line": 18
+    },
+    {
+      "quote": "LIMIT-A04-8: case 04 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 27 of data/lab3/audit/note_04.md contains one occurrence of the literal substring \"LIMIT-\" (in \"LIMIT-A04-8\").",
+      "fragment_id": "85dd80e26a751fa9864e85203b1e4abbf596f21d019bfe101e97b3fbaa8e3675",
+      "document_id": "a4507ad6-c6bb-4685-8981-9a83009d9d9c",
+      "current_path": "data/lab3/audit/note_04.md",
+      "start_line": 27,
+      "end_line": 27
+    },
+    {
+      "quote": "LIMIT-A01-5: case 01 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 18 of data/lab3/audit/note_01.md contains the literal substring LIMIT- exactly once (in LIMIT-A01-5).",
+      "fragment_id": "8645c902451ea4bc4182d6026082b6b6e63668c55f0cebfe44cc95e57a8e78a2",
+      "document_id": "7815da6c-44df-4b0b-bd78-c6c4af8959ac",
+      "current_path": "data/lab3/audit/note_01.md",
+      "start_line": 18,
+      "end_line": 18
+    },
+    {
+      "quote": "LIMIT-A05-8: case 05 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 27 contains the literal substring LIMIT- once (in LIMIT-A05-8).",
+      "fragment_id": "94f6f1cd04e08ae564aff9a1013d256829eceabfd6197d8e883e401ed3c798a1",
+      "document_id": "4fa7fde5-db50-45a5-b4a4-81b42418267c",
+      "current_path": "data/lab3/audit/note_05.md",
+      "start_line": 27,
+      "end_line": 27
+    },
+    {
+      "quote": "LIMIT-A06-8: case 06 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 27 of data/lab3/audit/note_06.md contains the literal substring 'LIMIT-' once (in 'LIMIT-A06-8').",
+      "fragment_id": "97a97405556456009075a5725d74a1a11ae21a1480cf13244fb865ee5151bf22",
+      "document_id": "ea3542ec-8773-44d4-bbf3-09fe3f934a9c",
+      "current_path": "data/lab3/audit/note_06.md",
+      "start_line": 27,
+      "end_line": 27
+    },
+    {
+      "quote": "LIMIT-A02-8: case 02 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 27 contains LIMIT-A02-8, one occurrence of the literal substring LIMIT-.",
+      "fragment_id": "aba204c317af0a7bee579bd756bf31fbb2781a30030c8b1d16950ea102092bd1",
+      "document_id": "6a5559b3-90e1-4103-84cf-98d1acd6704f",
+      "current_path": "data/lab3/audit/note_02.md",
+      "start_line": 27,
+      "end_line": 27
+    },
+    {
+      "quote": "LIMIT-A03-2: case 03 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 9 of note_03.md contains LIMIT-A03-2.",
+      "fragment_id": "b2d6601e6705c93d1a549c946a897ee9ec247681bdf745cbf6db5328b9d911d9",
+      "document_id": "17ff15e9-5e7f-4f00-a3a5-2a81faf5e34c",
+      "current_path": "data/lab3/audit/note_03.md",
+      "start_line": 9,
+      "end_line": 9
+    },
+    {
+      "quote": "LIMIT-A08-8: case 08 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 27 of note_08.md contains LIMIT-A08-8.",
+      "fragment_id": "b51c21c0f681f20f73d7956ac14b889067478ead2f24d1f14c49c2998bd2634a",
+      "document_id": "14a5dcda-72d3-4e28-b77f-a1de2add1d40",
+      "current_path": "data/lab3/audit/note_08.md",
+      "start_line": 27,
+      "end_line": 27
+    },
+    {
+      "quote": "LIMIT-A05-2: case 05 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 9 of note_05.md contains LIMIT-A05-2.",
+      "fragment_id": "bc3b815d6ad329ff02abf78c763e8e6f18beb86e80692fe4237f521752ae0757",
+      "document_id": "4fa7fde5-db50-45a5-b4a4-81b42418267c",
+      "current_path": "data/lab3/audit/note_05.md",
+      "start_line": 9,
+      "end_line": 9
+    },
+    {
+      "quote": "LIMIT-A01-2: case 01 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 9 of data/lab3/audit/note_01.md contains the literal substring LIMIT- once, in the token LIMIT-A01-2.",
+      "fragment_id": "bccfa303d3a3e3fa4f26a07fe3c8b54b9f82f9e5dee3be88f510bfb8fdd07816",
+      "document_id": "7815da6c-44df-4b0b-bd78-c6c4af8959ac",
+      "current_path": "data/lab3/audit/note_01.md",
+      "start_line": 9,
+      "end_line": 9
+    },
+    {
+      "quote": "LIMIT-A02-5: case 02 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 18 contains LIMIT-A02-5, one occurrence of the literal substring LIMIT-.",
+      "fragment_id": "c8aafda706b4d7454d2e0e75804b1ae71b57049232c41069af7dffc061d5b0b5",
+      "document_id": "6a5559b3-90e1-4103-84cf-98d1acd6704f",
+      "current_path": "data/lab3/audit/note_02.md",
+      "start_line": 18,
+      "end_line": 18
+    },
+    {
+      "quote": "LIMIT-A07-8: case 07 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 27 of data/lab3/audit/note_07.md contains the literal substring LIMIT- once, in the token LIMIT-A07-8.",
+      "fragment_id": "d39558a15a05df1f9337ade8d273d6c2ac37965b41dfd7c07f314695c935a95f",
+      "document_id": "6b4a45b0-8159-4ece-94e9-999b85a29437",
+      "current_path": "data/lab3/audit/note_07.md",
+      "start_line": 27,
+      "end_line": 27
+    },
+    {
+      "quote": "LIMIT-A02-2: case 02 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 9 contains the literal substring LIMIT- once (in LIMIT-A02-2).",
+      "fragment_id": "dcb1d97a31532694e8c4d0890568b1976a6576c9e5d974c290a2ca1998c8cfbf",
+      "document_id": "6a5559b3-90e1-4103-84cf-98d1acd6704f",
+      "current_path": "data/lab3/audit/note_02.md",
+      "start_line": 9,
+      "end_line": 9
+    },
+    {
+      "quote": "LIMIT-A06-2: case 06 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 9 of data/lab3/audit/note_06.md contains the literal substring 'LIMIT-' once (in 'LIMIT-A06-2').",
+      "fragment_id": "e93db0f10edd6b0c36e4f4804dac6e7e49919fdcd7a8c565b9089e0946eabf5a",
+      "document_id": "ea3542ec-8773-44d4-bbf3-09fe3f934a9c",
+      "current_path": "data/lab3/audit/note_06.md",
+      "start_line": 9,
+      "end_line": 9
+    },
+    {
+      "quote": "LIMIT-A08-2: case 08 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "interpretation": "Line 9 of data/lab3/audit/note_08.md contains the literal substring LIMIT- exactly once, as part of the token LIMIT-A08-2.",
+      "fragment_id": "ea34d05f7a11b46a83089fb0e3508c44d0f10d9ed3084825796763446dc6595b",
+      "document_id": "14a5dcda-72d3-4e28-b77f-a1de2add1d40",
+      "current_path": "data/lab3/audit/note_08.md",
+      "start_line": 9,
+      "end_line": 9
+    }
+  ],
+  "ranked": false
+}

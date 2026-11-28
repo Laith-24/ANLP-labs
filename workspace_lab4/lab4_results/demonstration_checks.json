@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "source_documents": 7,
+  "l2_fragments": 28,
+  "complete_scheduled_reports": 3,
+  "first_scope": 6,
+  "second_scope": 7,
+  "partial_reports": 1,
+  "worker_restart_retained_task_and_usage": true,
+  "publication_retry_no_duplicates": true,
+  "generated_reports_excluded": true,
+  "new_topic_in_next_period": true,
+  "automatic_ingestion": true,
+  "l0_report_navigation": true,
+  "schedule_paused_after_demo": true,
+  "related_source_topics_merged": true
+}

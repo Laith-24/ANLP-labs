@@ -1,0 +1,370 @@
+{
+  "events": [
+    {
+      "eventId": "1",
+      "eventTime": "2026-11-28T01:56:00.527976Z",
+      "eventType": "EVENT_TYPE_WORKFLOW_EXECUTION_STARTED",
+      "taskId": "1048597",
+      "workflowExecutionStartedEventAttributes": {
+        "workflowType": {
+          "name": "IngestionWorkflow"
+        },
+        "taskQueue": {
+          "name": "itmo-lab4-demo",
+          "kind": "TASK_QUEUE_KIND_NORMAL"
+        },
+        "input": {
+          "payloads": [
+            {
+              "metadata": {
+                "encoding": "anNvbi9wbGFpbg=="
+              },
+              "data": "eyJjb3JwdXNfaWQiOiJsYWI0X2RlbW8iLCJoYXNoIjoiYjYyYmI1MWNlZWFmNWRlNjQxNTdhYTVlZDQ2OWNmMzM2ZmQ4OWUxY2ZlZGJlZGIzYjRlOGE4OTZkNDg4MjVjZiIsInBhdGgiOiJpbnB1dC9jaGVja3BvaW50Lm1kIn0="
+            }
+          ]
+        },
+        "workflowTaskTimeout": "10s",
+        "originalExecutionRunId": "01a21fdd-d18f-7ee4-9261-54d8917d72b4",
+        "identity": "25772@Laith",
+        "firstExecutionRunId": "01a21fdd-d18f-7ee4-9261-54d8917d72b4",
+        "attempt": 1,
+        "firstWorkflowTaskBackoff": "0s",
+        "workflowId": "lab4-ingest-a486d6814ae3cc7a36e3865b30ae7be1693e4d069bcacece71b82c7458c0d456",
+        "priority": {}
+      }
+    },
+    {
+      "eventId": "2",
+      "eventTime": "2026-11-28T01:56:00.527976Z",
+      "eventType": "EVENT_TYPE_WORKFLOW_TASK_SCHEDULED",
+      "taskId": "1048598",
+      "workflowTaskScheduledEventAttributes": {
+        "taskQueue": {
+          "name": "itmo-lab4-demo",
+          "kind": "TASK_QUEUE_KIND_NORMAL"
+        },
+        "startToCloseTimeout": "10s",
+        "attempt": 1
+      }
+    },
+    {
+      "eventId": "3",
+      "eventTime": "2026-11-28T01:56:00.621110200Z",
+      "eventType": "EVENT_TYPE_WORKFLOW_TASK_STARTED",
+      "taskId": "1048617",
+      "workflowTaskStartedEventAttributes": {
+        "scheduledEventId": "2",
+        "identity": "1784@Laith",
+        "requestId": "e5abeed2-e53b-4ea3-84e6-cc02e8ca2e90",
+        "historySizeBytes": "464",
+        "workerVersion": {
+          "buildId": "c0c2405a7d10f886a76ad90e50d93322"
+        }
+      }
+    },
+    {
+      "eventId": "4",
+      "eventTime": "2026-11-28T01:56:00.725303Z",
+      "eventType": "EVENT_TYPE_WORKFLOW_TASK_COMPLETED",
+      "taskId": "1048634",
+      "workflowTaskCompletedEventAttributes": {
+        "scheduledEventId": "2",
+        "startedEventId": "3",
+        "identity": "1784@Laith",
+        "workerVersion": {
+          "buildId": "c0c2405a7d10f886a76ad90e50d93322"
+        },
+        "sdkMetadata": {
+          "coreUsedFlags": [
+            1,
+            4,
+            2,
+            3
+          ],
+          "sdkName": "temporal-python",
+          "sdkVersion": "1.37.0"
+        },
+        "meteringMetadata": {}
+      }
+    },
+    {
+      "eventId": "5",
+      "eventTime": "2026-11-28T01:56:00.725821400Z",
+      "eventType": "EVENT_TYPE_ACTIVITY_TASK_SCHEDULED",
+      "taskId": "1048635",
+      "activityTaskScheduledEventAttributes": {
+        "activityId": "1",
+        "activityType": {
+          "name": "prepare_ingestion"
+        },
+        "taskQueue": {
+          "name": "itmo-lab4-demo",
+          "kind": "TASK_QUEUE_KIND_NORMAL"
+        },
+        "header": {},
+        "input": {
+          "payloads": [
+            {
+              "metadata": {
+                "encoding": "anNvbi9wbGFpbg=="
+              },
+              "data": "eyJjb3JwdXNfaWQiOiJsYWI0X2RlbW8iLCJoYXNoIjoiYjYyYmI1MWNlZWFmNWRlNjQxNTdhYTVlZDQ2OWNmMzM2ZmQ4OWUxY2ZlZGJlZGIzYjRlOGE4OTZkNDg4MjVjZiIsImtleSI6ImxhYjQtaW5nZXN0LWE0ODZkNjgxNGFlM2NjN2EzNmUzODY1YjMwYWU3YmUxNjkzZTRkMDY5YmNhY2VjZTcxYjgyYzc0NThjMGQ0NTYiLCJwYXRoIjoiaW5wdXQvY2hlY2twb2ludC5tZCJ9"
+            }
+          ]
+        },
+        "scheduleToCloseTimeout": "0s",
+        "scheduleToStartTimeout": "0s",
+        "startToCloseTimeout": "30s",
+        "heartbeatTimeout": "0s",
+        "workflowTaskCompletedEventId": "4",
+        "retryPolicy": {
+          "initialInterval": "2s",
+          "backoffCoefficient": 2.0,
+          "maximumInterval": "10s",
+          "maximumAttempts": 3
+        },
+        "useWorkflowBuildId": true,
+        "priority": {}
+      }
+    },
+    {
+      "eventId": "6",
+      "eventTime": "2026-11-28T01:56:00.780768400Z",
+      "eventType": "EVENT_TYPE_ACTIVITY_TASK_STARTED",
+      "taskId": "1048657",
+      "activityTaskStartedEventAttributes": {
+        "scheduledEventId": "5",
+        "identity": "1784@Laith",
+        "requestId": "dd12e2ab-55a2-4fb6-8572-1b8b3978be4f",
+        "attempt": 1,
+        "workerVersion": {
+          "buildId": "c0c2405a7d10f886a76ad90e50d93322"
+        }
+      }
+    },
+    {
+      "eventId": "7",
+      "eventTime": "2026-11-28T01:56:00.884671500Z",
+      "eventType": "EVENT_TYPE_ACTIVITY_TASK_COMPLETED",
+      "taskId": "1048658",
+      "activityTaskCompletedEventAttributes": {
+        "result": {
+          "payloads": [
+            {
+              "metadata": {
+                "encoding": "anNvbi9wbGFpbg=="
+              },
+              "data": "eyJ0YXNrX2lkIjoiYzAwMjUyMmYxODdiZWI2YmE5NjdjMTkwYTcwOWRlYTcifQ=="
+            }
+          ]
+        },
+        "scheduledEventId": "5",
+        "startedEventId": "6",
+        "identity": "1784@Laith"
+      }
+    },
+    {
+      "eventId": "8",
+      "eventTime": "2026-11-28T01:56:00.884671500Z",
+      "eventType": "EVENT_TYPE_WORKFLOW_TASK_SCHEDULED",
+      "taskId": "1048659",
+      "workflowTaskScheduledEventAttributes": {
+        "taskQueue": {
+          "name": "1784@Laith-b0705facbc854941aedb7708a7e487c3",
+          "kind": "TASK_QUEUE_KIND_STICKY",
+          "normalName": "itmo-lab4-demo"
+        },
+        "startToCloseTimeout": "10s",
+        "attempt": 1
+      }
+    },
+    {
+      "eventId": "9",
+      "eventTime": "2026-11-28T01:56:00.910024700Z",
+      "eventType": "EVENT_TYPE_WORKFLOW_TASK_STARTED",
+      "taskId": "1048672",
+      "workflowTaskStartedEventAttributes": {
+        "scheduledEventId": "8",
+        "identity": "1784@Laith",
+        "requestId": "97d5f2c0-e230-48c8-9525-3d0adf95a513",
+        "historySizeBytes": "1384",
+        "workerVersion": {
+          "buildId": "c0c2405a7d10f886a76ad90e50d93322"
+        }
+      }
+    },
+    {
+      "eventId": "10",
+      "eventTime": "2026-11-28T01:56:01.071615400Z",
+      "eventType": "EVENT_TYPE_WORKFLOW_TASK_COMPLETED",
+      "taskId": "1048687",
+      "workflowTaskCompletedEventAttributes": {
+        "scheduledEventId": "8",
+        "startedEventId": "9",
+        "identity": "1784@Laith",
+        "workerVersion": {
+          "buildId": "c0c2405a7d10f886a76ad90e50d93322"
+        },
+        "sdkMetadata": {},
+        "meteringMetadata": {}
+      }
+    },
+    {
+      "eventId": "11",
+      "eventTime": "2026-11-28T01:56:01.071615400Z",
+      "eventType": "EVENT_TYPE_ACTIVITY_TASK_SCHEDULED",
+      "taskId": "1048688",
+      "activityTaskScheduledEventAttributes": {
+        "activityId": "2",
+        "activityType": {
+          "name": "run_ingestion"
+        },
+        "taskQueue": {
+          "name": "itmo-lab4-demo",
+          "kind": "TASK_QUEUE_KIND_NORMAL"
+        },
+        "header": {},
+        "input": {
+          "payloads": [
+            {
+              "metadata": {
+                "encoding": "anNvbi9wbGFpbg=="
+              },
+              "data": "eyJjb3JwdXNfaWQiOiJsYWI0X2RlbW8iLCJoYXNoIjoiYjYyYmI1MWNlZWFmNWRlNjQxNTdhYTVlZDQ2OWNmMzM2ZmQ4OWUxY2ZlZGJlZGIzYjRlOGE4OTZkNDg4MjVjZiIsImtleSI6ImxhYjQtaW5nZXN0LWE0ODZkNjgxNGFlM2NjN2EzNmUzODY1YjMwYWU3YmUxNjkzZTRkMDY5YmNhY2VjZTcxYjgyYzc0NThjMGQ0NTYiLCJwYXRoIjoiaW5wdXQvY2hlY2twb2ludC5tZCIsInRhc2tfaWQiOiJjMDAyNTIyZjE4N2JlYjZiYTk2N2MxOTBhNzA5ZGVhNyJ9"
+            }
+          ]
+        },
+        "scheduleToCloseTimeout": "2700s",
+        "scheduleToStartTimeout": "2700s",
+        "startToCloseTimeout": "1200s",
+        "heartbeatTimeout": "12s",
+        "workflowTaskCompletedEventId": "10",
+        "retryPolicy": {
+          "initialInterval": "2s",
+          "backoffCoefficient": 2.0,
+          "maximumInterval": "10s",
+          "maximumAttempts": 3
+        },
+        "useWorkflowBuildId": true,
+        "priority": {}
+      }
+    },
+    {
+      "eventId": "12",
+      "eventTime": "2026-11-28T01:56:13.123561700Z",
+      "eventType": "EVENT_TYPE_ACTIVITY_TASK_STARTED",
+      "taskId": "1048835",
+      "activityTaskStartedEventAttributes": {
+        "scheduledEventId": "11",
+        "identity": "1784@Laith",
+        "requestId": "c99ba83e-8cd1-454f-b8f0-84e203599110",
+        "attempt": 3,
+        "lastFailure": {
+          "message": "Agent provider/MCP operation failed; durable task retained",
+          "stackTrace": "  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\.venv\\Lib\\site-packages\\temporalio\\worker\\_activity.py\", line 407, in _handle_start_activity_task\n    result = await self._execute_activity(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\.venv\\Lib\\site-packages\\temporalio\\worker\\_activity.py\", line 748, in _execute_activity\n    return await impl.execute_activity(input)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\.venv\\Lib\\site-packages\\temporalio\\worker\\_activity.py\", line 957, in execute_activity\n    return await input.fn(*input.args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\lab4\\activities.py\", line 83, in run_ingestion\n    return await agent_run(request)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\lab4\\activities.py\", line 68, in agent_run\n    raise ApplicationError(\"Agent provider/MCP operation failed; durable task retained\", type=\"AgentTransportFailure\")\n",
+          "applicationFailureInfo": {
+            "type": "AgentTransportFailure"
+          }
+        },
+        "workerVersion": {
+          "buildId": "c0c2405a7d10f886a76ad90e50d93322"
+        }
+      }
+    },
+    {
+      "eventId": "13",
+      "eventTime": "2026-11-28T01:56:13.945922300Z",
+      "eventType": "EVENT_TYPE_ACTIVITY_TASK_FAILED",
+      "taskId": "1048836",
+      "activityTaskFailedEventAttributes": {
+        "failure": {
+          "message": "Agent provider/MCP operation failed; durable task retained",
+          "stackTrace": "  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\.venv\\Lib\\site-packages\\temporalio\\worker\\_activity.py\", line 407, in _handle_start_activity_task\n    result = await self._execute_activity(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\.venv\\Lib\\site-packages\\temporalio\\worker\\_activity.py\", line 748, in _execute_activity\n    return await impl.execute_activity(input)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\.venv\\Lib\\site-packages\\temporalio\\worker\\_activity.py\", line 957, in execute_activity\n    return await input.fn(*input.args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\lab4\\activities.py\", line 83, in run_ingestion\n    return await agent_run(request)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\lab4\\activities.py\", line 68, in agent_run\n    raise ApplicationError(\"Agent provider/MCP operation failed; durable task retained\", type=\"AgentTransportFailure\")\n",
+          "applicationFailureInfo": {
+            "type": "AgentTransportFailure"
+          }
+        },
+        "scheduledEventId": "11",
+        "startedEventId": "12",
+        "identity": "1784@Laith",
+        "retryState": "RETRY_STATE_MAXIMUM_ATTEMPTS_REACHED"
+      }
+    },
+    {
+      "eventId": "14",
+      "eventTime": "2026-11-28T01:56:13.945922300Z",
+      "eventType": "EVENT_TYPE_WORKFLOW_TASK_SCHEDULED",
+      "taskId": "1048837",
+      "workflowTaskScheduledEventAttributes": {
+        "taskQueue": {
+          "name": "1784@Laith-b0705facbc854941aedb7708a7e487c3",
+          "kind": "TASK_QUEUE_KIND_STICKY",
+          "normalName": "itmo-lab4-demo"
+        },
+        "startToCloseTimeout": "10s",
+        "attempt": 1
+      }
+    },
+    {
+      "eventId": "15",
+      "eventTime": "2026-11-28T01:56:13.968719700Z",
+      "eventType": "EVENT_TYPE_WORKFLOW_TASK_STARTED",
+      "taskId": "1048841",
+      "workflowTaskStartedEventAttributes": {
+        "scheduledEventId": "14",
+        "identity": "1784@Laith",
+        "requestId": "32a44f9b-e32b-4de9-a7c2-642b8bb27f94",
+        "historySizeBytes": "4480",
+        "workerVersion": {
+          "buildId": "c0c2405a7d10f886a76ad90e50d93322"
+        }
+      }
+    },
+    {
+      "eventId": "16",
+      "eventTime": "2026-11-28T01:56:13.992826200Z",
+      "eventType": "EVENT_TYPE_WORKFLOW_TASK_COMPLETED",
+      "taskId": "1048845",
+      "workflowTaskCompletedEventAttributes": {
+        "scheduledEventId": "14",
+        "startedEventId": "15",
+        "identity": "1784@Laith",
+        "workerVersion": {
+          "buildId": "c0c2405a7d10f886a76ad90e50d93322"
+        },
+        "sdkMetadata": {},
+        "meteringMetadata": {}
+      }
+    },
+    {
+      "eventId": "17",
+      "eventTime": "2026-11-28T01:56:13.992826200Z",
+      "eventType": "EVENT_TYPE_WORKFLOW_EXECUTION_FAILED",
+      "taskId": "1048846",
+      "workflowExecutionFailedEventAttributes": {
+        "failure": {
+          "message": "Activity task failed",
+          "cause": {
+            "message": "Agent provider/MCP operation failed; durable task retained",
+            "stackTrace": "  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\.venv\\Lib\\site-packages\\temporalio\\worker\\_activity.py\", line 407, in _handle_start_activity_task\n    result = await self._execute_activity(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\.venv\\Lib\\site-packages\\temporalio\\worker\\_activity.py\", line 748, in _execute_activity\n    return await impl.execute_activity(input)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\.venv\\Lib\\site-packages\\temporalio\\worker\\_activity.py\", line 957, in execute_activity\n    return await input.fn(*input.args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\lab4\\activities.py\", line 83, in run_ingestion\n    return await agent_run(request)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n\n  File \"C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\lab4\\activities.py\", line 68, in agent_run\n    raise ApplicationError(\"Agent provider/MCP operation failed; durable task retained\", type=\"AgentTransportFailure\")\n",
+            "applicationFailureInfo": {
+              "type": "AgentTransportFailure"
+            }
+          },
+          "activityFailureInfo": {
+            "scheduledEventId": "11",
+            "startedEventId": "12",
+            "identity": "1784@Laith",
+            "activityType": {
+              "name": "run_ingestion"
+            },
+            "activityId": "2",
+            "retryState": "RETRY_STATE_MAXIMUM_ATTEMPTS_REACHED"
+          }
+        },
+        "retryState": "RETRY_STATE_RETRY_POLICY_NOT_SET",
+        "workflowTaskCompletedEventId": "16"
+      }
+    }
+  ]
+}

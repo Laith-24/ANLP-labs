@@ -1,0 +1,51 @@
+[
+  {
+    "file": "checkpoint.md",
+    "topic": "storage",
+    "hash": "b62bb51ceeaf5de64157aa5ed469cf336fd89e1cfedbedb3b4e8a896d48825cf",
+    "control_quote": "A persisted thread recovers conversation progress after a worker process exits.",
+    "phase": "initial"
+  },
+  {
+    "file": "identity.md",
+    "topic": "agents",
+    "hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe",
+    "control_quote": "A graph checkpoint does not make a separately published external side effect exactly once.",
+    "phase": "initial"
+  },
+  {
+    "file": "audit.md",
+    "topic": "audit",
+    "hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08",
+    "control_quote": "A retention audit must inspect every source part in its frozen scope.",
+    "phase": "initial"
+  },
+  {
+    "file": "retrieval.md",
+    "topic": "retrieval",
+    "hash": "bfffde5c879cca2777cef7feb38f32c6a7817fb868ecc1355992e697c56a7546",
+    "control_quote": "Semantic vectors help discover paraphrases, while literal grep preserves exact code matching.",
+    "phase": "initial"
+  },
+  {
+    "file": "arrival_retry.md",
+    "topic": "operations",
+    "hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef",
+    "control_quote": "A timed-out publication can have committed remotely even when the client saw no response.",
+    "phase": "arrival"
+  },
+  {
+    "file": "arrival_checkpoint.md",
+    "topic": "storage",
+    "hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987",
+    "control_quote": "Restarting a checkpointed task retains its cumulative model and tool spending.",
+    "phase": "arrival"
+  },
+  {
+    "file": "growth_solar.md",
+    "topic": "solar",
+    "hash": "7763e8bcbd909b0c5488dda8a254ac2102256b5c2e3964c63ef0cde21733b259",
+    "control_quote": "Cloud cover changes photovoltaic output, so solar forecasts require irradiance observations.",
+    "phase": "growth"
+  }
+]

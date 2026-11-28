@@ -1,0 +1,17 @@
+{
+  "status": "paused",
+  "reason": "No new evidence, ranges, queries or queue progress after 12 model calls; strategy needs review",
+  "evidence": [],
+  "ranges": {},
+  "queue": {},
+  "usage": {
+    "tokens": 35771,
+    "steps": 20,
+    "tools": 24,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 10457,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  }
+}

@@ -1,0 +1,791 @@
+{
+  "id": "fe71cf1d2a4d4d19b95e682dd1cba87c",
+  "status": "completed",
+  "limits": {
+    "tokens": 800000,
+    "steps": 300,
+    "tools": 600,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1800,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 3600,
+    "request_timeout": 20.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 121600,
+    "steps": 55,
+    "tools": 109,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 48399,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Inspect and organize the allowed incoming folder input/lab3_initial. Derive document summaries and folders from contents, move files into data/lab3 and index all text into L0/L1/L2 through MCP. Preserve IDs and bytes.",
+    "mode": "ingest",
+    "constraints": [],
+    "summary": "**Task:** Ingest and index `input/lab3_initial` into `data/lab3` (L0/L1/L2).\n**Status:** In Progress (Batch 8 verified; Batch 9 preparation complete).\n**Actions:**\n1.  **Batch 8 Verification:**\n    *   **Action:** `ingest_batch` response received (ID: `chatcmpl-tool-9ff5bc3910be818f`).\n    *   **Result:** Status `success`.\n    *   **Indexed Documents:**\n        *   `note_31.md` (ID: `89-3282de991fbf`, 9 fragments).\n        *   `note_32.md` (ID: `5d566742-da3d-4981-a1f6-2c4e36e46c31`, 9 fragments).\n    *   **Note:** Confirmed full source text fragmentation/embedding.\n2.  **Batch 9 Preparation:**\n    *   **Action:** `inspect_inputs` executed (ID: `chatcmpl-tool-a33fdd63fbd329ef`).\n    *   **Result:** Status `success`.\n    *   **Remaining Documents:** 8.\n    *   **Next Batch Candidates (Preview):**\n        *   `note_33.md` (CASE-033): \"Service recovery case 33\" (Finite retries/durable reservations). Artifact ID: `4111fc5b826aaaeb6f1e738",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:b9b47f09633862179b6149011ac691d7946c6f6f2b478923fc6309bed9e2c8f5"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:b9b47f09633862179b6149011ac691d7946c6f6f2b478923fc6309bed9e2c8f5"
+      },
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:87105d57b902dfa2d5884e25d24501b2f06a1f2e17eba7015e0936bf3aac5b3e"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:39595508654487c1d62278481b0449aded87bd184f0e348a5484a9c2b245e68c"
+      },
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:abd722614ac1b01ccd9d4a42c39c785decbf52e26918b65a5d001f80c37f7791"
+      },
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:e940e96c3343d31b87d6d922ba773a007521a115c6539470e25d46b230da80a2"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:735e11be22f46474c8804199911872cb8c3ba7939dc2ef34a4ee99fb66af9246"
+      },
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:9048b5fa3b287b8b4ba101a777b9e7e79f7aaab216ca9e7c731693b3230b4d36"
+      },
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:21a324822387ebe594cc19ca502e47cb68dd4b4b0b39cb520bbd0b69fee4732b"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:1e4aa9e6a83ec0a2f6e7dc57283cdd28bce915453347c1cb0476b5f49b1554a0"
+      },
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:df057c0007920686a7640721f866b16c260361b368e0a9d0e6bdecbe7a83f881"
+      },
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:bec667c4385d55b7b5cd38f36440caec9fd4fa0615cf06a0d632b7b8152e90bd"
+      },
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:4cbb7a509eec8d5d0ae1cec2635c143ab1bdbd3e5a2e944a100bcbad11b173ed"
+      },
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:f8fd759cfa518c97b774e9bf9663f706c45905e7a5160720f4f3d2244e86fc93"
+      }
+    ],
+    "ranges": {},
+    "evidence": [],
+    "queries": [],
+    "queue": {},
+    "artifacts": [],
+    "errors": [
+      {
+        "type": "TypeError",
+        "message": "Object of type DocumentPlan is not JSON serializable"
+      },
+      {
+        "tool": "ingest_batch",
+        "error": {
+          "type": "TimeoutError",
+          "message": "TimeoutError"
+        }
+      },
+      {
+        "tool": "ingest_batch",
+        "error": {
+          "type": "ValueError",
+          "message": "{'type': 'FileExistsError', 'message': 'Destination exists: data/lab3/audit; choose a different filename.'}"
+        }
+      },
+      {
+        "tool": "ingest_batch",
+        "error": {
+          "type": "ValueError",
+          "message": "{'type': 'FileExistsError', 'message': 'Destination exists: data/lab3/retrieval; choose a different filename.'}"
+        }
+      },
+      {
+        "tool": "ingest_batch",
+        "error": {
+          "type": "ValueError",
+          "message": "{'type': 'FileExistsError', 'message': 'Destination exists: data/lab3/storage; choose a different filename.'}"
+        }
+      }
+    ],
+    "report": null,
+    "compactions": 5,
+    "peak_context": 30926,
+    "reason": "All allowed incoming documents have complete L1/L2 records",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "ingest",
+    "corpus_id": "teaching",
+    "incoming_folder": "input/lab3_initial",
+    "ingestion_inputs": [
+      {
+        "source": "input/lab3_initial/note_01.md",
+        "hash": "4e94bdde14cd17f5f44b6be41638a901d9a7a9b4c02d2bff23f7d8a40b1d125d"
+      },
+      {
+        "source": "input/lab3_initial/note_02.md",
+        "hash": "a9f740dfdb18f17fc1f18c9759e235c4e5d5d7bc0748c54ae88de438996bcf2b"
+      },
+      {
+        "source": "input/lab3_initial/note_03.md",
+        "hash": "a3b06b503e3904e0033771dbde72c8285e909dfd2a34798629b83648abea2ceb"
+      },
+      {
+        "source": "input/lab3_initial/note_04.md",
+        "hash": "b8b03ea3b27987c7247189e7359cb8ddeb75fc92ba55bcf54946b59aee86802b"
+      },
+      {
+        "source": "input/lab3_initial/note_05.md",
+        "hash": "b84b8c324eea82964cf06c57d1db28fed524e6556e5fb090819ac8ba5015c902"
+      },
+      {
+        "source": "input/lab3_initial/note_06.md",
+        "hash": "7f0df22be2f902aecda76889f24a2aabe93afd5d784bfac46f7cde952b8c92cd"
+      },
+      {
+        "source": "input/lab3_initial/note_07.md",
+        "hash": "b697cf7e14c3f6023165c227035de6055c12a952abb7b8c88f6efad323514c85"
+      },
+      {
+        "source": "input/lab3_initial/note_08.md",
+        "hash": "a56df8edc4bd824d4956e496f9f206b9bd4b3cbbe3d3a97ee97b0d637b618a63"
+      },
+      {
+        "source": "input/lab3_initial/note_09.md",
+        "hash": "d288901729dc1a6b7d64bfdbe04b59b61586dbf69826c8506453651a3e2f5408"
+      },
+      {
+        "source": "input/lab3_initial/note_10.md",
+        "hash": "abba49e94cbc4e6da45e38d1969f621e442add79836e9643c9af52dfca3f79ed"
+      },
+      {
+        "source": "input/lab3_initial/note_11.md",
+        "hash": "cc9e00b77bbe02525df4fd320c441cc0de54a9c33948259481b46b0d21c0de73"
+      },
+      {
+        "source": "input/lab3_initial/note_12.md",
+        "hash": "071a1df3319caf4366bcedff25e1090c5666dae34f79d69dd2627a26d90c5e04"
+      },
+      {
+        "source": "input/lab3_initial/note_13.md",
+        "hash": "eab7c0d78a012949b5089f21d5fd60bb5dcc7ae7c171815dd8b87d23edec1b06"
+      },
+      {
+        "source": "input/lab3_initial/note_14.md",
+        "hash": "6ee402e2c01aad38a5f8f4307ba2fd87180ca3f98910c0eeb28f798bee8abe94"
+      },
+      {
+        "source": "input/lab3_initial/note_15.md",
+        "hash": "016347cdbfbe6503b3c8fda12d1a027f4c668434e8c34a85c65f7453ac3476bc"
+      },
+      {
+        "source": "input/lab3_initial/note_16.md",
+        "hash": "eb1bc01575d6ecf706a7d7ba7bfcbe34461f0080113c9394d3be9bd9d467c3d2"
+      },
+      {
+        "source": "input/lab3_initial/note_17.md",
+        "hash": "1a68e12603b0add7b09f882fb597f4b89d25a8c5b13263ac423752b820805ccb"
+      },
+      {
+        "source": "input/lab3_initial/note_18.md",
+        "hash": "8a489d324e45587e4d61c46c51806e090eab318b26a31e1ec13545cd4cfcc54b"
+      },
+      {
+        "source": "input/lab3_initial/note_19.md",
+        "hash": "7083bff6b432de42dc28d4e259ec9391e4a1ddc2a197536878bf2ae23845f14a"
+      },
+      {
+        "source": "input/lab3_initial/note_20.md",
+        "hash": "61b4c20c1d3fc81e27b8c24e65e89f2e98589dd6ee62e3a793cd29eb7bc753f8"
+      },
+      {
+        "source": "input/lab3_initial/note_21.md",
+        "hash": "b7210b1d4ac796aafd2fd13ddc5cfda7224e779c15c5a496d6220c066e0204fc"
+      },
+      {
+        "source": "input/lab3_initial/note_22.md",
+        "hash": "f8b3d1f23f7728f5a61a4977b70a68f0bd138c7e0d8b855a929da3c1453ed08e"
+      },
+      {
+        "source": "input/lab3_initial/note_23.md",
+        "hash": "e3523e02f251c50d73cb1b67ecf4810089c47c31f3000d5e7e5c3f4047c686ca"
+      },
+      {
+        "source": "input/lab3_initial/note_24.md",
+        "hash": "8aa976ab0f147ddc2dd479b8ed8f82de7ba7688b9039f5b823e8a396694d0035"
+      },
+      {
+        "source": "input/lab3_initial/note_25.md",
+        "hash": "76e47980b90dd2160551cdddc04f630cfce4295f4e4366a60206113e6d241f8d"
+      },
+      {
+        "source": "input/lab3_initial/note_26.md",
+        "hash": "be86ebbd86ca9f5d5d53f1739e4a1766c76c15e4f55acab3be7a83770ee71b56"
+      },
+      {
+        "source": "input/lab3_initial/note_27.md",
+        "hash": "dca6e15c5ac702f527854004f1c4e4ab36f1ee7c4cab9e9e06538dfff5ae7850"
+      },
+      {
+        "source": "input/lab3_initial/note_28.md",
+        "hash": "90c41ac53c19b104a189c12ee57f5eb71056f4033e81586c53bd5e9571915388"
+      },
+      {
+        "source": "input/lab3_initial/note_29.md",
+        "hash": "dc9977cbb5907bcef89bc3c92b59b62cbd206e74ce94889e0b99543c493761f0"
+      },
+      {
+        "source": "input/lab3_initial/note_30.md",
+        "hash": "f30a492ede10ed7969dfbf388ca0f23310945b00fc878e4e1a0433bf979691f6"
+      },
+      {
+        "source": "input/lab3_initial/note_31.md",
+        "hash": "e4a377dcd6c1fc458f52dc967e37948bf4b8d66630ae4ad027a2c90bf1e7de99"
+      },
+      {
+        "source": "input/lab3_initial/note_32.md",
+        "hash": "db63713375039065afe6b831b56c0a3cd6a89c78297ada3ddc7eb805a44dde7e"
+      },
+      {
+        "source": "input/lab3_initial/note_33.md",
+        "hash": "c9e94fddfad84f79cfb64cbaf3629a7820b710d6b15536c2f3918cc06f7e3352"
+      },
+      {
+        "source": "input/lab3_initial/note_34.md",
+        "hash": "f2fb27421c8fe8be9feb134697111b3355101de39ab3cc4dfa3ab2cefe34429f"
+      },
+      {
+        "source": "input/lab3_initial/note_35.md",
+        "hash": "9e7c01ac2a481e832365dfb303e5c3fa84d4e612e394fe30def9e5e15b1f8dee"
+      },
+      {
+        "source": "input/lab3_initial/note_36.md",
+        "hash": "7add146f268b25eb8f162463429d41f7a04ca077d4238afc5e02ab484cbe3992"
+      },
+      {
+        "source": "input/lab3_initial/note_37.md",
+        "hash": "a5d0ca65967eaebcaf1a7921c80dad3a6c158ccdc372bf395edfecdec699e483"
+      },
+      {
+        "source": "input/lab3_initial/note_38.md",
+        "hash": "bbefeda8ebde431dccf70c2ad63978de6c5ef63c608ea3e30c3f5ed0c9df8569"
+      },
+      {
+        "source": "input/lab3_initial/note_39.md",
+        "hash": "edebea61ddf9b02f117bc05e6d3ef8e976edd12f0bd2f8956a59628bde9fbbf2"
+      },
+      {
+        "source": "input/lab3_initial/note_40.md",
+        "hash": "f9df6d05d04050d28036676c608b01568f4954282cf1c9c2e90d57d665408cf8"
+      }
+    ],
+    "ingested": {
+      "input/lab3_initial/note_01.md": {
+        "document_id": "7815da6c-44df-4b0b-bd78-c6c4af8959ac",
+        "fragments": 9,
+        "current_path": "data/lab3/audit/note_01.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_02.md": {
+        "document_id": "6a5559b3-90e1-4103-84cf-98d1acd6704f",
+        "fragments": 9,
+        "current_path": "data/lab3/audit/note_02.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_03.md": {
+        "document_id": "17ff15e9-5e7f-4f00-a3a5-2a81faf5e34c",
+        "fragments": 9,
+        "current_path": "data/lab3/audit/note_03.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_04.md": {
+        "document_id": "a4507ad6-c6bb-4685-8981-9a83009d9d9c",
+        "fragments": 9,
+        "current_path": "data/lab3/audit/note_04.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_05.md": {
+        "document_id": "4fa7fde5-db50-45a5-b4a4-81b42418267c",
+        "fragments": 9,
+        "current_path": "data/lab3/audit/note_05.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_06.md": {
+        "document_id": "ea3542ec-8773-44d4-bbf3-09fe3f934a9c",
+        "fragments": 9,
+        "current_path": "data/lab3/audit/note_06.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_07.md": {
+        "document_id": "6b4a45b0-8159-4ece-94e9-999b85a29437",
+        "fragments": 9,
+        "current_path": "data/lab3/audit/note_07.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_08.md": {
+        "document_id": "14a5dcda-72d3-4e28-b77f-a1de2add1d40",
+        "fragments": 9,
+        "current_path": "data/lab3/audit/note_08.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_09.md": {
+        "document_id": "711e8a7d-9760-40c0-9fd5-ee23f4efe297",
+        "fragments": 9,
+        "current_path": "data/lab3/retrieval/note_09.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_10.md": {
+        "document_id": "d6850777-a66b-485f-8da2-2b9239d60cc4",
+        "fragments": 9,
+        "current_path": "data/lab3/retrieval/note_10.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_11.md": {
+        "document_id": "ffdc4b56-388a-4570-93cb-bee2b3bd799f",
+        "fragments": 9,
+        "current_path": "data/lab3/retrieval/note_11.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_12.md": {
+        "document_id": "5f2e21df-63a9-4a11-9524-a11fe7ce1835",
+        "fragments": 9,
+        "current_path": "data/lab3/retrieval/note_12.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_13.md": {
+        "document_id": "18f86bd3-2a6a-4ccd-98e3-f6ea4a908e5d",
+        "fragments": 9,
+        "current_path": "data/lab3/retrieval/note_13.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_14.md": {
+        "document_id": "f0df4972-92a1-48d2-955c-fba1b2e097ae",
+        "fragments": 9,
+        "current_path": "data/lab3/storage/note_14.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_15.md": {
+        "document_id": "b2509d51-5869-4600-9f2f-2e6be28608bc",
+        "fragments": 9,
+        "current_path": "data/lab3/agents/note_15.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_16.md": {
+        "document_id": "87678e4e-592b-430e-a385-e0ba3366f1ed",
+        "fragments": 9,
+        "current_path": "data/lab3/operations/note_16.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_17.md": {
+        "document_id": "a911851e-7ece-46ec-8124-7c908285a7a6",
+        "fragments": 9,
+        "current_path": "data/lab3/storage/note_17.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_18.md": {
+        "document_id": "8a153147-999f-429d-9adf-5091945697a4",
+        "fragments": 9,
+        "current_path": "data/lab3/storage/note_18.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_19.md": {
+        "document_id": "ee907281-7921-4513-9970-0bfe15fd22fe",
+        "fragments": 9,
+        "current_path": "data/lab3/storage/note_19.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_20.md": {
+        "document_id": "2931f4d8-d170-447e-9173-b3f596ff6873",
+        "fragments": 9,
+        "current_path": "data/lab3/storage/note_20.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_21.md": {
+        "document_id": "24a69c85-70b8-4882-823d-fdbcdeb04107",
+        "fragments": 9,
+        "current_path": "data/lab3/storage/note_21.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_22.md": {
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+        "fragments": 9,
+        "current_path": "data/lab3/storage/note_22.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_23.md": {
+        "document_id": "b27aa4b1-2f80-4ed3-a39f-40db2cca4ea4",
+        "fragments": 9,
+        "current_path": "data/lab3/storage/note_23.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_24.md": {
+        "document_id": "f16262a9-468c-4880-b5ff-e9bc98e9fd4d",
+        "fragments": 9,
+        "current_path": "data/lab3/storage/note_24.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_25.md": {
+        "document_id": "bf539333-7014-4762-8603-a74363d5a530",
+        "fragments": 9,
+        "current_path": "data/lab3/agents/note_25.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_26.md": {
+        "document_id": "3d540199-99c3-455c-ab69-07360b676a9e",
+        "fragments": 9,
+        "current_path": "data/lab3/agents/note_26.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_27.md": {
+        "document_id": "095eaace-eb07-4856-b834-fa289a27887f",
+        "fragments": 9,
+        "current_path": "data/lab3/agents/note_27.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_28.md": {
+        "document_id": "ab82e650-6d11-4043-a036-106e86d410f4",
+        "fragments": 9,
+        "current_path": "data/lab3/agents/note_28.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_29.md": {
+        "document_id": "449accb8-33d1-4959-9e66-a2b6eddd1811",
+        "fragments": 9,
+        "current_path": "data/lab3/agents/note_29.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_30.md": {
+        "document_id": "9eaf963b-0b7f-4505-9bf3-782eb5bdd3ce",
+        "fragments": 9,
+        "current_path": "data/lab3/agents/note_30.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_31.md": {
+        "document_id": "0e9672b4-6b2c-4e69-8889-3282de991fbf",
+        "fragments": 9,
+        "current_path": "data/lab3/agents/note_31.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_32.md": {
+        "document_id": "5d566742-da3d-4981-a1f6-2c4e36e46c31",
+        "fragments": 9,
+        "current_path": "data/lab3/agents/note_32.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_33.md": {
+        "document_id": "f4c8fb4a-95bf-4a67-b7df-7160774e0e6b",
+        "fragments": 9,
+        "current_path": "data/lab3/operations/note_33.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_34.md": {
+        "document_id": "9cd5bfa7-3fdc-4982-873f-b19c69983cd5",
+        "fragments": 9,
+        "current_path": "data/lab3/operations/note_34.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_35.md": {
+        "document_id": "be01882c-a5cd-43b9-8ae3-f33572c16355",
+        "fragments": 9,
+        "current_path": "data/lab3/operations/note_35.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_36.md": {
+        "document_id": "41fb7eff-208a-41cd-a59b-376202b6be88",
+        "fragments": 9,
+        "current_path": "data/lab3/operations/note_36.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_37.md": {
+        "document_id": "52c7970a-9e98-4523-b551-183afea10b7b",
+        "fragments": 9,
+        "current_path": "data/lab3/operations/note_37.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_38.md": {
+        "document_id": "274f8eab-ad60-4a78-9dd6-8acc5eba37bf",
+        "fragments": 9,
+        "current_path": "data/lab3/operations/note_38.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_39.md": {
+        "document_id": "942340df-dbce-4801-926e-4ec38e4e90f5",
+        "fragments": 9,
+        "current_path": "data/lab3/operations/note_39.md",
+        "status": "indexed"
+      },
+      "input/lab3_initial/note_40.md": {
+        "document_id": "010b6e50-252c-4d36-be17-2478ec5351d0",
+        "fragments": 9,
+        "current_path": "data/lab3/operations/note_40.md",
+        "status": "indexed"
+      }
+    },
+    "inspected": [
+      "input/lab3_initial/note_37.md",
+      "input/lab3_initial/note_38.md",
+      "input/lab3_initial/note_39.md",
+      "input/lab3_initial/note_40.md"
+    ],
+    "children": [],
+    "stagnant_calls": 0,
+    "corpus_progress_signature": [
+      40,
+      [
+        "input/lab3_initial/note_37.md",
+        "input/lab3_initial/note_38.md",
+        "input/lab3_initial/note_39.md",
+        "input/lab3_initial/note_40.md"
+      ],
+      0,
+      0,
+      0,
+      null,
+      null,
+      null
+    ],
+    "progress_signature": null,
+    "partial_result": {
+      "artifact_id": "2b16c437ad5e21c743bf52039722da0eafd153b736f2b3a147645cf15fa4cb6c",
+      "path": ".harness/artifacts/2b16c437ad5e21c743bf52039722da0eafd153b736f2b3a147645cf15fa4cb6c.txt",
+      "characters": 350,
+      "kind": "progress"
+    },
+    "moved_inputs": {
+      "input/lab3_initial/note_01.md": {
+        "destination": "data/lab3/audit/note_01.md",
+        "document_id": "7815da6c-44df-4b0b-bd78-c6c4af8959ac"
+      },
+      "input/lab3_initial/note_02.md": {
+        "destination": "data/lab3/audit/note_02.md",
+        "document_id": "6a5559b3-90e1-4103-84cf-98d1acd6704f"
+      },
+      "input/lab3_initial/note_03.md": {
+        "destination": "data/lab3/audit/note_03.md",
+        "document_id": "17ff15e9-5e7f-4f00-a3a5-2a81faf5e34c"
+      },
+      "input/lab3_initial/note_04.md": {
+        "destination": "data/lab3/audit/note_04.md",
+        "document_id": "a4507ad6-c6bb-4685-8981-9a83009d9d9c"
+      },
+      "input/lab3_initial/note_05.md": {
+        "destination": "data/lab3/audit/note_05.md",
+        "document_id": "4fa7fde5-db50-45a5-b4a4-81b42418267c"
+      },
+      "input/lab3_initial/note_06.md": {
+        "destination": "data/lab3/audit/note_06.md",
+        "document_id": "ea3542ec-8773-44d4-bbf3-09fe3f934a9c"
+      },
+      "input/lab3_initial/note_07.md": {
+        "destination": "data/lab3/audit/note_07.md",
+        "document_id": "6b4a45b0-8159-4ece-94e9-999b85a29437"
+      },
+      "input/lab3_initial/note_08.md": {
+        "destination": "data/lab3/audit/note_08.md",
+        "document_id": "14a5dcda-72d3-4e28-b77f-a1de2add1d40"
+      },
+      "input/lab3_initial/note_09.md": {
+        "destination": "data/lab3/retrieval/note_09.md",
+        "document_id": "711e8a7d-9760-40c0-9fd5-ee23f4efe297"
+      },
+      "input/lab3_initial/note_10.md": {
+        "destination": "data/lab3/retrieval/note_10.md",
+        "document_id": "d6850777-a66b-485f-8da2-2b9239d60cc4"
+      },
+      "input/lab3_initial/note_11.md": {
+        "destination": "data/lab3/retrieval/note_11.md",
+        "document_id": "ffdc4b56-388a-4570-93cb-bee2b3bd799f"
+      },
+      "input/lab3_initial/note_12.md": {
+        "destination": "data/lab3/retrieval/note_12.md",
+        "document_id": "5f2e21df-63a9-4a11-9524-a11fe7ce1835"
+      },
+      "input/lab3_initial/note_13.md": {
+        "destination": "data/lab3/retrieval/note_13.md",
+        "document_id": "18f86bd3-2a6a-4ccd-98e3-f6ea4a908e5d"
+      },
+      "input/lab3_initial/note_14.md": {
+        "destination": "data/lab3/storage/note_14.md",
+        "document_id": "f0df4972-92a1-48d2-955c-fba1b2e097ae"
+      },
+      "input/lab3_initial/note_15.md": {
+        "destination": "data/lab3/agents/note_15.md",
+        "document_id": "b2509d51-5869-4600-9f2f-2e6be28608bc"
+      },
+      "input/lab3_initial/note_16.md": {
+        "destination": "data/lab3/operations/note_16.md",
+        "document_id": "87678e4e-592b-430e-a385-e0ba3366f1ed"
+      },
+      "input/lab3_initial/note_17.md": {
+        "destination": "data/lab3/storage/note_17.md",
+        "document_id": "a911851e-7ece-46ec-8124-7c908285a7a6"
+      },
+      "input/lab3_initial/note_18.md": {
+        "destination": "data/lab3/storage/note_18.md",
+        "document_id": "8a153147-999f-429d-9adf-5091945697a4"
+      },
+      "input/lab3_initial/note_19.md": {
+        "destination": "data/lab3/storage/note_19.md",
+        "document_id": "ee907281-7921-4513-9970-0bfe15fd22fe"
+      },
+      "input/lab3_initial/note_20.md": {
+        "destination": "data/lab3/storage/note_20.md",
+        "document_id": "2931f4d8-d170-447e-9173-b3f596ff6873"
+      },
+      "input/lab3_initial/note_21.md": {
+        "destination": "data/lab3/storage/note_21.md",
+        "document_id": "24a69c85-70b8-4882-823d-fdbcdeb04107"
+      },
+      "input/lab3_initial/note_22.md": {
+        "destination": "data/lab3/storage/note_22.md",
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4"
+      },
+      "input/lab3_initial/note_23.md": {
+        "destination": "data/lab3/storage/note_23.md",
+        "document_id": "b27aa4b1-2f80-4ed3-a39f-40db2cca4ea4"
+      },
+      "input/lab3_initial/note_24.md": {
+        "destination": "data/lab3/storage/note_24.md",
+        "document_id": "f16262a9-468c-4880-b5ff-e9bc98e9fd4d"
+      },
+      "input/lab3_initial/note_25.md": {
+        "destination": "data/lab3/agents/note_25.md",
+        "document_id": "bf539333-7014-4762-8603-a74363d5a530"
+      },
+      "input/lab3_initial/note_26.md": {
+        "destination": "data/lab3/agents/note_26.md",
+        "document_id": "3d540199-99c3-455c-ab69-07360b676a9e"
+      },
+      "input/lab3_initial/note_27.md": {
+        "destination": "data/lab3/agents/note_27.md",
+        "document_id": "095eaace-eb07-4856-b834-fa289a27887f"
+      },
+      "input/lab3_initial/note_28.md": {
+        "destination": "data/lab3/agents/note_28.md",
+        "document_id": "ab82e650-6d11-4043-a036-106e86d410f4"
+      },
+      "input/lab3_initial/note_29.md": {
+        "destination": "data/lab3/agents/note_29.md",
+        "document_id": "449accb8-33d1-4959-9e66-a2b6eddd1811"
+      },
+      "input/lab3_initial/note_30.md": {
+        "destination": "data/lab3/agents/note_30.md",
+        "document_id": "9eaf963b-0b7f-4505-9bf3-782eb5bdd3ce"
+      },
+      "input/lab3_initial/note_31.md": {
+        "destination": "data/lab3/agents/note_31.md",
+        "document_id": "0e9672b4-6b2c-4e69-8889-3282de991fbf"
+      },
+      "input/lab3_initial/note_32.md": {
+        "destination": "data/lab3/agents/note_32.md",
+        "document_id": "5d566742-da3d-4981-a1f6-2c4e36e46c31"
+      },
+      "input/lab3_initial/note_33.md": {
+        "destination": "data/lab3/operations/note_33.md",
+        "document_id": "f4c8fb4a-95bf-4a67-b7df-7160774e0e6b"
+      },
+      "input/lab3_initial/note_34.md": {
+        "destination": "data/lab3/operations/note_34.md",
+        "document_id": "9cd5bfa7-3fdc-4982-873f-b19c69983cd5"
+      },
+      "input/lab3_initial/note_35.md": {
+        "destination": "data/lab3/operations/note_35.md",
+        "document_id": "be01882c-a5cd-43b9-8ae3-f33572c16355"
+      },
+      "input/lab3_initial/note_36.md": {
+        "destination": "data/lab3/operations/note_36.md",
+        "document_id": "41fb7eff-208a-41cd-a59b-376202b6be88"
+      },
+      "input/lab3_initial/note_37.md": {
+        "destination": "data/lab3/operations/note_37.md",
+        "document_id": "52c7970a-9e98-4523-b551-183afea10b7b"
+      },
+      "input/lab3_initial/note_38.md": {
+        "destination": "data/lab3/operations/note_38.md",
+        "document_id": "274f8eab-ad60-4a78-9dd6-8acc5eba37bf"
+      },
+      "input/lab3_initial/note_39.md": {
+        "destination": "data/lab3/operations/note_39.md",
+        "document_id": "942340df-dbce-4801-926e-4ec38e4e90f5"
+      },
+      "input/lab3_initial/note_40.md": {
+        "destination": "data/lab3/operations/note_40.md",
+        "document_id": "010b6e50-252c-4d36-be17-2478ec5351d0"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "reason": "All allowed incoming documents have complete L1/L2 records",
+  "evidence": [],
+  "ranges": {},
+  "queue": {},
+  "usage": {
+    "tokens": 1971,
+    "steps": 2,
+    "tools": 4,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 0,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  }
+}

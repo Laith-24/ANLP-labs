@@ -1,0 +1,79 @@
+{
+  "local": {
+    "task_id": "481224c40113459490002b56dba29174",
+    "status": "completed",
+    "usage": {
+      "tokens": 212934,
+      "steps": 63,
+      "tools": 46,
+      "search_calls": 0,
+      "http_requests": 0,
+      "compaction_tokens": 57064,
+      "failed_attempts": 0,
+      "cache_hits": 0
+    },
+    "peak_context_estimate": 25755,
+    "compactions": 13,
+    "verified_control_facts": 5,
+    "evidence": 7,
+    "queries": 0,
+    "discovered": 0,
+    "read_sources": 0,
+    "process_ids": [
+      1908,
+      28696
+    ],
+    "seconds": 153.063
+  },
+  "web": {
+    "task_id": "34e35f3726ce45a3ac6984ad4d3646c0",
+    "status": "completed",
+    "usage": {
+      "tokens": 152068,
+      "steps": 51,
+      "tools": 30,
+      "search_calls": 4,
+      "http_requests": 11,
+      "compaction_tokens": 39351,
+      "failed_attempts": 4,
+      "cache_hits": 0
+    },
+    "peak_context_estimate": 30463,
+    "compactions": 6,
+    "verified_control_facts": 0,
+    "evidence": 5,
+    "queries": 4,
+    "discovered": 40,
+    "read_sources": 7,
+    "process_ids": [
+      980,
+      4964
+    ],
+    "seconds": 112.921
+  },
+  "baseline": {
+    "success": false,
+    "tokens": 888164,
+    "tool_calls": 90,
+    "seconds": 77.234,
+    "peak_context_estimate": 338207,
+    "facts_retained": 1,
+    "source_verified_facts": 1
+  },
+  "partial_research_run": {
+    "task_id": "95ce8f970e954b2aa46cbf8ac8107caf",
+    "status": "paused",
+    "usage": {
+      "tokens": 437518,
+      "steps": 176,
+      "tools": 112,
+      "search_calls": 12,
+      "http_requests": 5,
+      "compaction_tokens": 127582,
+      "failed_attempts": 0,
+      "cache_hits": 1
+    },
+    "reason": "User requested pause",
+    "note": "Budget stops/limit raises and unsuccessful source validation retained as partial evidence; not a completed task."
+  }
+}

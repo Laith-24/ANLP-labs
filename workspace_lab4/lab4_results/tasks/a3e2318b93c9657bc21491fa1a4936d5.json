@@ -1,0 +1,526 @@
+{
+  "id": "a3e2318b93c9657bc21491fa1a4936d5",
+  "status": "completed",
+  "limits": {
+    "tokens": 400000,
+    "steps": 160,
+    "tools": 240,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1800,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 7200,
+    "request_timeout": 60.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 172921,
+    "steps": 38,
+    "tools": 29,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 29993,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Read L1 for EVERY frozen source document, derive related topics, read L2 evidence, merge related topics and save a source-backed corpus topic report. Generated reports are excluded.",
+    "mode": "topics",
+    "constraints": [],
+    "summary": "**Research Activity Summary**\n\n*   **Objective:** Generate a source-backed corpus topic report by reading L1 for all frozen source documents, deriving related topics, reading L2 evidence, and merging related topics.\n*   **Current Status:** In progress.\n*   **Actions Taken:**\n    1.  **Document 1 Processing (`431d916c-cbe3-4d3f-9f85-0a0388958093`):**\n        *   **Title:** \"Solar energy forecasting\"\n        *   **Path:** `data/lab3/audit/growth_solar.md`\n        *   **L1 Summary:** Solar energy forecasting teaching note. Cloud cover changes photovoltaic output, so solar forecasts require irradiance observations. Evaluate solar forecasts on future time periods rather than shuffled observations.\n        *   **L2 Evidence Read:** Fragment `3841524cffc369d066c7082267e7db02c78102ad84f22f983b46fb1014bc5dd0` (Purpose section).\n            *   **Quote:** \"Cloud cover changes photovoltaic output, so solar forecasts require irradiance observations.\"\n            *   **Hash:** `7763e8bcbd909b0c5488dda8a254ac2102256b5c2e39ee-66a5-750b-9fff-d006a11512",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:4f7396a6dd19795eed83fe4ded3f1bdea9ba75c5326f2e3532d2bf3d5caf2507"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:ed03098bf3ac3d95c90d26dfc5fc63d68f505f11290072f0e5475b7d86034891"
+      },
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:a445f63b1ec2661e2cb0821670acb4c099c1eb53c713991224eb9f4db3392cbe"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:3836c6adad08acc71be7e925d99a7d5ec37f338044467ce4e5a26cec681e6738"
+      },
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:a0c3ee6029941e3a3d28a445d27a6ac4cd681888a61e6f2a44c7e2974c623eb0"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:fd1b56c4c654aa8034b420a0b22a01dee9b9d46d0079a04661521917d5615160"
+      },
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:b735dcc303bfdb0758c76d1d404d6c54c50d9230b795c5d82f58c5efe28772ac"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:d6e7f010a596dc2179d077f6ef38660434533aac9ca23febd002e6eeded76bcb"
+      },
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:4ae108db55d43665751577bfb793d33f258ec9603ffa7cfdc2075893acb2cc42"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:6f861cee645db8e14e3609a1ef4d498789677a01d535b02bf75eea78ae12d840"
+      },
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:2653bf10faf79d01aac558092b49686bd725aac174a4f5a704cc0b4daf3200d5"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:072ba1e5d0c91f9e2b2152f57801af90218c62c84c203549537aa1486f535121"
+      },
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:f005be5ea9649d988bffb27fe5f6a16f6dd04229c4a6349f620b7bf556d71be0"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:0b7700525c296d0f0cdcbcd2e6d6d10ced16ecba216f139dc1cfa143778aa7a9"
+      },
+      {
+        "tool": "finish_topics",
+        "operation": "finish_topics:18813c6698117aa098f202073c751208b4c82b03a75fc3c9f168ebe65529b86d"
+      }
+    ],
+    "ranges": {},
+    "evidence": [
+      {
+        "document_id": "431d916c-cbe3-4d3f-9f85-0a0388958093",
+        "fragment_id": "3841524cffc369d066c7082267e7db02c78102ad84f22f983b46fb1014bc5dd0",
+        "content_hash": "7763e8bcbd909b0c5488dda8a254ac2102256b5c2e3964c63ef0cde21733b259",
+        "quote": "Cloud cover changes photovoltaic output, so solar forecasts require irradiance observations.",
+        "current_path": "data/lab3/audit/growth_solar.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+        "fragment_id": "c5e4a5f9211705d229820726e29b61e847576945e306533bc0f772958e74305a",
+        "content_hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08",
+        "quote": "A retention audit must inspect every source part in its frozen scope.",
+        "current_path": "data/lab3/audit/audit.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+        "fragment_id": "7200f2233dd40ba9a97bd0451d33c6ab503dd42457d0979109eb6c6519270455",
+        "content_hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef",
+        "quote": "A timed-out publication can have committed remotely even when the client saw no response.",
+        "current_path": "data/lab3/operations/arrival_retry.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "fragment_id": "45f736c1e2592a87010e4933128b7ef1625340f4c51615d2a381bb90995706a0",
+        "content_hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe",
+        "quote": "A graph checkpoint does not make a separately published external side effect exactly once.",
+        "current_path": "data/lab3/agents/identity.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+        "fragment_id": "1220b57fdaab2e42331b100d382a688fb2f6ee865c78c13d993b1a144bab07a6",
+        "content_hash": "b62bb51ceeaf5de64157aa5ed469cf336fd89e1cfedbedb3b4e8a896d48825cf",
+        "quote": "A persisted thread recovers conversation progress after a worker process exits.",
+        "current_path": "data/lab3/operations/checkpoint.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+        "fragment_id": "a577238fa25397c3d8c6bcdb777ab7be0ab5fae4658ba4215af9aa05a184d392",
+        "content_hash": "bfffde5c879cca2777cef7feb38f32c6a7817fb868ecc1355992e697c56a7546",
+        "quote": "Semantic vectors help discover paraphrases, while literal grep preserves exact code matching.",
+        "current_path": "data/lab3/retrieval/retrieval.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+        "fragment_id": "c8aa0a99f946aa5bfcb5562edf92e77f2bf787e766f6fe577fe9e67adaf8d1ed",
+        "content_hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987",
+        "quote": "Restarting a checkpointed task retains its cumulative model and tool spending.",
+        "current_path": "data/lab3/storage/arrival_checkpoint.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      }
+    ],
+    "queries": [],
+    "queue": {},
+    "artifacts": [],
+    "errors": [],
+    "report": {
+      "artifact_id": "a24ee16a074de485bc3acb3b5cfe26b13423dcd6d588ae9f411246f492e9936d",
+      "path": ".harness/artifacts/a24ee16a074de485bc3acb3b5cfe26b13423dcd6d588ae9f411246f492e9936d.txt",
+      "characters": 7918,
+      "kind": "topic_report"
+    },
+    "compactions": 4,
+    "peak_context": 31914,
+    "reason": "Every frozen L1 assessed and merged into source-backed topics",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "topics",
+    "corpus_id": "lab4_demo",
+    "frozen_documents": [
+      {
+        "document_id": "431d916c-cbe3-4d3f-9f85-0a0388958093",
+        "current_path": "data/lab3/audit/growth_solar.md",
+        "title": "Solar energy forecasting",
+        "content_hash": "7763e8bcbd909b0c5488dda8a254ac2102256b5c2e3964c63ef0cde21733b259"
+      },
+      {
+        "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+        "current_path": "data/lab3/audit/audit.md",
+        "title": "Retention audit coverage",
+        "content_hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08"
+      },
+      {
+        "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+        "current_path": "data/lab3/operations/arrival_retry.md",
+        "title": "Service recovery after a timeout",
+        "content_hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef"
+      },
+      {
+        "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "current_path": "data/lab3/agents/identity.md",
+        "title": "Idempotent external publication",
+        "content_hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe"
+      },
+      {
+        "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+        "current_path": "data/lab3/operations/checkpoint.md",
+        "title": "Durable checkpoint recovery",
+        "content_hash": "b62bb51ceeaf5de64157aa5ed469cf336fd89e1cfedbedb3b4e8a896d48825cf"
+      },
+      {
+        "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+        "current_path": "data/lab3/retrieval/retrieval.md",
+        "title": "Semantic search navigation",
+        "content_hash": "bfffde5c879cca2777cef7feb38f32c6a7817fb868ecc1355992e697c56a7546"
+      },
+      {
+        "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+        "current_path": "data/lab3/storage/arrival_checkpoint.md",
+        "title": "Checkpoint resource accounting",
+        "content_hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987"
+      }
+    ],
+    "period": "2026-11-28T02:14:00.120404+00:00",
+    "workflow_id": "itmo-lab4-demo-merged-run-2026-11-28T02:14:00Z",
+    "assessments": {
+      "431d916c-cbe3-4d3f-9f85-0a0388958093": {
+        "document_id": "431d916c-cbe3-4d3f-9f85-0a0388958093",
+        "topic": "Solar energy forecasting",
+        "description": "Solar forecasting depends on irradiance observations because cloud cover affects photovoltaic output.",
+        "evidence": {
+          "document_id": "431d916c-cbe3-4d3f-9f85-0a0388958093",
+          "fragment_id": "3841524cffc369d066c7082267e7db02c78102ad84f22f983b46fb1014bc5dd0",
+          "content_hash": "7763e8bcbd909b0c5488dda8a254ac2102256b5c2e3964c63ef0cde21733b259",
+          "quote": "Cloud cover changes photovoltaic output, so solar forecasts require irradiance observations.",
+          "current_path": "data/lab3/audit/growth_solar.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      },
+      "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d": {
+        "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+        "topic": "Retention audit coverage",
+        "description": "Retention audits must inspect every source part within the frozen scope, not just a single page.",
+        "evidence": {
+          "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+          "fragment_id": "c5e4a5f9211705d229820726e29b61e847576945e306533bc0f772958e74305a",
+          "content_hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08",
+          "quote": "A retention audit must inspect every source part in its frozen scope.",
+          "current_path": "data/lab3/audit/audit.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      },
+      "96981814-58f5-464a-b12a-70c9048e24e1": {
+        "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+        "topic": "Service recovery after a timeout",
+        "description": "A timed-out publication may have committed remotely even when the client saw no response.",
+        "evidence": {
+          "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+          "fragment_id": "7200f2233dd40ba9a97bd0451d33c6ab503dd42457d0979109eb6c6519270455",
+          "content_hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef",
+          "quote": "A timed-out publication can have committed remotely even when the client saw no response.",
+          "current_path": "data/lab3/operations/arrival_retry.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      },
+      "9b275901-e01a-40fe-9936-fb31e82f9548": {
+        "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "topic": "Idempotent external publication",
+        "description": "A graph checkpoint does not make a separately published external side effect exactly once.",
+        "evidence": {
+          "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+          "fragment_id": "45f736c1e2592a87010e4933128b7ef1625340f4c51615d2a381bb90995706a0",
+          "content_hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe",
+          "quote": "A graph checkpoint does not make a separately published external side effect exactly once.",
+          "current_path": "data/lab3/agents/identity.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      },
+      "9bdd0174-0251-4c1d-923b-5d3209afe84f": {
+        "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+        "topic": "Durable checkpoint recovery",
+        "description": "Persisted threads recover conversation progress after a worker process exits by checkpointing before acknowledging completed steps.",
+        "evidence": {
+          "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+          "fragment_id": "1220b57fdaab2e42331b100d382a688fb2f6ee865c78c13d993b1a144bab07a6",
+          "content_hash": "b62bb51ceeaf5de64157aa5ed469cf336fd89e1cfedbedb3b4e8a896d48825cf",
+          "quote": "A persisted thread recovers conversation progress after a worker process exits.",
+          "current_path": "data/lab3/operations/checkpoint.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      },
+      "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0": {
+        "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+        "topic": "Semantic search navigation",
+        "description": "Semantic vectors help discover paraphrases, while literal grep preserves exact code matching.",
+        "evidence": {
+          "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+          "fragment_id": "a577238fa25397c3d8c6bcdb777ab7be0ab5fae4658ba4215af9aa05a184d392",
+          "content_hash": "bfffde5c879cca2777cef7feb38f32c6a7817fb868ecc1355992e697c56a7546",
+          "quote": "Semantic vectors help discover paraphrases, while literal grep preserves exact code matching.",
+          "current_path": "data/lab3/retrieval/retrieval.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      },
+      "f2264103-21fc-4545-b24f-0c4c47e5fcd7": {
+        "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+        "topic": "Checkpoint resource accounting",
+        "description": "Restarting a checkpointed task retains its cumulative model and tool spending.",
+        "evidence": {
+          "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+          "fragment_id": "c8aa0a99f946aa5bfcb5562edf92e77f2bf787e766f6fe577fe9e67adaf8d1ed",
+          "content_hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987",
+          "quote": "Restarting a checkpointed task retains its cumulative model and tool spending.",
+          "current_path": "data/lab3/storage/arrival_checkpoint.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      }
+    },
+    "issued_document": null,
+    "l1_examined": [
+      "431d916c-cbe3-4d3f-9f85-0a0388958093",
+      "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+      "96981814-58f5-464a-b12a-70c9048e24e1",
+      "9b275901-e01a-40fe-9936-fb31e82f9548",
+      "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+      "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+      "f2264103-21fc-4545-b24f-0c4c47e5fcd7"
+    ],
+    "children": [],
+    "max_topics": 5,
+    "stagnant_calls": 0,
+    "topic_progress_signature": [
+      7,
+      null,
+      7
+    ],
+    "progress_signature": [
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    "corpus_progress_signature": [
+      0,
+      [],
+      0,
+      7,
+      0,
+      null,
+      null,
+      null
+    ],
+    "issued_l1": null,
+    "navigation": {
+      "read_l2": 7
+    },
+    "read_fragments": {
+      "3841524cffc369d066c7082267e7db02c78102ad84f22f983b46fb1014bc5dd0": {
+        "document_id": "431d916c-cbe3-4d3f-9f85-0a0388958093",
+        "start_line": 4,
+        "end_line": 6
+      },
+      "c5e4a5f9211705d229820726e29b61e847576945e306533bc0f772958e74305a": {
+        "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+        "start_line": 4,
+        "end_line": 6
+      },
+      "7200f2233dd40ba9a97bd0451d33c6ab503dd42457d0979109eb6c6519270455": {
+        "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+        "start_line": 4,
+        "end_line": 6
+      },
+      "45f736c1e2592a87010e4933128b7ef1625340f4c51615d2a381bb90995706a0": {
+        "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "start_line": 4,
+        "end_line": 6
+      },
+      "1220b57fdaab2e42331b100d382a688fb2f6ee865c78c13d993b1a144bab07a6": {
+        "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+        "start_line": 4,
+        "end_line": 6
+      },
+      "a577238fa25397c3d8c6bcdb777ab7be0ab5fae4658ba4215af9aa05a184d392": {
+        "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+        "start_line": 4,
+        "end_line": 6
+      },
+      "c8aa0a99f946aa5bfcb5562edf92e77f2bf787e766f6fe577fe9e67adaf8d1ed": {
+        "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+        "start_line": 4,
+        "end_line": 6
+      }
+    },
+    "read_fragments_current": {
+      "3841524cffc369d066c7082267e7db02c78102ad84f22f983b46fb1014bc5dd0": "431d916c-cbe3-4d3f-9f85-0a0388958093",
+      "c5e4a5f9211705d229820726e29b61e847576945e306533bc0f772958e74305a": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+      "7200f2233dd40ba9a97bd0451d33c6ab503dd42457d0979109eb6c6519270455": "96981814-58f5-464a-b12a-70c9048e24e1",
+      "45f736c1e2592a87010e4933128b7ef1625340f4c51615d2a381bb90995706a0": "9b275901-e01a-40fe-9936-fb31e82f9548",
+      "1220b57fdaab2e42331b100d382a688fb2f6ee865c78c13d993b1a144bab07a6": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+      "a577238fa25397c3d8c6bcdb777ab7be0ab5fae4658ba4215af9aa05a184d392": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+      "c8aa0a99f946aa5bfcb5562edf92e77f2bf787e766f6fe577fe9e67adaf8d1ed": "f2264103-21fc-4545-b24f-0c4c47e5fcd7"
+    },
+    "topics": [
+      {
+        "title": "Durable checkpointing and recovery",
+        "description": "Checkpointing preserves task state, conversation progress and cumulative resource spending across worker restarts.",
+        "document_ids": [
+          "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+          "f2264103-21fc-4545-b24f-0c4c47e5fcd7"
+        ]
+      },
+      {
+        "title": "Idempotent external publication and retry",
+        "description": "Timeouts and checkpoints do not guarantee exactly-once external side effects, so publication must be made idempotent.",
+        "document_ids": [
+          "96981814-58f5-464a-b12a-70c9048e24e1",
+          "9b275901-e01a-40fe-9936-fb31e82f9548"
+        ]
+      },
+      {
+        "title": "Retrieval method selection",
+        "description": "Semantic vectors and literal grep serve different search needs, with vectors for paraphrases and grep for exact code matching.",
+        "document_ids": [
+          "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0"
+        ]
+      },
+      {
+        "title": "Retention audit coverage",
+        "description": "Retention audits must inspect every source part within the frozen scope rather than only a single page.",
+        "document_ids": [
+          "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d"
+        ]
+      },
+      {
+        "title": "Solar energy forecasting",
+        "description": "Solar forecasting depends on irradiance observations because cloud cover affects photovoltaic output.",
+        "document_ids": [
+          "431d916c-cbe3-4d3f-9f85-0a0388958093"
+        ]
+      }
+    ],
+    "partial_result": {
+      "artifact_id": "72ad5dcc9a9e2c81b43db5cc6021914360e6521131df86fa48e2d38ab44023b9",
+      "path": ".harness/artifacts/72ad5dcc9a9e2c81b43db5cc6021914360e6521131df86fa48e2d38ab44023b9.txt",
+      "characters": 3864,
+      "kind": "progress"
+    }
+  }
+}

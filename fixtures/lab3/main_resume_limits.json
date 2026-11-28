@@ -1,0 +1,5 @@
+{
+  "tokens": 2000000,
+  "request_timeout": 60,
+  "deadline_seconds": 7200
+}

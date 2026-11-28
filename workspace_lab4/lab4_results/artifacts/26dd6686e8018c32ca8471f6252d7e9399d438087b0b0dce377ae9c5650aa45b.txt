@@ -1,0 +1,95 @@
+{
+  "status": "completed",
+  "reason": "Every frozen L1 assessed and merged into source-backed topics",
+  "evidence": [
+    {
+      "document_id": "431d916c-cbe3-4d3f-9f85-0a0388958093",
+      "fragment_id": "3841524cffc369d066c7082267e7db02c78102ad84f22f983b46fb1014bc5dd0",
+      "content_hash": "7763e8bcbd909b0c5488dda8a254ac2102256b5c2e3964c63ef0cde21733b259",
+      "quote": "Cloud cover changes photovoltaic output, so solar forecasts require irradiance observations.",
+      "current_path": "data/lab3/audit/growth_solar.md",
+      "start_line": 5,
+      "end_line": 5,
+      "start_page": 0,
+      "end_page": 0
+    },
+    {
+      "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+      "fragment_id": "c5e4a5f9211705d229820726e29b61e847576945e306533bc0f772958e74305a",
+      "content_hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08",
+      "quote": "A retention audit must inspect every source part in its frozen scope.",
+      "current_path": "data/lab3/audit/audit.md",
+      "start_line": 5,
+      "end_line": 5,
+      "start_page": 0,
+      "end_page": 0
+    },
+    {
+      "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+      "fragment_id": "7200f2233dd40ba9a97bd0451d33c6ab503dd42457d0979109eb6c6519270455",
+      "content_hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef",
+      "quote": "A timed-out publication can have committed remotely even when the client saw no response.",
+      "current_path": "data/lab3/operations/arrival_retry.md",
+      "start_line": 5,
+      "end_line": 5,
+      "start_page": 0,
+      "end_page": 0
+    },
+    {
+      "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+      "fragment_id": "45f736c1e2592a87010e4933128b7ef1625340f4c51615d2a381bb90995706a0",
+      "content_hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe",
+      "quote": "A graph checkpoint does not make a separately published external side effect exactly once.",
+      "current_path": "data/lab3/agents/identity.md",
+      "start_line": 5,
+      "end_line": 5,
+      "start_page": 0,
+      "end_page": 0
+    },
+    {
+      "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+      "fragment_id": "1220b57fdaab2e42331b100d382a688fb2f6ee865c78c13d993b1a144bab07a6",
+      "content_hash": "b62bb51ceeaf5de64157aa5ed469cf336fd89e1cfedbedb3b4e8a896d48825cf",
+      "quote": "A persisted thread recovers conversation progress after a worker process exits.",
+      "current_path": "data/lab3/operations/checkpoint.md",
+      "start_line": 5,
+      "end_line": 5,
+      "start_page": 0,
+      "end_page": 0
+    },
+    {
+      "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+      "fragment_id": "a577238fa25397c3d8c6bcdb777ab7be0ab5fae4658ba4215af9aa05a184d392",
+      "content_hash": "bfffde5c879cca2777cef7feb38f32c6a7817fb868ecc1355992e697c56a7546",
+      "quote": "Semantic vectors help discover paraphrases, while literal grep preserves exact code matching.",
+      "current_path": "data/lab3/retrieval/retrieval.md",
+      "start_line": 5,
+      "end_line": 5,
+      "start_page": 0,
+      "end_page": 0
+    },
+    {
+      "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+      "fragment_id": "c8aa0a99f946aa5bfcb5562edf92e77f2bf787e766f6fe577fe9e67adaf8d1ed",
+      "content_hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987",
+      "quote": "Restarting a checkpointed task retains its cumulative model and tool spending.",
+      "current_path": "data/lab3/storage/arrival_checkpoint.md",
+      "start_line": 5,
+      "end_line": 5,
+      "start_page": 0,
+      "end_page": 0
+    }
+  ],
+  "ranges": {},
+  "queue": {},
+  "usage": {
+    "tokens": 169348,
+    "steps": 37,
+    "tools": 29,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 28433,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "daecfb5c9550e5a5fe9a49d9bd84252e",
+  "status": "completed",
+  "limits": {
+    "tokens": 400000,
+    "steps": 160,
+    "tools": 240,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1800,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 7200,
+    "request_timeout": 60.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 1971,
+    "steps": 2,
+    "tools": 4,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 0,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Inspect the allowed input, organize by actual contents, preserve bytes and index complete L0/L1/L2.",
+    "mode": "ingest",
+    "constraints": [],
+    "summary": "",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:b2106caa9462c083999b36984de601959515b9cb371e62ea578d99baec687bde"
+      }
+    ],
+    "ranges": {},
+    "evidence": [],
+    "queries": [],
+    "queue": {},
+    "artifacts": [],
+    "errors": [],
+    "report": null,
+    "compactions": 0,
+    "peak_context": 10655,
+    "reason": "All allowed incoming documents have complete L1/L2 records",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "ingest",
+    "corpus_id": "lab4_demo",
+    "incoming_folder": "input",
+    "ingestion_inputs": [
+      {
+        "source": "input/growth_solar.md",
+        "hash": "7763e8bcbd909b0c5488dda8a254ac2102256b5c2e3964c63ef0cde21733b259"
+      }
+    ],
+    "ingested": {
+      "input/growth_solar.md": {
+        "document_id": "431d916c-cbe3-4d3f-9f85-0a0388958093",
+        "fragments": 4,
+        "current_path": "data/lab3/audit/growth_solar.md",
+        "status": "indexed"
+      }
+    },
+    "inspected": [
+      "input/growth_solar.md"
+    ],
+    "children": [],
+    "stagnant_calls": 0,
+    "corpus_progress_signature": [
+      1,
+      [
+        "input/growth_solar.md"
+      ],
+      0,
+      0,
+      0,
+      null,
+      null,
+      null
+    ],
+    "progress_signature": null,
+    "moved_inputs": {
+      "input/growth_solar.md": {
+        "destination": "data/lab3/audit/growth_solar.md",
+        "document_id": "431d916c-cbe3-4d3f-9f85-0a0388958093"
+      }
+    },
+    "partial_result": {
+      "artifact_id": "e9353ebd5884232382996432b6adb4733635a5063191ed7871fb579db503093e",
+      "path": ".harness/artifacts/e9353ebd5884232382996432b6adb4733635a5063191ed7871fb579db503093e.txt",
+      "characters": 341,
+      "kind": "progress"
+    }
+  }
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "document_id": "010b6e50-252c-4d36-be17-2478ec5351d0",
+    "current_path": "data/lab3/operations/note_40.md",
+    "title": "Service recovery case 40",
+    "content_hash": "f9df6d05d04050d28036676c608b01568f4954282cf1c9c2e90d57d665408cf8",
+    "category": "lab3/operations",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "095eaace-eb07-4856-b834-fa289a27887f",
+    "current_path": "data/lab3/agents/note_27.md",
+    "title": "Idempotent agent execution case 27",
+    "content_hash": "dca6e15c5ac702f527854004f1c4e4ab36f1ee7c4cab9e9e06538dfff5ae7850",
+    "category": "lab3/agents",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "0e9672b4-6b2c-4e69-8889-3282de991fbf",
+    "current_path": "data/lab3/agents/note_31.md",
+    "title": "Idempotent agent execution case 31",
+    "content_hash": "e4a377dcd6c1fc458f52dc967e37948bf4b8d66630ae4ad027a2c90bf1e7de99",
+    "category": "lab3/agents",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "14a5dcda-72d3-4e28-b77f-a1de2add1d40",
+    "current_path": "data/lab3/audit/note_08.md",
+    "title": "Retention audit case 08",
+    "content_hash": "a56df8edc4bd824d4956e496f9f206b9bd4b3cbbe3d3a97ee97b0d637b618a63",
+    "category": "lab3/audit",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "17ff15e9-5e7f-4f00-a3a5-2a81faf5e34c",
+    "current_path": "data/lab3/audit/note_03.md",
+    "title": "Retention audit case 03",
+    "content_hash": "a3b06b503e3904e0033771dbde72c8285e909dfd2a34798629b83648abea2ceb",
+    "category": "lab3/audit",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "18f86bd3-2a6a-4ccd-98e3-f6ea4a908e5d",
+    "current_path": "data/lab3/retrieval/note_13.md",
+    "title": "Retrieval engineering case",
+    "content_hash": "eab7c0d78a012949b5089f21d5fd60bb5dcc7ae7c171815dd8b87d23edec1b06",
+    "category": "lab3/retrieval",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "24a69c85-70b8-4882-823d-fdbcdeb04107",
+    "current_path": "data/lab3/storage/note_21.md",
+    "title": "Durable checkpoint storage",
+    "content_hash": "b7210b1d4ac796aafd2fd13ddc5cfda7224e779c15c5a496d6220c066e0204fc",
+    "category": "lab3/storage",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "274f8eab-ad60-4a78-9dd6-8acc5eba37bf",
+    "current_path": "data/lab3/operations/note_38.md",
+    "title": "Service recovery case 38",
+    "content_hash": "bbefeda8ebde431dccf70c2ad63978de6c5ef63c608ea3e30c3f5ed0c9df8569",
+    "category": "lab3/operations",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "2931f4d8-d170-447e-9173-b3f596ff6873",
+    "current_path": "data/lab3/storage/note_20.md",
+    "title": "Durable checkpoint storage case 20",
+    "content_hash": "61b4c20c1d3fc81e27b8c24e65e89f2e98589dd6ee62e3a793cd29eb7bc753f8",
+    "category": "lab3/storage",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "3d540199-99c3-455c-ab69-07360b676a9e",
+    "current_path": "data/lab3/agents/note_26.md",
+    "title": "Idempotent agent execution case 26",
+    "content_hash": "be86ebbd86ca9f5d5d53f1739e4a1766c76c15e4f55acab3be7a83770ee71b56",
+    "category": "lab3/agents",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "41fb7eff-208a-41cd-a59b-376202b6be88",
+    "current_path": "data/lab3/operations/note_36.md",
+    "title": "Service recovery case 36",
+    "content_hash": "7add146f268b25eb8f162463429d41f7a04ca077d4238afc5e02ab484cbe3992",
+    "category": "lab3/operations",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "449accb8-33d1-4959-9e66-a2b6eddd1811",
+    "current_path": "data/lab3/agents/note_29.md",
+    "title": "Idempotent agent execution case 29",
+    "content_hash": "dc9977cbb5907bcef89bc3c92b59b62cbd206e74ce94889e0b99543c493761f0",
+    "category": "lab3/agents",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "4fa7fde5-db50-45a5-b4a4-81b42418267c",
+    "current_path": "data/lab3/audit/note_05.md",
+    "title": "Retention audit case 05",
+    "content_hash": "b84b8c324eea82964cf06c57d1db28fed524e6556e5fb090819ac8ba5015c902",
+    "category": "lab3/audit",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "52c7970a-9e98-4523-b551-183afea10b7b",
+    "current_path": "data/lab3/operations/note_37.md",
+    "title": "Service recovery case 37",
+    "content_hash": "a5d0ca65967eaebcaf1a7921c80dad3a6c158ccdc372bf395edfecdec699e483",
+    "category": "lab3/operations",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "5d566742-da3d-4981-a1f6-2c4e36e46c31",
+    "current_path": "data/lab3/agents/note_32.md",
+    "title": "Idempotent agent execution case 32",
+    "content_hash": "db63713375039065afe6b831b56c0a3cd6a89c78297ada3ddc7eb805a44dde7e",
+    "category": "lab3/agents",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "5f2e21df-63a9-4a11-9524-a11fe7ce1835",
+    "current_path": "data/lab3/retrieval/note_12.md",
+    "title": "Retrieval engineering case 12",
+    "content_hash": "071a1df3319caf4366bcedff25e1090c5666dae34f79d69dd2627a26d90c5e04",
+    "category": "lab3/retrieval",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+    "current_path": "data/lab3/storage/note_22.md",
+    "title": "Durable checkpoint storage",
+    "content_hash": "f8b3d1f23f7728f5a61a4977b70a68f0bd138c7e0d8b855a929da3c1453ed08e",
+    "category": "lab3/storage",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "6a5559b3-90e1-4103-84cf-98d1acd6704f",
+    "current_path": "data/lab3/audit/note_02.md",
+    "title": "Retention audit case 02",
+    "content_hash": "a9f740dfdb18f17fc1f18c9759e235c4e5d5d7bc0748c54ae88de438996bcf2b",
+    "category": "lab3/audit",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "6b4a45b0-8159-4ece-94e9-999b85a29437",
+    "current_path": "data/lab3/audit/note_07.md",
+    "title": "Retention audit case 07",
+    "content_hash": "b697cf7e14c3f6023165c227035de6055c12a952abb7b8c88f6efad323514c85",
+    "category": "lab3/audit",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "711e8a7d-9760-40c0-9fd5-ee23f4efe297",
+    "current_path": "data/lab3/retrieval/note_09.md",
+    "title": "Retrieval engineering case 09",
+    "content_hash": "d288901729dc1a6b7d64bfdbe04b59b61586dbf69826c8506453651a3e2f5408",
+    "category": "lab3/retrieval",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "7815da6c-44df-4b0b-bd78-c6c4af8959ac",
+    "current_path": "data/lab3/audit/note_01.md",
+    "title": "Retention audit case 01",
+    "content_hash": "4e94bdde14cd17f5f44b6be41638a901d9a7a9b4c02d2bff23f7d8a40b1d125d",
+    "category": "lab3/audit",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "87678e4e-592b-430e-a385-e0ba3366f1ed",
+    "current_path": "data/lab3/operations/note_16.md",
+    "title": "Service recovery case",
+    "content_hash": "eb1bc01575d6ecf706a7d7ba7bfcbe34461f0080113c9394d3be9bd9d467c3d2",
+    "category": "lab3/operations",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "8a153147-999f-429d-9adf-5091945697a4",
+    "current_path": "data/lab3/storage/note_18.md",
+    "title": "Durable checkpoint storage case 18",
+    "content_hash": "8a489d324e45587e4d61c46c51806e090eab318b26a31e1ec13545cd4cfcc54b",
+    "category": "lab3/storage",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "942340df-dbce-4801-926e-4ec38e4e90f5",
+    "current_path": "data/lab3/operations/note_39.md",
+    "title": "Service recovery case 39",
+    "content_hash": "edebea61ddf9b02f117bc05e6d3ef8e976edd12f0bd2f8956a59628bde9fbbf2",
+    "category": "lab3/operations",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "9cd5bfa7-3fdc-4982-873f-b19c69983cd5",
+    "current_path": "data/lab3/operations/note_34.md",
+    "title": "Service recovery case 34",
+    "content_hash": "f2fb27421c8fe8be9feb134697111b3355101de39ab3cc4dfa3ab2cefe34429f",
+    "category": "lab3/operations",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "9eaf963b-0b7f-4505-9bf3-782eb5bdd3ce",
+    "current_path": "data/lab3/agents/note_30.md",
+    "title": "Idempotent agent execution case 30",
+    "content_hash": "f30a492ede10ed7969dfbf388ca0f23310945b00fc878e4e1a0433bf979691f6",
+    "category": "lab3/agents",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "a4507ad6-c6bb-4685-8981-9a83009d9d9c",
+    "current_path": "data/lab3/audit/note_04.md",
+    "title": "Retention audit case 04",
+    "content_hash": "b8b03ea3b27987c7247189e7359cb8ddeb75fc92ba55bcf54946b59aee86802b",
+    "category": "lab3/audit",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "a911851e-7ece-46ec-8124-7c908285a7a6",
+    "current_path": "data/lab3/storage/note_17.md",
+    "title": "Durable checkpoint storage case 17",
+    "content_hash": "1a68e12603b0add7b09f882fb597f4b89d25a8c5b13263ac423752b820805ccb",
+    "category": "lab3/storage",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "ab82e650-6d11-4043-a036-106e86d410f4",
+    "current_path": "data/lab3/agents/note_28.md",
+    "title": "Idempotent agent execution case 28",
+    "content_hash": "90c41ac53c19b104a189c12ee57f5eb71056f4033e81586c53bd5e9571915388",
+    "category": "lab3/agents",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "af31f5ec-35c0-423a-8496-2c4d22197c58",
+    "current_path": "data/lab3/retrieval/note_42.md",
+    "title": "Retrieval engineering case 42",
+    "content_hash": "72b832fad0d4f3b3b6fec91863987793dd90c12b80fe608a7882191d6d277a24",
+    "category": "lab3/retrieval",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "b2509d51-5869-4600-9f2f-2e6be28608bc",
+    "current_path": "data/lab3/agents/note_15.md",
+    "title": "Agent side-effect identity case",
+    "content_hash": "016347cdbfbe6503b3c8fda12d1a027f4c668434e8c34a85c65f7453ac3476bc",
+    "category": "lab3/agents",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "b27aa4b1-2f80-4ed3-a39f-40db2cca4ea4",
+    "current_path": "data/lab3/storage/note_23.md",
+    "title": "Durable checkpoint storage",
+    "content_hash": "e3523e02f251c50d73cb1b67ecf4810089c47c31f3000d5e7e5c3f4047c686ca",
+    "category": "lab3/storage",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "be01882c-a5cd-43b9-8ae3-f33572c16355",
+    "current_path": "data/lab3/operations/note_35.md",
+    "title": "Service recovery case 35",
+    "content_hash": "9e7c01ac2a481e832365dfb303e5c3fa84d4e612e394fe30def9e5e15b1f8dee",
+    "category": "lab3/operations",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "bf539333-7014-4762-8603-a74363d5a530",
+    "current_path": "data/lab3/agents/note_25.md",
+    "title": "Idempotent agent execution case 25",
+    "content_hash": "76e47980b90dd2160551cdddc04f630cfce4295f4e4366a60206113e6d241f8d",
+    "category": "lab3/agents",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "d6850777-a66b-485f-8da2-2b9239d60cc4",
+    "current_path": "data/lab3/retrieval/note_10.md",
+    "title": "Retrieval engineering case 10",
+    "content_hash": "abba49e94cbc4e6da45e38d1969f621e442add79836e9643c9af52dfca3f79ed",
+    "category": "lab3/retrieval",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "d8934f5c-0712-4cde-be79-2c891646172e",
+    "current_path": "data/lab3/storage/note_41.md",
+    "title": "Durable checkpoint storage case 41",
+    "content_hash": "a3b241e9a20bfba3841c532c23d559afe6f5e51df45fbdac6afb413848622aa2",
+    "category": "lab3/storage",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "ea3542ec-8773-44d4-bbf3-09fe3f934a9c",
+    "current_path": "data/lab3/audit/note_06.md",
+    "title": "Retention audit case 06",
+    "content_hash": "7f0df22be2f902aecda76889f24a2aabe93afd5d784bfac46f7cde952b8c92cd",
+    "category": "lab3/audit",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "ee907281-7921-4513-9970-0bfe15fd22fe",
+    "current_path": "data/lab3/storage/note_19.md",
+    "title": "Durable checkpoint storage case 19",
+    "content_hash": "7083bff6b432de42dc28d4e259ec9391e4a1ddc2a197536878bf2ae23845f14a",
+    "category": "lab3/storage",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "f0df4972-92a1-48d2-955c-fba1b2e097ae",
+    "current_path": "data/lab3/storage/note_14.md",
+    "title": "Storage engineering case",
+    "content_hash": "6ee402e2c01aad38a5f8f4307ba2fd87180ca3f98910c0eeb28f798bee8abe94",
+    "category": "lab3/storage",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "f16262a9-468c-4880-b5ff-e9bc98e9fd4d",
+    "current_path": "data/lab3/storage/note_24.md",
+    "title": "Durable checkpoint storage",
+    "content_hash": "8aa976ab0f147ddc2dd479b8ed8f82de7ba7688b9039f5b823e8a396694d0035",
+    "category": "lab3/storage",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "f4c8fb4a-95bf-4a67-b7df-7160774e0e6b",
+    "current_path": "data/lab3/operations/note_33.md",
+    "title": "Service recovery case 33",
+    "content_hash": "c9e94fddfad84f79cfb64cbaf3629a7820b710d6b15536c2f3918cc06f7e3352",
+    "category": "lab3/operations",
+    "fragment_count": 9
+  },
+  {
+    "document_id": "ffdc4b56-388a-4570-93cb-bee2b3bd799f",
+    "current_path": "data/lab3/retrieval/note_11.md",
+    "title": "Retrieval engineering case 11",
+    "content_hash": "cc9e00b77bbe02525df4fd320c441cc0de54a9c33948259481b46b0d21c0de73",
+    "category": "lab3/retrieval",
+    "fragment_count": 9
+  }
+]

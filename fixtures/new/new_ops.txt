@@ -1,0 +1,3 @@
+Monitoring procedure
+Check ingestion errors and pending synchronization after a service restart.
+Verify the catalog paths before declaring the collection healthy.

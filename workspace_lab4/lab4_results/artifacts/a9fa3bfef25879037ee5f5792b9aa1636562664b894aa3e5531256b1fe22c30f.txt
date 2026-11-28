@@ -1,0 +1,17 @@
+{
+  "status": "budget_limited",
+  "reason": "LLM token or step budget cannot fit the next call (including parent budget)",
+  "evidence": [],
+  "ranges": {},
+  "queue": {},
+  "usage": {
+    "tokens": 0,
+    "steps": 0,
+    "tools": 0,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 0,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  }
+}

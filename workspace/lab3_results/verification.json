@@ -1,0 +1,328 @@
+{
+  "L0_documents": 42,
+  "L1_documents": 42,
+  "L2_fragments": 378,
+  "source_and_index_integrity": true,
+  "delegation_mode": "blocking",
+  "tasks": {
+    "ingestion": {
+      "task_id": "fe71cf1d2a4d4d19b95e682dd1cba87c",
+      "role": "ingest",
+      "status": "completed",
+      "usage": {
+        "tokens": 121600,
+        "steps": 55,
+        "tools": 109,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 48399,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 5,
+      "reason": "All allowed incoming documents have complete L1/L2 records",
+      "peak_context_estimate": 27539,
+      "model_requests_by_kind": {
+        "agent": 24,
+        "compaction": 31
+      },
+      "tool_calls_by_name": {
+        "inspect_inputs": 10,
+        "ingest_batch": 14
+      },
+      "recorded_errors": 0,
+      "process_ids": [
+        2768,
+        25084,
+        4396
+      ]
+    },
+    "main": {
+      "task_id": "046eb5b31cc9438482cb3d2856241a74",
+      "role": "main",
+      "status": "paused",
+      "usage": {
+        "tokens": 1496205,
+        "steps": 441,
+        "tools": 214,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 424452,
+        "failed_attempts": 8,
+        "cache_hits": 0
+      },
+      "compactions": 35,
+      "reason": "Main-agent answer saved; awaiting the next user turn",
+      "peak_context_estimate": 31750,
+      "model_requests_by_kind": {
+        "agent": 74,
+        "compaction": 96
+      },
+      "tool_calls_by_name": {
+        "route_request": 14,
+        "grep_search": 1,
+        "fulltext_search": 1,
+        "read_l2": 4,
+        "save_answer": 14,
+        "delegate_deep": 8,
+        "delegate_exhaustive": 2,
+        "artifact_read": 7
+      },
+      "recorded_errors": 6,
+      "process_ids": [
+        9608,
+        2088,
+        18564,
+        31916,
+        27380,
+        23976,
+        27296,
+        21128,
+        15156,
+        20236,
+        30496,
+        13988,
+        7416,
+        10784,
+        24704
+      ]
+    },
+    "deep_cd401d3b": {
+      "task_id": "cd401d3bac9f4670818e7117ce5ee120",
+      "role": "deep",
+      "status": "completed",
+      "usage": {
+        "tokens": 302183,
+        "steps": 106,
+        "tools": 79,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 111219,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 14,
+      "reason": "Separate-context investigation criteria satisfied",
+      "peak_context_estimate": 31178,
+      "model_requests_by_kind": {
+        "agent": 43,
+        "compaction": 63
+      },
+      "tool_calls_by_name": {
+        "plan_deep": 1,
+        "list_l0": 1,
+        "fulltext_search": 4,
+        "artifact_read": 68,
+        "read_l1": 2,
+        "read_l2": 2,
+        "finish_deep": 1
+      },
+      "recorded_errors": 0,
+      "process_ids": [
+        18564,
+        31916,
+        27380,
+        23976
+      ]
+    },
+    "exhaustive": {
+      "task_id": "5c8bce1404b34e1ba21d04c28b7ffd6f",
+      "role": "exhaustive",
+      "status": "completed",
+      "usage": {
+        "tokens": 228505,
+        "steps": 79,
+        "tools": 39,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 72922,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 8,
+      "reason": "Separate-context investigation criteria satisfied",
+      "peak_context_estimate": 27380,
+      "model_requests_by_kind": {
+        "agent": 39,
+        "compaction": 40
+      },
+      "tool_calls_by_name": {
+        "configure_scan": 1,
+        "scan_next": 18,
+        "scan_assess": 18,
+        "finish_exhaustive": 1
+      },
+      "recorded_errors": 0,
+      "process_ids": [
+        27296
+      ]
+    },
+    "deep": {
+      "task_id": "3d0ab199b15d44eda4ef781668697c78",
+      "role": "deep",
+      "status": "completed",
+      "usage": {
+        "tokens": 199132,
+        "steps": 66,
+        "tools": 23,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 69658,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 14,
+      "reason": "Separate-context investigation criteria satisfied",
+      "peak_context_estimate": 27498,
+      "model_requests_by_kind": {
+        "agent": 22,
+        "compaction": 44
+      },
+      "tool_calls_by_name": {
+        "plan_deep": 1,
+        "list_l0": 1,
+        "fulltext_search": 2,
+        "read_l1": 2,
+        "read_l2": 4,
+        "finish_deep": 1
+      },
+      "recorded_errors": 0,
+      "process_ids": [
+        21128,
+        20236,
+        7416
+      ]
+    },
+    "deep_79c3b9d2": {
+      "task_id": "79c3b9d24c4f479890ebd8e67feec221",
+      "role": "deep",
+      "status": "failed",
+      "usage": {
+        "tokens": 92469,
+        "steps": 20,
+        "tools": 10,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 15947,
+        "failed_attempts": 2,
+        "cache_hits": 0
+      },
+      "compactions": 2,
+      "reason": "APITimeoutError: Request timed out.",
+      "peak_context_estimate": 26482,
+      "model_requests_by_kind": {
+        "agent": 11,
+        "compaction": 9
+      },
+      "tool_calls_by_name": {
+        "plan_deep": 1,
+        "list_l0": 1,
+        "fulltext_search": 2,
+        "read_l1": 2,
+        "read_l2": 4
+      },
+      "recorded_errors": 2,
+      "process_ids": [
+        30496
+      ]
+    },
+    "resumed_scan": {
+      "task_id": "2f428a86bb4549dd987d402cd6bca5d5",
+      "role": "exhaustive",
+      "status": "completed",
+      "usage": {
+        "tokens": 228333,
+        "steps": 79,
+        "tools": 39,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 75156,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 7,
+      "reason": "Separate-context investigation criteria satisfied",
+      "peak_context_estimate": 27577,
+      "model_requests_by_kind": {
+        "agent": 39,
+        "compaction": 40
+      },
+      "tool_calls_by_name": {
+        "configure_scan": 1,
+        "scan_next": 18,
+        "scan_assess": 19,
+        "finish_exhaustive": 1
+      },
+      "recorded_errors": 0,
+      "process_ids": [
+        4368,
+        18656
+      ],
+      "coverage": {
+        "documents_total": 8,
+        "documents_checked": 8,
+        "fragments_total": 72,
+        "fragments_checked": 72,
+        "complete": true
+      }
+    },
+    "new_ingestion": {
+      "task_id": "25a3581623664b2bb3e1538a4637534d",
+      "role": "ingest",
+      "status": "completed",
+      "usage": {
+        "tokens": 7257,
+        "steps": 4,
+        "tools": 10,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 0,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 0,
+      "reason": "All allowed incoming documents have complete L1/L2 records",
+      "peak_context_estimate": 20245,
+      "model_requests_by_kind": {
+        "agent": 4
+      },
+      "tool_calls_by_name": {
+        "inspect_inputs": 1,
+        "ingest_batch": 3
+      },
+      "recorded_errors": 0,
+      "process_ids": [
+        20128
+      ]
+    },
+    "repeat_ingestion": {
+      "task_id": "fe7c6293bf7b4e46b45fbee3b9784b22",
+      "role": "ingest",
+      "status": "completed",
+      "usage": {
+        "tokens": 2497,
+        "steps": 2,
+        "tools": 2,
+        "search_calls": 0,
+        "http_requests": 0,
+        "compaction_tokens": 0,
+        "failed_attempts": 0,
+        "cache_hits": 0
+      },
+      "compactions": 0,
+      "reason": "All allowed incoming documents have complete L1/L2 records",
+      "peak_context_estimate": 8507,
+      "model_requests_by_kind": {
+        "agent": 2
+      },
+      "tool_calls_by_name": {
+        "inspect_inputs": 1,
+        "ingest_batch": 1
+      },
+      "recorded_errors": 0,
+      "process_ids": [
+        18036
+      ]
+    }
+  }
+}

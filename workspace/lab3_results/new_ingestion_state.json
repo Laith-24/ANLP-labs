@@ -1,0 +1,157 @@
+{
+  "id": "25a3581623664b2bb3e1538a4637534d",
+  "status": "completed",
+  "limits": {
+    "tokens": 800000,
+    "steps": 300,
+    "tools": 600,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1800,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 3600,
+    "request_timeout": 20.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 7257,
+    "steps": 4,
+    "tools": 10,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 0,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Inspect and organize the allowed incoming folder arrivals/lab3_new. Derive document summaries and folders from contents, move files into data/lab3 and index all text into L0/L1/L2 through MCP. Preserve IDs and bytes.",
+    "mode": "ingest",
+    "constraints": [],
+    "summary": "",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:0ed70e4668fb096cddc733c730ff979be774b81ae09e633016e0338c3eba49ba"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:5afb1a356ccba3b16514fba850243447ab1178b7ecfe43d399de61b201e9fe3f"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:5afb1a356ccba3b16514fba850243447ab1178b7ecfe43d399de61b201e9fe3f"
+      }
+    ],
+    "ranges": {},
+    "evidence": [],
+    "queries": [],
+    "queue": {},
+    "artifacts": [],
+    "errors": [
+      {
+        "tool": "ingest_batch",
+        "error": {
+          "type": "ValueError",
+          "message": "{'type': 'FileExistsError', 'message': 'Destination exists: data/lab3/storage; choose a different filename.'}"
+        }
+      },
+      {
+        "tool": "ingest_batch",
+        "error": {
+          "type": "TimeoutError",
+          "message": "TimeoutError"
+        }
+      }
+    ],
+    "report": null,
+    "compactions": 0,
+    "peak_context": 23179,
+    "reason": "All allowed incoming documents have complete L1/L2 records",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "ingest",
+    "corpus_id": "teaching",
+    "incoming_folder": "arrivals/lab3_new",
+    "ingestion_inputs": [
+      {
+        "source": "arrivals/lab3_new/note_41.md",
+        "hash": "a3b241e9a20bfba3841c532c23d559afe6f5e51df45fbdac6afb413848622aa2"
+      },
+      {
+        "source": "arrivals/lab3_new/note_42.md",
+        "hash": "72b832fad0d4f3b3b6fec91863987793dd90c12b80fe608a7882191d6d277a24"
+      }
+    ],
+    "ingested": {
+      "arrivals/lab3_new/note_41.md": {
+        "document_id": "d8934f5c-0712-4cde-be79-2c891646172e",
+        "fragments": 9,
+        "current_path": "data/lab3/storage/note_41.md",
+        "status": "indexed"
+      },
+      "arrivals/lab3_new/note_42.md": {
+        "document_id": "af31f5ec-35c0-423a-8496-2c4d22197c58",
+        "fragments": 9,
+        "current_path": "data/lab3/retrieval/note_42.md",
+        "status": "indexed"
+      }
+    },
+    "inspected": [
+      "arrivals/lab3_new/note_41.md",
+      "arrivals/lab3_new/note_42.md"
+    ],
+    "children": [],
+    "stagnant_calls": 2,
+    "corpus_progress_signature": [
+      2,
+      [
+        "arrivals/lab3_new/note_41.md",
+        "arrivals/lab3_new/note_42.md"
+      ],
+      0,
+      0,
+      0,
+      null,
+      null,
+      null
+    ],
+    "progress_signature": null,
+    "moved_inputs": {
+      "arrivals/lab3_new/note_41.md": {
+        "destination": "data/lab3/storage/note_41.md",
+        "document_id": "d8934f5c-0712-4cde-be79-2c891646172e"
+      },
+      "arrivals/lab3_new/note_42.md": {
+        "destination": "data/lab3/retrieval/note_42.md",
+        "document_id": "af31f5ec-35c0-423a-8496-2c4d22197c58"
+      }
+    },
+    "partial_result": {
+      "artifact_id": "fda528eb1d7b0b869f1624582176135f0ecd7b14e92738a021fa6282bd47879d",
+      "path": ".harness/artifacts/fda528eb1d7b0b869f1624582176135f0ecd7b14e92738a021fa6282bd47879d.txt",
+      "characters": 342,
+      "kind": "progress"
+    }
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "query": "state storage for agents",
+  "results": [
+    {
+      "url": "https://example.org/research/source-0",
+      "title": "State storage fixture 0",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-1",
+      "title": "State storage fixture 1",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-2",
+      "title": "State storage fixture 2",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-3",
+      "title": "State storage fixture 3",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-4",
+      "title": "State storage fixture 4",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-5",
+      "title": "State storage fixture 5",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-6",
+      "title": "State storage fixture 6",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-7",
+      "title": "State storage fixture 7",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-8",
+      "title": "State storage fixture 8",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-9",
+      "title": "State storage fixture 9",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-10",
+      "title": "State storage fixture 10",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-11",
+      "title": "State storage fixture 11",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-12",
+      "title": "State storage fixture 12",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-13",
+      "title": "State storage fixture 13",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-14",
+      "title": "State storage fixture 14",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-15",
+      "title": "State storage fixture 15",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-16",
+      "title": "State storage fixture 16",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-17",
+      "title": "State storage fixture 17",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-18",
+      "title": "State storage fixture 18",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-19",
+      "title": "State storage fixture 19",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-20",
+      "title": "State storage fixture 20",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-21",
+      "title": "State storage fixture 21",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-22",
+      "title": "State storage fixture 22",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-23",
+      "title": "State storage fixture 23",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-24",
+      "title": "State storage fixture 24",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-25",
+      "title": "State storage fixture 25",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-26",
+      "title": "State storage fixture 26",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-27",
+      "title": "State storage fixture 27",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-28",
+      "title": "State storage fixture 28",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-29",
+      "title": "State storage fixture 29",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-30",
+      "title": "State storage fixture 30",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-31",
+      "title": "State storage fixture 31",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-32",
+      "title": "State storage fixture 32",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-33",
+      "title": "State storage fixture 33",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-34",
+      "title": "State storage fixture 34",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-35",
+      "title": "State storage fixture 35",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-36",
+      "title": "State storage fixture 36",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-37",
+      "title": "State storage fixture 37",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-38",
+      "title": "State storage fixture 38",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-39",
+      "title": "State storage fixture 39",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-40",
+      "title": "State storage fixture 40",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-41",
+      "title": "State storage fixture 41",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-42",
+      "title": "State storage fixture 42",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-43",
+      "title": "State storage fixture 43",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-44",
+      "title": "State storage fixture 44",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-45",
+      "title": "State storage fixture 45",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-46",
+      "title": "State storage fixture 46",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-47",
+      "title": "State storage fixture 47",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-48",
+      "title": "State storage fixture 48",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-49",
+      "title": "State storage fixture 49",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-50",
+      "title": "State storage fixture 50",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-51",
+      "title": "State storage fixture 51",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-52",
+      "title": "State storage fixture 52",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-53",
+      "title": "State storage fixture 53",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-54",
+      "title": "State storage fixture 54",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-55",
+      "title": "State storage fixture 55",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-56",
+      "title": "State storage fixture 56",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-57",
+      "title": "State storage fixture 57",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-58",
+      "title": "State storage fixture 58",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-59",
+      "title": "State storage fixture 59",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-0",
+      "title": "State storage fixture 0",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    },
+    {
+      "url": "https://example.org/research/source-1#duplicate",
+      "title": "State storage fixture 1",
+      "snippet": "Deterministic load-test discovery result, not a real evidence source."
+    }
+  ]
+}

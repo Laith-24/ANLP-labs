@@ -1,0 +1,62 @@
+[
+  {
+    "original_path": "input/api.txt",
+    "content_hash": "3311f3dd27e2adbfc739cd0581d517649f67777050e0fb3e1618602c008c1028",
+    "size": 214
+  },
+  {
+    "original_path": "input/atlas.md",
+    "content_hash": "83459312d8a83846be6569a07c1abd662939424ce1785104aadba8b1f09f3de5",
+    "size": 243
+  },
+  {
+    "original_path": "input/backup.txt",
+    "content_hash": "3bc61f1d2f0d096ae92e84aa1f68f9f61ecd6fffce8fb88519dab30057fb11e9",
+    "size": 197
+  },
+  {
+    "original_path": "input/empty.txt",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  {
+    "original_path": "input/graphs.txt",
+    "content_hash": "804b81d634ade3fcef403b80d3f31a0a5eac56db8a8ff615aabdedb9bc0033f0",
+    "size": 229
+  },
+  {
+    "original_path": "input/mixed.md",
+    "content_hash": "0496b20abd6c61daecc99fd67b4cff11e7427f989227b0c4f55f9c8a63808a0f",
+    "size": 245
+  },
+  {
+    "original_path": "input/onboarding.md",
+    "content_hash": "7475cf039c65e0e7875f7d87a891c040f8bbdd1f4a62bef1da0c430f61ebdef2",
+    "size": 227
+  },
+  {
+    "original_path": "input/python.md",
+    "content_hash": "d86269063cad7ce56bef887e4dd6a0bdf2a1fbbff7d644f4abb3d29d62105a40",
+    "size": 236
+  },
+  {
+    "original_path": "input/release.md",
+    "content_hash": "9d6f470db3e012b016cfb3195e5f2b09defb6846382971b749ed273455ced91d",
+    "size": 246
+  },
+  {
+    "original_path": "input/search.md",
+    "content_hash": "b58e708d5134f7bc68ac531bbae9bbdac8b54475c6c37a9ac850ea7de90e95b6",
+    "size": 227
+  },
+  {
+    "original_path": "input/team_a/notes.md",
+    "content_hash": "f9ac1bce5669edcbc5ca9f238e9a5fb88b525d44e942026d66b691051fa24b51",
+    "size": 172
+  },
+  {
+    "original_path": "input/team_b/notes.md",
+    "content_hash": "bd3936717c8895ec2d6590eb60ce31a65583b88c33fc406d4811df55a2a6e811",
+    "size": 151
+  }
+]

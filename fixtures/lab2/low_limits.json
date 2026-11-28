@@ -1,0 +1,6 @@
+{
+  "tokens": 10000,
+  "steps": 3,
+  "search_calls": 1,
+  "http_requests": 2
+}

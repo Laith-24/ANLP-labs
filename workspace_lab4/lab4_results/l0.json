@@ -1,0 +1,140 @@
+{
+  "corpus_id": "lab4_demo",
+  "schema_version": 1,
+  "folders": [
+    "lab3/agents",
+    "lab3/audit",
+    "lab3/operations",
+    "lab3/retrieval",
+    "lab3/storage"
+  ],
+  "documents": [
+    {
+      "document_id": "431d916c-cbe3-4d3f-9f85-0a0388958093",
+      "current_path": "data/lab3/audit/growth_solar.md",
+      "title": "Solar energy forecasting",
+      "content_hash": "7763e8bcbd909b0c5488dda8a254ac2102256b5c2e3964c63ef0cde21733b259",
+      "category": "lab3/audit",
+      "fragment_count": 4
+    },
+    {
+      "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+      "current_path": "data/lab3/audit/audit.md",
+      "title": "Retention audit coverage",
+      "content_hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08",
+      "category": "lab3/audit",
+      "fragment_count": 4
+    },
+    {
+      "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+      "current_path": "data/lab3/operations/arrival_retry.md",
+      "title": "Service recovery after a timeout",
+      "content_hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef",
+      "category": "lab3/operations",
+      "fragment_count": 4
+    },
+    {
+      "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+      "current_path": "data/lab3/agents/identity.md",
+      "title": "Idempotent external publication",
+      "content_hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe",
+      "category": "lab3/agents",
+      "fragment_count": 4
+    },
+    {
+      "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+      "current_path": "data/lab3/operations/checkpoint.md",
+      "title": "Durable checkpoint recovery",
+      "content_hash": "b62bb51ceeaf5de64157aa5ed469cf336fd89e1cfedbedb3b4e8a896d48825cf",
+      "category": "lab3/operations",
+      "fragment_count": 4
+    },
+    {
+      "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+      "current_path": "data/lab3/retrieval/retrieval.md",
+      "title": "Semantic search navigation",
+      "content_hash": "bfffde5c879cca2777cef7feb38f32c6a7817fb868ecc1355992e697c56a7546",
+      "category": "lab3/retrieval",
+      "fragment_count": 4
+    },
+    {
+      "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+      "current_path": "data/lab3/storage/arrival_checkpoint.md",
+      "title": "Checkpoint resource accounting",
+      "content_hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987",
+      "category": "lab3/storage",
+      "fragment_count": 4
+    }
+  ],
+  "reports": [
+    {
+      "document_id": "6cdbc659-197b-5474-9f1f-6b0c5fb9c34a",
+      "kind": "topic_report",
+      "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:06:00Z",
+      "task_id": "505c3577501f6b2469ae2d49aafd97f4",
+      "current_path": "data/_reports/topics_6cdbc659-197b-5474-9f1f-6b0c5fb9c34a.md",
+      "title": "Corpus topics \u2014 2026-11-28T02:06:00.124674+00:00 \u2014 complete",
+      "content_hash": "5f45d77fdd3617e50d9670be05fc922cf214f821eb1f1d0f20a1495c6afb7146",
+      "period": "2026-11-28T02:06:00.124674+00:00",
+      "status": "complete",
+      "covered": 6,
+      "total": 6,
+      "unread": [],
+      "read_more": "read_report(document_id, offset, length)"
+    },
+    {
+      "document_id": "330f242c-cdce-55a7-8ec8-294a38f7633a",
+      "kind": "topic_report",
+      "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:09:00Z",
+      "task_id": "570c544c6f817ebb6bb44c1eb2e7121f",
+      "current_path": "data/_reports/topics_330f242c-cdce-55a7-8ec8-294a38f7633a.md",
+      "title": "Corpus topics \u2014 2026-11-28T02:09:00.104036+00:00 \u2014 complete",
+      "content_hash": "6eb46eada9add6dcd6fd13bddc1f3f46eb66c5a314196d65e3caccf26145ea9e",
+      "period": "2026-11-28T02:09:00.104036+00:00",
+      "status": "complete",
+      "covered": 7,
+      "total": 7,
+      "unread": [],
+      "read_more": "read_report(document_id, offset, length)"
+    },
+    {
+      "document_id": "df9ba931-957a-5b24-b881-1f522a6dcc17",
+      "kind": "topic_report",
+      "workflow_id": "itmo-lab4-demo-budget-stop",
+      "task_id": "ba569a29d2e515a8096eaf9dbb01f1ef",
+      "current_path": "data/_reports/topics_df9ba931-957a-5b24-b881-1f522a6dcc17.md",
+      "title": "Corpus topics \u2014 2026-11-28T02:11:17.429900+00:00 \u2014 partial",
+      "content_hash": "a2e3ceaac76e2238122e8282b2b958e38a6344173e59b866ca8a745cf8003604",
+      "period": "2026-11-28T02:11:17.429900+00:00",
+      "status": "partial",
+      "covered": 0,
+      "total": 7,
+      "unread": [
+        "431d916c-cbe3-4d3f-9f85-0a0388958093",
+        "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+        "96981814-58f5-464a-b12a-70c9048e24e1",
+        "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+        "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+        "f2264103-21fc-4545-b24f-0c4c47e5fcd7"
+      ],
+      "read_more": "read_report(document_id, offset, length)"
+    },
+    {
+      "document_id": "22b4640d-9ca9-5431-b482-b84538764ebb",
+      "kind": "topic_report",
+      "workflow_id": "itmo-lab4-demo-merged-run-2026-11-28T02:14:00Z",
+      "task_id": "a3e2318b93c9657bc21491fa1a4936d5",
+      "current_path": "data/_reports/topics_22b4640d-9ca9-5431-b482-b84538764ebb.md",
+      "title": "Corpus topics \u2014 2026-11-28T02:14:00.120404+00:00 \u2014 complete",
+      "content_hash": "a6ec3360639b50dcebde6b4cb79ca9a2d495541c8155309b422e6378569599c8",
+      "period": "2026-11-28T02:14:00.120404+00:00",
+      "status": "complete",
+      "covered": 7,
+      "total": 7,
+      "unread": [],
+      "read_more": "read_report(document_id, offset, length)"
+    }
+  ],
+  "latest_report": "22b4640d-9ca9-5431-b482-b84538764ebb"
+}

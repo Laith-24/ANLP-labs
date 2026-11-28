@@ -1,0 +1,186 @@
+{
+  "id": "505c3577501f6b2469ae2d49aafd97f4",
+  "root": "C:\\Users\\LAITH AHMAD\\Desktop\\ANLP\\workspace_lab4",
+  "status": "paused",
+  "limits": {
+    "tokens": 400000,
+    "steps": 160,
+    "tools": 240,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1800,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 7200,
+    "request_timeout": 60.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 1510,
+    "steps": 1,
+    "tools": 2,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 0,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Read L1 for EVERY frozen source document, derive related topics, read L2 evidence, merge related topics and save a source-backed corpus topic report. Generated reports are excluded.",
+    "mode": "topics",
+    "constraints": [],
+    "summary": "",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    ],
+    "ranges": {},
+    "evidence": [],
+    "queries": [],
+    "queue": {},
+    "artifacts": [],
+    "errors": [],
+    "report": null,
+    "compactions": 0,
+    "peak_context": 9042,
+    "reason": "Stopped after durable tool checkpoint",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "topics",
+    "corpus_id": "lab4_demo",
+    "frozen_documents": [
+      {
+        "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+        "current_path": "data/lab3/audit/audit.md",
+        "title": "Retention audit coverage",
+        "content_hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08"
+      },
+      {
+        "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+        "current_path": "data/lab3/operations/arrival_retry.md",
+        "title": "Service recovery after a timeout",
+        "content_hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef"
+      },
+      {
+        "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "current_path": "data/lab3/agents/identity.md",
+        "title": "Idempotent external publication",
+        "content_hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe"
+      },
+      {
+        "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+        "current_path": "data/lab3/operations/checkpoint.md",
+        "title": "Durable checkpoint recovery",
+        "content_hash": "b62bb51ceeaf5de64157aa5ed469cf336fd89e1cfedbedb3b4e8a896d48825cf"
+      },
+      {
+        "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+        "current_path": "data/lab3/retrieval/retrieval.md",
+        "title": "Semantic search navigation",
+        "content_hash": "bfffde5c879cca2777cef7feb38f32c6a7817fb868ecc1355992e697c56a7546"
+      },
+      {
+        "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+        "current_path": "data/lab3/storage/arrival_checkpoint.md",
+        "title": "Checkpoint resource accounting",
+        "content_hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987"
+      }
+    ],
+    "period": "2026-11-28T02:06:00.124674+00:00",
+    "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:06:00Z",
+    "assessments": {},
+    "issued_document": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+    "l1_examined": [
+      "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d"
+    ],
+    "children": [],
+    "stagnant_calls": 0,
+    "topic_progress_signature": [
+      0,
+      null,
+      0
+    ],
+    "progress_signature": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "corpus_progress_signature": [
+      0,
+      [],
+      0,
+      0,
+      0,
+      null,
+      null,
+      null
+    ],
+    "issued_l1": {
+      "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+      "current_path": "data/lab3/audit/audit.md",
+      "title": "Retention audit coverage",
+      "content_hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08",
+      "summary": "This synthetic teaching note (not a measured production result) explains retention audit coverage. Purpose: a retention audit must inspect every source part within its frozen scope. Method: an absent first-page match does not prove that later pages contain no limitation. The note is cut off at its Limitation section, but the core guidance is that audit coverage must be complete across all parts of the frozen scope rather than relying on a single-page check.",
+      "sections": [
+        {
+          "title": "Preamble",
+          "fragment_ids": [
+            "009bcbf0e120f6ba1e7432292004b6258264020f446ff9278781041193f23eda"
+          ]
+        },
+        {
+          "title": "Purpose",
+          "fragment_ids": [
+            "c5e4a5f9211705d229820726e29b61e847576945e306533bc0f772958e74305a"
+          ]
+        },
+        {
+          "title": "Method",
+          "fragment_ids": [
+            "25b1dc07e8ef042773d4a1efd50c22816ffb1caff9a322c7f6a7613dce8455c5"
+          ]
+        },
+        {
+          "title": "Limitation",
+          "fragment_ids": [
+            "94275ca80e0594a21eeda3d86e22bc98d4c70a003cd8da99a063815079adc80c"
+          ]
+        }
+      ],
+      "artifact": {
+        "artifact_id": "4c3f9bc28b556eb2d615333624d7e736b49ad08435ca3d6abb2e67fd68f421e6",
+        "path": ".harness/artifacts/4c3f9bc28b556eb2d615333624d7e736b49ad08435ca3d6abb2e67fd68f421e6.txt",
+        "characters": 1787,
+        "kind": "whole_document_l1"
+      }
+    },
+    "partial_result": {
+      "artifact_id": "3f1cd14253644e77a0fd221e542b94c6b0b6e1bc5872581156e27dadae88d170",
+      "path": ".harness/artifacts/3f1cd14253644e77a0fd221e542b94c6b0b6e1bc5872581156e27dadae88d170.txt",
+      "characters": 317,
+      "kind": "progress"
+    }
+  },
+  "created": 1795831560.2653067,
+  "deadline": 1795838760.2653067
+}

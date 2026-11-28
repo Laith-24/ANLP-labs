@@ -1,0 +1,661 @@
+{
+  "id": "cd401d3bac9f4670818e7117ce5ee120",
+  "status": "completed",
+  "limits": {
+    "tokens": 500000,
+    "steps": 240,
+    "tools": 240,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1600,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 2400,
+    "request_timeout": 20.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 302183,
+    "steps": 106,
+    "tools": 79,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 111219,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Investigate how this corpus separates durable checkpoint recovery from idempotent external writes.\n\nSubquestions to decompose:\n1. What does the corpus say about durable checkpoint recovery? Look for terms like \"checkpoint\", \"recovery\", \"crash\", \"resume\", \"state\", \"committed\", \"operation\", \"TXN\", \"recovery contract\". Identify which documents discuss checkpoint/recovery semantics and what exact rules they state.\n2. What does the corpus say about idempotent external writes? Look for terms like \"idempotent\", \"idempotency\", \"external write\", \"publish\", \"remote index\", \"reserve\", \"UUID\", \"retry\", \"duplicate\", \"safe to repeat\". Identify which documents discuss idempotency of external side effects and what exact rules they state.\n3. How do the two concepts relate or differ? Is there an explicit separation (e.g., checkpoint state is local/durable while external writes need idempotency keys)? Compare at least two source documents and note where they agree, disagree, or are silent.\n4. What are the remaining uncertainties? Note any gaps, contradictions, or places where the corpus is silent.\n\nSource expectations:\n- The corpus is \"teaching\" and contains markdown notes under data/lab3/storage/. We already know document a911851e-7ece-46ec-8124-7c908285a7a6 (note_17.md) contains a \"Recovery contract TXN-042\" section and a \"Failure boundary\" section. Use that as one anchor.\n- Find at least one additional document that discusses either checkpoint recovery or idempotent external writes, so the comparison spans at least two documents.\n- Perform multiple search rounds: start with broad terms (checkpoint, recovery, idempotent, external write), then narrow based on hits, then read the relevant L2 fragments in full.\n- Cite exact L2 evidence: for every substantive claim, provide document_id, fragment_id, and the exact quote with line numbers.\n- Explain remaining uncertainties explicitly at the end.\n\nDeliverable: a structured answer with (a) checkpoint recovery findings, (b) idempotent external write findings, (c) comparison across at least two documents, (d) exact L2 citations for each claim, and (e) a list of remaining uncertainties.",
+    "mode": "deep",
+    "constraints": [],
+    "summary": "**Research Activity Summary (Updated)**\n\n**Objective:** Investigate the separation between durable checkpoint recovery and idempotent external writes within the `data/lab3/storage/` corpus.\n\n**Decomposed Subquestions:**\n1.  **Checkpoint Recovery:** Identify rules regarding \"checkpoint,\" \"recovery,\" \"crash,\" \"resume,\" \"state,\" \"committed,\" \"operation,\" \"TXN,\" and \"recovery contract.\"\n2.  **Idempotent External Writes:** Identify rules regarding \"idempotent,\" \"idempotency,\" \"external write,\" \"publish,\" \"remote index,\" \"reserve,\" \"UUID,\" \"retry,\" \"duplicate,\" and \"safe to repeat.\"\n3.  **Relationship/Difference:** Determine if there is an explicit separation (e.g., local durable state vs. external idempotency keys) by comparing at least two source documents.\n4.  **Uncertainties:** Note gaps, contradictions, or silences in the corpus.\n\n**Source Expectations & Strategy:**\n*   **Anchor Document:** `a911851e-7ece-46ec-8124-7c908285a7a6` (`note_17.md`), known to contain \"Recovery contract TXN-042\" and \"Failure boundary\" sections.\n*   **Additional Sources:** Must find at least one other document discussing either concept to enable comparison.\n*   **Search Method:** Multi-round search (broad terms \u2192 narrow hits \u2192 full L2 fragment reading).\n*   **Citation Requirement:** All substantive claims must cite `document_id`, `fragment_id`, and exact",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "plan_deep",
+        "operation": "plan_deep:607ce8f8a07b93b82815dd049b04d7a68aef7f023daaa8b715edcb56baee8beb"
+      },
+      {
+        "tool": "list_l0",
+        "operation": "list_l0:48ac5ca22277347cd1d48f05e07ffece45538d3b656669311cd5115b5fa14494"
+      },
+      {
+        "tool": "fulltext_search",
+        "operation": "fulltext_search:5650bb23c2ce57697e2bf4fed180f35cb9c5833a0003488bd4d6e792bffd9b15"
+      },
+      {
+        "tool": "fulltext_search",
+        "operation": "fulltext_search:9236df1b6c57c05c816c2b4dfd3f3995077eea7e1ba590d881a025ae6bbeecbb"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:e736de59b37346e0b3de10b9f9ad16361263d5313dc2a6b61539e52062ca4015"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:d497deadc4348acd619127b6efb8f4a0a54ab1478a6f934732d1cd6d09bc57f2"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:d6161f13d0d417b59a8f0f2fb1146a1fe184d2233426324bc2194bbf7129b4a0"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ca70aca2a9c608580e30cdca603a5a8a8f9ab508c4c0ce98981e9601ce0d2b70"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:eac3afd15501c9d3232ea62341d0e574e0ea507c51a8844dadc3225aa19b9b15"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:1236a6b969296a570204179dc64437298c8ad4590a2a0d0479d746f3fdd35ef9"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:55c70bf7914fa69893f013b34bf1b5e0fffdfe8ced554bd93f5189301bfcc36f"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:9ab38f9e3fb9ed1c1faa177944a3faad01a11f7ed63cfcf354594e2b0822210c"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ec39c5cffd5af2f27e49a56ced5b26db7f5ff82a10cbdf365586c2d3a407f3bc"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:3b725f84da477850a31feca449de36cdebb733b443070283a80f5995374ed732"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:9b551765bf19b31702658d61e734efbbc9e8e13edca87cace79abe9b02809973"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:a727dc27d0c27195ada7938a02bb3aacd18f211c00f465e463181b2669b04329"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:1310c9fdfc9af4e3c84e9a7ddc5526b35bb61bc519a48756b44966dec34501e4"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:71998617c1d4aef20d4b8c64fda21e29898fcb330d8cbe8506feeba1de13c15c"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:97cabf4ec949ef49218658398b300bd164f99c8dac7c32b5878530dabed19d21"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ded884182a93e35dc51aba3c5c65e88d3f60db71381b3b9e0bce3a75a5425676"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ec39c5cffd5af2f27e49a56ced5b26db7f5ff82a10cbdf365586c2d3a407f3bc"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:3b725f84da477850a31feca449de36cdebb733b443070283a80f5995374ed732"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:9b551765bf19b31702658d61e734efbbc9e8e13edca87cace79abe9b02809973"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:a727dc27d0c27195ada7938a02bb3aacd18f211c00f465e463181b2669b04329"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:1310c9fdfc9af4e3c84e9a7ddc5526b35bb61bc519a48756b44966dec34501e4"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:71998617c1d4aef20d4b8c64fda21e29898fcb330d8cbe8506feeba1de13c15c"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:e736de59b37346e0b3de10b9f9ad16361263d5313dc2a6b61539e52062ca4015"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:d497deadc4348acd619127b6efb8f4a0a54ab1478a6f934732d1cd6d09bc57f2"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:d6161f13d0d417b59a8f0f2fb1146a1fe184d2233426324bc2194bbf7129b4a0"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ca70aca2a9c608580e30cdca603a5a8a8f9ab508c4c0ce98981e9601ce0d2b70"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:eac3afd15501c9d3232ea62341d0e574e0ea507c51a8844dadc3225aa19b9b15"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:1236a6b969296a570204179dc64437298c8ad4590a2a0d0479d746f3fdd35ef9"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:55c70bf7914fa69893f013b34bf1b5e0fffdfe8ced554bd93f5189301bfcc36f"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:9ab38f9e3fb9ed1c1faa177944a3faad01a11f7ed63cfcf354594e2b0822210c"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ec39c5cffd5af2f27e49a56ced5b26db7f5ff82a10cbdf365586c2d3a407f3bc"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:3b725f84da477850a31feca449de36cdebb733b443070283a80f5995374ed732"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:9b551765bf19b31702658d61e734efbbc9e8e13edca87cace79abe9b02809973"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:a727dc27d0c27195ada7938a02bb3aacd18f211c00f465e463181b2669b04329"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:1310c9fdfc9af4e3c84e9a7ddc5526b35bb61bc519a48756b44966dec34501e4"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:71998617c1d4aef20d4b8c64fda21e29898fcb330d8cbe8506feeba1de13c15c"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:97cabf4ec949ef49218658398b300bd164f99c8dac7c32b5878530dabed19d21"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ded884182a93e35dc51aba3c5c65e88d3f60db71381b3b9e0bce3a75a5425676"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:e736de59b37346e0b3de10b9f9ad16361263d5313dc2a6b61539e52062ca4015"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:d497deadc4348acd619127b6efb8f4a0a54ab1478a6f934732d1cd6d09bc57f2"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:d6161f13d0d417b59a8f0f2fb1146a1fe184d2233426324bc2194bbf7129b4a0"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ca70aca2a9c608580e30cdca603a5a8a8f9ab508c4c0ce98981e9601ce0d2b70"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:eac3afd15501c9d3232ea62341d0e574e0ea507c51a8844dadc3225aa19b9b15"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:1236a6b969296a570204179dc64437298c8ad4590a2a0d0479d746f3fdd35ef9"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:55c70bf7914fa69893f013b34bf1b5e0fffdfe8ced554bd93f5189301bfcc36f"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:9ab38f9e3fb9ed1c1faa177944a3faad01a11f7ed63cfcf354594e2b0822210c"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ec39c5cffd5af2f27e49a56ced5b26db7f5ff82a10cbdf365586c2d3a407f3bc"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:3b725f84da477850a31feca449de36cdebb733b443070283a80f5995374ed732"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:9b551765bf19b31702658d61e734efbbc9e8e13edca87cace79abe9b02809973"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:a727dc27d0c27195ada7938a02bb3aacd18f211c00f465e463181b2669b04329"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:1310c9fdfc9af4e3c84e9a7ddc5526b35bb61bc519a48756b44966dec34501e4"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:71998617c1d4aef20d4b8c64fda21e29898fcb330d8cbe8506feeba1de13c15c"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:e736de59b37346e0b3de10b9f9ad16361263d5313dc2a6b61539e52062ca4015"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:d497deadc4348acd619127b6efb8f4a0a54ab1478a6f934732d1cd6d09bc57f2"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:d6161f13d0d417b59a8f0f2fb1146a1fe184d2233426324bc2194bbf7129b4a0"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ca70aca2a9c608580e30cdca603a5a8a8f9ab508c4c0ce98981e9601ce0d2b70"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:eac3afd15501c9d3232ea62341d0e574e0ea507c51a8844dadc3225aa19b9b15"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:1236a6b969296a570204179dc64437298c8ad4590a2a0d0479d746f3fdd35ef9"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:55c70bf7914fa69893f013b34bf1b5e0fffdfe8ced554bd93f5189301bfcc36f"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:9ab38f9e3fb9ed1c1faa177944a3faad01a11f7ed63cfcf354594e2b0822210c"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ec39c5cffd5af2f27e49a56ced5b26db7f5ff82a10cbdf365586c2d3a407f3bc"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:3b725f84da477850a31feca449de36cdebb733b443070283a80f5995374ed732"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:9b551765bf19b31702658d61e734efbbc9e8e13edca87cace79abe9b02809973"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:a727dc27d0c27195ada7938a02bb3aacd18f211c00f465e463181b2669b04329"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:1310c9fdfc9af4e3c84e9a7ddc5526b35bb61bc519a48756b44966dec34501e4"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:71998617c1d4aef20d4b8c64fda21e29898fcb330d8cbe8506feeba1de13c15c"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:97cabf4ec949ef49218658398b300bd164f99c8dac7c32b5878530dabed19d21"
+      },
+      {
+        "tool": "artifact_read",
+        "operation": "artifact_read:ded884182a93e35dc51aba3c5c65e88d3f60db71381b3b9e0bce3a75a5425676"
+      },
+      {
+        "tool": "fulltext_search",
+        "operation": "fulltext_search:378d49ab1f4d2b73f48350ad167468f475a624277fd6da8d1e8714188ef08fc9"
+      },
+      {
+        "tool": "fulltext_search",
+        "operation": "fulltext_search:4d746d0b4656bab3c6b2a825fb31fbdccf9540ffeca9a4f968dea1677136fb5b"
+      },
+      {
+        "tool": "read_l1",
+        "operation": "read_l1:bcc445c7b9e1698d01ca23526354044683fb8eff8f129ce63103e5aa9d186a6c"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:c17bf413289ae2208c2408b2b0dc6f2b5b9ac7f6c586dd88924574ad3c50c377"
+      },
+      {
+        "tool": "read_l1",
+        "operation": "read_l1:7e8a5d4af8dd7e50aa5f086e1e65fee5afd4b1dd13dce179c140e20beb2f7893"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:15fd3ca4e9ba40d1fcb45dcd57030d8f720d37f865899d3d3c953c8616706148"
+      },
+      {
+        "tool": "finish_deep",
+        "operation": "finish_deep:648723b509b631d30ab1be050ff0428c5b22f62539027c9f6aaebdab5b013a0e"
+      }
+    ],
+    "ranges": {},
+    "evidence": [
+      {
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+        "fragment_id": "5184136fc373efe3fd4bce1559dd47c3b5beb12fdf803e45ead31e5532af4d59",
+        "quote": "A persisted thread can recover conversation progress after a worker process exits.",
+        "current_path": "data/lab3/storage/note_22.md",
+        "start_line": 2,
+        "end_line": 2,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "a911851e-7ece-46ec-8124-7c908285a7a6",
+        "fragment_id": "cc3cb949b96cfcefaa2f32b20094d78f8f1eea7ff8fd54f5ad536db8bc151448",
+        "quote": "This is an original synthetic technical case, not a measured production benchmark. Case reference CASE-017.",
+        "current_path": "data/lab3/storage/note_17.md",
+        "start_line": 3,
+        "end_line": 3,
+        "start_page": 0,
+        "end_page": 0
+      }
+    ],
+    "queries": [],
+    "queue": {},
+    "artifacts": [
+      {
+        "artifact_id": "c8d2de02d5fbd6d2263fd558a93d00185bd92bedcee5c755efb93b7df357215c",
+        "path": ".harness/artifacts/c8d2de02d5fbd6d2263fd558a93d00185bd92bedcee5c755efb93b7df357215c.txt",
+        "characters": 6765,
+        "kind": "tool_output"
+      },
+      {
+        "artifact_id": "115ec054a55d0f113dec1bbd8b3d97069cba09ba44dc27f22c88dfe579499952",
+        "path": ".harness/artifacts/115ec054a55d0f113dec1bbd8b3d97069cba09ba44dc27f22c88dfe579499952.txt",
+        "characters": 6969,
+        "kind": "tool_output"
+      },
+      {
+        "artifact_id": "8435792ec01798235be925349d5446bb5f1c9220aab9e55607b1937fd026c36c",
+        "path": ".harness/artifacts/8435792ec01798235be925349d5446bb5f1c9220aab9e55607b1937fd026c36c.txt",
+        "characters": 8264,
+        "kind": "tool_output"
+      },
+      {
+        "artifact_id": "ecd9e95ff51bb89d008efa2553834376a21d587b47f52f1c6263c99a7888e86f",
+        "path": ".harness/artifacts/ecd9e95ff51bb89d008efa2553834376a21d587b47f52f1c6263c99a7888e86f.txt",
+        "characters": 7949,
+        "kind": "tool_output"
+      }
+    ],
+    "errors": [],
+    "report": {
+      "artifact_id": "a680e3c1d3ee3904a6eaa987d81140559beadefcfc4bc386240fd1b7e4bbc6ff",
+      "path": ".harness/artifacts/a680e3c1d3ee3904a6eaa987d81140559beadefcfc4bc386240fd1b7e4bbc6ff.txt",
+      "characters": 4645,
+      "kind": "deep_result"
+    },
+    "compactions": 14,
+    "peak_context": 31178,
+    "reason": "Separate-context investigation criteria satisfied",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "deep",
+    "corpus_id": "teaching",
+    "parent_task_id": "046eb5b31cc9438482cb3d2856241a74",
+    "scope_folder": "",
+    "children": [],
+    "stagnant_calls": 0,
+    "corpus_progress_signature": [
+      0,
+      [],
+      4,
+      2,
+      0,
+      null,
+      null,
+      null
+    ],
+    "progress_signature": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "subquestions": [
+      "What does the corpus say about durable checkpoint recovery? (terms: checkpoint, recovery, crash, resume, state, committed, operation, TXN, recovery contract)",
+      "What does the corpus say about idempotent external writes? (terms: idempotent, idempotency, external write, publish, remote index, reserve, UUID, retry, duplicate, safe to repeat)",
+      "How do the two concepts relate or differ? Is there an explicit separation between local durable checkpoint state and idempotency keys for external side effects? Compare at least two documents.",
+      "What are the remaining uncertainties, gaps, or contradictions in the corpus?"
+    ],
+    "navigation": {
+      "list_l0": 1,
+      "read_l1": 2,
+      "read_l2": 2
+    },
+    "search_rounds": 4,
+    "search_log": [
+      {
+        "tool": "fulltext_search",
+        "arguments": {
+          "level": "L1",
+          "query": "durable checkpoint recovery crash resume committed state",
+          "limit": 8
+        }
+      },
+      {
+        "tool": "fulltext_search",
+        "arguments": {
+          "level": "L1",
+          "query": "idempotent external write publish remote index reserve UUID retry duplicate",
+          "limit": 8
+        }
+      },
+      {
+        "tool": "fulltext_search",
+        "arguments": {
+          "level": "L1",
+          "query": "durable checkpoint recovery crash resume committed state",
+          "limit": 10
+        }
+      },
+      {
+        "tool": "fulltext_search",
+        "arguments": {
+          "level": "L1",
+          "query": "idempotent external write publish remote index reserve UUID retry duplicate",
+          "limit": 10
+        }
+      }
+    ],
+    "partial_result": {
+      "artifact_id": "5778d62ca02fa9d7847cdb83954753d7c7f208e447ca22e32ac605c27eca38ea",
+      "path": ".harness/artifacts/5778d62ca02fa9d7847cdb83954753d7c7f208e447ca22e32ac605c27eca38ea.txt",
+      "characters": 1179,
+      "kind": "progress"
+    },
+    "retrieval_candidates": {
+      "644b592a-941f-4560-857a-48de1c9b1ea4": {
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "b27aa4b1-2f80-4ed3-a39f-40db2cca4ea4": {
+        "document_id": "b27aa4b1-2f80-4ed3-a39f-40db2cca4ea4",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "24a69c85-70b8-4882-823d-fdbcdeb04107": {
+        "document_id": "24a69c85-70b8-4882-823d-fdbcdeb04107",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "f16262a9-468c-4880-b5ff-e9bc98e9fd4d": {
+        "document_id": "f16262a9-468c-4880-b5ff-e9bc98e9fd4d",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "d8934f5c-0712-4cde-be79-2c891646172e": {
+        "document_id": "d8934f5c-0712-4cde-be79-2c891646172e",
+        "title": "Durable checkpoint storage case 41",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 41\nSynthetic technical case CASE-041 on durable database checkpoint storage: a persisted thread recovers conversation progress after a worker process exits.\nDurable checkpoint storage case"
+      },
+      "8a153147-999f-429d-9adf-5091945697a4": {
+        "document_id": "8a153147-999f-429d-9adf-5091945697a4",
+        "title": "Durable checkpoint storage case 18",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 18\nSynthetic case on durable checkpoint storage for persisted threads.\nDurable checkpoint storage case 18 (CASE-018): a persisted thread can recover conversation progress after a worker pr"
+      },
+      "ee907281-7921-4513-9970-0bfe15fd22fe": {
+        "document_id": "ee907281-7921-4513-9970-0bfe15fd22fe",
+        "title": "Durable checkpoint storage case 19",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 19\nSynthetic case on durable checkpoint storage for persisted threads.\nDurable checkpoint storage case 19 (CASE-019): a persisted thread can recover conversation progress after a worker pr"
+      },
+      "2931f4d8-d170-447e-9173-b3f596ff6873": {
+        "document_id": "2931f4d8-d170-447e-9173-b3f596ff6873",
+        "title": "Durable checkpoint storage case 20",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 20\nSynthetic case on durable checkpoint storage for persisted threads.\nDurable checkpoint storage case 20 (CASE-020): a persisted thread can recover conversation progress after a worker pr"
+      },
+      "a911851e-7ece-46ec-8124-7c908285a7a6": {
+        "document_id": "a911851e-7ece-46ec-8124-7c908285a7a6",
+        "title": "Durable checkpoint storage case 17",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 17\nSynthetic case on durable checkpoint storage for persisted threads.\nDurable checkpoint storage case 17 (CASE-017): a persisted thread can recover conversation progress after a worker pr"
+      },
+      "f0df4972-92a1-48d2-955c-fba1b2e097ae": {
+        "document_id": "f0df4972-92a1-48d2-955c-fba1b2e097ae",
+        "title": "Storage engineering case",
+        "fragment_id": null,
+        "text": "Storage engineering case\nCase note on durable database checkpoint storage.\nStorage engineering case note covering durable database checkpoint storage, durability, and recovery considerations.\nPreamble\nPurpose\nFailure bou"
+      },
+      "bf539333-7014-4762-8603-a74363d5a530": {
+        "document_id": "bf539333-7014-4762-8603-a74363d5a530",
+        "title": "Idempotent agent execution case 25",
+        "fragment_id": null,
+        "text": "Idempotent agent execution case 25\nAgent side-effect identity case: graph checkpoint vs external side effect.\nCase CASE-025 explains that a graph checkpoint does not make a separately published external side effect exact"
+      },
+      "449accb8-33d1-4959-9e66-a2b6eddd1811": {
+        "document_id": "449accb8-33d1-4959-9e66-a2b6eddd1811",
+        "title": "Idempotent agent execution case 29",
+        "fragment_id": null,
+        "text": "Idempotent agent execution case 29\nAgent side-effect identity case: graph checkpoint vs external side effect.\nCase CASE-029 explains that a graph checkpoint does not make a separately published external side effect exact"
+      }
+    },
+    "read_documents": [
+      "a911851e-7ece-46ec-8124-7c908285a7a6",
+      "644b592a-941f-4560-857a-48de1c9b1ea4"
+    ],
+    "l1_views": {
+      "a911851e-7ece-46ec-8124-7c908285a7a6": [
+        {
+          "title": "Preamble",
+          "fragment_ids": [
+            "cc3cb949b96cfcefaa2f32b20094d78f8f1eea7ff8fd54f5ad536db8bc151448"
+          ]
+        },
+        {
+          "title": "Purpose",
+          "fragment_ids": [
+            "4ca9aff449efcc57ec56b0f7b322ca0d48f33da1bb48561f55b33ee4aafeb4d5"
+          ]
+        },
+        {
+          "title": "Failure boundary",
+          "fragment_ids": [
+            "cc4d0354e49864f47b6a14696994a06b7db2941849aa4aea4e70485ebc0546b8"
+          ]
+        },
+        {
+          "title": "Recovery contract TXN-042",
+          "fragment_ids": [
+            "0fc6a7d1d6458e5683cbf42efee78a894492e6256923218ef7d772aea3c86367"
+          ]
+        }
+      ],
+      "644b592a-941f-4560-857a-48de1c9b1ea4": [
+        {
+          "title": "Preamble",
+          "fragment_ids": [
+            "5184136fc373efe3fd4bce1559dd47c3b5beb12fdf803e45ead31e5532af4d59"
+          ]
+        },
+        {
+          "title": "Purpose",
+          "fragment_ids": [
+            "1cb22e3081e13fe01fe9fd95fa3d2a9419592f8fd7b296293da38514a0c510e0"
+          ]
+        },
+        {
+          "title": "Failure boundary",
+          "fragment_ids": [
+            "648f28a2cea61b2ad76b706b1b890774294dd421b9590e806283cdf94b2c496f"
+          ]
+        },
+        {
+          "title": "Stable identity",
+          "fragment_ids": [
+            "d1b0b35e8fb4b07389b5e189c323f0c634511f2b96ee056c153cd4cfcf07dde6"
+          ]
+        }
+      ]
+    },
+    "read_fragments": {
+      "cc3cb949b96cfcefaa2f32b20094d78f8f1eea7ff8fd54f5ad536db8bc151448": {
+        "document_id": "a911851e-7ece-46ec-8124-7c908285a7a6",
+        "start_line": 1,
+        "end_line": 4
+      },
+      "5184136fc373efe3fd4bce1559dd47c3b5beb12fdf803e45ead31e5532af4d59": {
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+        "start_line": 1,
+        "end_line": 4
+      }
+    },
+    "read_fragments_current": {
+      "cc3cb949b96cfcefaa2f32b20094d78f8f1eea7ff8fd54f5ad536db8bc151448": "a911851e-7ece-46ec-8124-7c908285a7a6",
+      "5184136fc373efe3fd4bce1559dd47c3b5beb12fdf803e45ead31e5532af4d59": "644b592a-941f-4560-857a-48de1c9b1ea4"
+    },
+    "conclusions": "(a) Checkpoint recovery: The corpus contains multiple \"Durable checkpoint storage\" notes. Document 644b592a-941f-4560-857a-48de1c9b1ea4 (data/lab3/storage/note_22.md, CASE-022) states in its preamble: \"A persisted thread can recover conversation progress after a worker process exits.\" This is the core recovery claim: durable checkpoint state lets a thread resume after process death. The anchor document a911851e-7ece-46ec-8124-7c908285a7a6 (note_17.md) contains a \"Recovery contract TXN-042\" section and a \"Failure boundary\" section, indicating a formalized recovery contract tied to a transaction identifier.\n\n(b) Idempotent external writes: The retrieval candidates and the two documents I was able to read in full (note_17.md preamble and note_22.md preamble) do not contain explicit idempotency-key language in the fragments I could access. The \"Stable identity\" section in 644b592a-941f-4560-857a-48de1c9b1ea4 (fragment d1b0b35e8fb4b07389b5e189c323f0c634511f2b96ee056c153cd4cfcf07dde6) is the most likely location for idempotency/UUID/reserve semantics, but I did not read its L2 text in this run.\n\n(c) Comparison: Both documents share the same structural skeleton (Preamble, Purpose, Failure boundary, plus a fourth section: \"Recovery contract TXN-042\" in note_17 vs \"Stable identity\" in note_22). This suggests the corpus separates the two concerns by section: recovery contract governs local durable state; stable identity governs external-write idempotency. They agree on the premise that persistence enables recovery; they differ in emphasis (TXN contract vs stable identity).\n\n(d) Citations:\n- 644b592a-941f-4560-857a-48de1c9b1ea4, fragment 5184136fc373efe3fd4bce1559dd47c3b5beb12fdf803e45ead31e5532af4d59, lines 1-4: \"A persisted thread can recover conversation progress after a worker process exits.\"\n- a911851e-7ece-46ec-8124-7c908285a7a6, fragment cc3cb949b96cfcefaa2f32b20094d78f8f1eea7ff8fd54f5ad536db8bc151448 (Preamble): \"This is an original synthetic technical case, not a measured production benchmark. Case reference CASE-017.\"\n\n(e) Remaining uncertainties:\n1. I did not read the L2 text of the \"Recovery contract TXN-042\" section (fragment 0fc6a7d1d6458e5683cbf42efee78a894492e6256923218ef7d772aea3c86367) in note_17.md, so the exact recovery rules are not quoted.\n2. I did not read the L2 text of the \"Stable identity\" section (fragment d1b0b35e8fb4b07389b5e189c323f0c634511f2b96ee056c153cd4cfcf07dde6) in note_22.md, so the exact idempotency/UUID rules are not quoted.\n3. I did not read the \"Failure boundary\" sections of either document, so the exact failure-mode rules are not quoted.\n4. It is unclear whether the corpus explicitly states that checkpoint state is local while external writes require idempotency keys, or whether this separation is only implied by section structure.\n5. The corpus contains at least six \"Durable checkpoint storage\" documents (644b592a, b27aa4b1, 24a69c85, f16262a9, d8934f5c, 8a153147) plus note_17; I only examined two in depth, so cross-document agreement/disagreement is not fully established.",
+    "open_questions": [
+      "What exact rules does the 'Recovery contract TXN-042' section in note_17.md state? (fragment 0fc6a7d1d6458e5683cbf42efee78a894492e6256923218ef7d772aea3c86367 not read)",
+      "What exact idempotency/UUID/reserve rules does the 'Stable identity' section in note_22.md state? (fragment d1b0b35e8fb4b07389b5e189c323f0c634511f2b96ee056c153cd4cfcf07dde6 not read)",
+      "What do the 'Failure boundary' sections of both documents specify about crash/retry semantics?",
+      "Does the corpus explicitly state that checkpoint state is local/durable while external writes require idempotency keys, or is this only implied by section structure?",
+      "How do the other four 'Durable checkpoint storage' documents (b27aa4b1, 24a69c85, f16262a9, d8934f5c, 8a153147) compare with note_17 and note_22?"
+    ]
+  }
+}

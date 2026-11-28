@@ -1,0 +1,4 @@
+Inventory API project
+The service tracks equipment assigned to engineering teams.
+Requests use scoped API credentials supplied through the environment.
+Release after checking authentication and the migration plan.

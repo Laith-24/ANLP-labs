@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "documents": 14,
+  "errors": [],
+  "index": {
+    "ok": true,
+    "excerpts": 3,
+    "indexed_documents": 3,
+    "errors": []
+  },
+  "graph_nodes": {
+    "agent": 28,
+    "tools": 20
+  },
+  "tool_calls": {
+    "load_skill": 2,
+    "ls": 7,
+    "cat": 17,
+    "move": 16,
+    "upsert_excerpts": 6,
+    "search_excerpts": 3,
+    "head": 1
+  },
+  "skills_loaded": [
+    "organize_files",
+    "index_excerpts"
+  ],
+  "tests": {
+    "passed": 17
+  },
+  "original_fixture_hashes_match": true
+}

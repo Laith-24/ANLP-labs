@@ -1,0 +1,24 @@
+# Secrets and private environment configuration
+.env
+.env.*
+!.env.example
+
+# Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local service data
+.elastic-data/
+.tools/
+.uv-cache/
+.python/
+*.egg-info/
+.harness/
+.corpus/
+.automation/
+workspace_baseline/
+
+# Generated submission archives
+submission/

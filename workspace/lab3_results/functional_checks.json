@@ -1,0 +1,51 @@
+{
+  "documents": 42,
+  "L1": 42,
+  "L2": 378,
+  "six_combinations": [
+    {
+      "level": "L1",
+      "method": "fulltext",
+      "control_match": true
+    },
+    {
+      "level": "L1",
+      "method": "grep",
+      "control_match": true
+    },
+    {
+      "level": "L1",
+      "method": "vector",
+      "control_match": true
+    },
+    {
+      "level": "L2",
+      "method": "fulltext",
+      "control_match": true
+    },
+    {
+      "level": "L2",
+      "method": "grep",
+      "control_match": true
+    },
+    {
+      "level": "L2",
+      "method": "vector",
+      "control_match": true
+    }
+  ],
+  "complete_l0_pages": 14,
+  "audit_mentions": 24,
+  "audit_grep_pages": 12,
+  "source_integrity": true,
+  "complete_unranked_fulltext": {
+    "L1": {
+      "pages": 4,
+      "matches": 8
+    },
+    "L2": {
+      "pages": 16,
+      "matches": 32
+    }
+  }
+}

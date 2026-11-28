@@ -1,0 +1,8 @@
+{
+  "tokens": 350000,
+  "steps": 100,
+  "working_context": 28000,
+  "search_calls": 10,
+  "http_requests": 35,
+  "deadline_seconds": 1800
+}

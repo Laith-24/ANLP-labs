@@ -1,0 +1,6 @@
+{
+  "tokens": 80000,
+  "steps": 10,
+  "tools": 4,
+  "working_context": 26000
+}

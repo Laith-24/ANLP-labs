@@ -1,0 +1,16 @@
+{
+  "schedule_id": "itmo-lab4-demo-topics",
+  "paused": true,
+  "actions": 2,
+  "overlap_skipped": 4,
+  "recent_actions": [
+    {
+      "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:06:00Z",
+      "scheduled_at": "2026-11-28T02:06:00+00:00"
+    },
+    {
+      "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:09:00Z",
+      "scheduled_at": "2026-11-28T02:09:00+00:00"
+    }
+  ]
+}

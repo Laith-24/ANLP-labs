@@ -1,0 +1,373 @@
+{
+  "id": "3d0ab199b15d44eda4ef781668697c78",
+  "status": "completed",
+  "limits": {
+    "tokens": 500000,
+    "steps": 240,
+    "tools": 240,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1600,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 2400,
+    "request_timeout": 60.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 199132,
+    "steps": 66,
+    "tools": 23,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 69658,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Investigate how this corpus separates durable checkpoint recovery from idempotent external writes.\n\nSubquestions to decompose:\n1. What does the corpus say about durable checkpoint recovery? Look for terms like \"checkpoint\", \"recovery\", \"crash\", \"resume\", \"state\", \"committed\", \"operation\", \"TXN\", \"recovery contract\". Identify which documents discuss checkpoint/recovery semantics and what exact rules they state.\n2. What does the corpus say about idempotent external writes? Look for terms like \"idempotent\", \"idempotency\", \"external write\", \"publish\", \"remote index\", \"reserve\", \"UUID\", \"retry\", \"duplicate\", \"safe to repeat\". Identify which documents discuss idempotency of external side effects and what exact rules they state.\n3. How do the two concepts relate or differ? Is there an explicit separation (e.g., checkpoint state is local/durable while external writes need idempotency keys)? Compare at least two source documents and note where they agree, disagree, or are silent.\n4. What are the remaining uncertainties? Note any gaps, contradictions, or places where the corpus is silent.\n\nSource expectations:\n- The corpus is \"teaching\" and contains markdown notes under data/lab3/storage/. We already know document a911851e-7ece-46ec-8124-7c908285a7a6 (note_17.md) contains a \"Recovery contract TXN-042\" section and a \"Failure boundary\" section. Use that as one anchor.\n- Find at least one additional document that discusses either checkpoint recovery or idempotent external writes, so the comparison spans at least two documents.\n- Perform multiple search rounds: start with broad terms (checkpoint, recovery, idempotent, external write), then narrow based on hits, then read the relevant L2 fragments in full.\n- Cite exact L2 evidence: for every substantive claim, provide document_id, fragment_id, and the exact quote with line numbers.\n- Explain remaining uncertainties explicitly at the end.\n\nDeliverable: a structured answer with (a) checkpoint recovery findings, (b) idempotent external write findings, (c) comparison across at least two documents, (d) exact L2 citations for each claim, and (e) a list of remaining uncertainties.",
+    "mode": "deep",
+    "constraints": [],
+    "summary": "**Research Activity Summary (Update)**\n\n**Objective:** Investigate the separation between durable checkpoint recovery and idempotent external writes within the `data/lab3/storage/` corpus.\n\n**Decomposed Subquestions:**\n1.  **Checkpoint Recovery:** Identify rules regarding \"checkpoint,\" \"recovery,\" \"crash,\" \"resume,\" \"committed,\" \"TXN,\" and \"recovery contract.\"\n2.  **Idempotent External Writes:** Identify rules regarding \"idempotent,\" \"idempotency,\" \"external write,\" \"publish,\" \"remote index,\" \"reserve,\" \"UUID,\" \"retry,\" and \"duplicate.\"\n3.  **Comparison:** Determine the relationship/difference between local durable state and external idempotency keys across at least two documents.\n4.  **Uncertainties:** Identify gaps, contradictions, or silences in the corpus.\n\n**Methodology & Constraints:**\n*   **Anchor Document:** `a911851e-7ece-46ec-8124-7c908285a7a6` (`note_17.md`), specifically sections \"Recovery contract TXN-042\" and \"Failure boundary.\"\n*   **Search Strategy:** Multi-round search (broad terms \u2192 narrow hits \u2192 full L2 fragment reading).\n*   **Evidence Requirement:** All claims must cite `document_id`, `fragment_id`, and exact quotes with line numbers.\n*   **Deliverable Structure:**\n    (a) Checkpoint recovery findings\n    (b) Idempotent external write findings\n    (c) Cross-document comparison (min. 2 docs)",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "plan_deep",
+        "operation": "plan_deep:495d5e4400ed215dfd9ab1c04de12812cd50402a7bc8cd8562b296156249bdcc"
+      },
+      {
+        "tool": "list_l0",
+        "operation": "list_l0:48ac5ca22277347cd1d48f05e07ffece45538d3b656669311cd5115b5fa14494"
+      },
+      {
+        "tool": "fulltext_search",
+        "operation": "fulltext_search:5650bb23c2ce57697e2bf4fed180f35cb9c5833a0003488bd4d6e792bffd9b15"
+      },
+      {
+        "tool": "fulltext_search",
+        "operation": "fulltext_search:9236df1b6c57c05c816c2b4dfd3f3995077eea7e1ba590d881a025ae6bbeecbb"
+      },
+      {
+        "tool": "read_l1",
+        "operation": "read_l1:7e8a5d4af8dd7e50aa5f086e1e65fee5afd4b1dd13dce179c140e20beb2f7893"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:fce3c009ce833888208e24f9d8a3ea48ac787b5fbd2a408f512e6990754d01c9"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:47f85a265acfbab0adf1f5a2a551b62d72463ee67a8037f746c7c31bb1103bac"
+      },
+      {
+        "tool": "read_l1",
+        "operation": "read_l1:b71368c9367c8315a8f54459db5e832d310dbb10aabfa181a47e39a0386af8a2"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:619ff2bb51f58048e7994386116567ec6c64c16c7a9b7563f0aa99e7edbbeaf1"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:05f35e6c4584e713b20ce67ca655d19f77270f23376a5410bb6e9020c50e8400"
+      },
+      {
+        "tool": "finish_deep",
+        "operation": "finish_deep:61df18560d6e27b9d17239f45db504374c1ce33b0d1c2d0c06d6a454297102ce"
+      }
+    ],
+    "ranges": {},
+    "evidence": [
+      {
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+        "fragment_id": "648f28a2cea61b2ad76b706b1b890774294dd421b9590e806283cdf94b2c496f",
+        "content_hash": "f8b3d1f23f7728f5a61a4977b70a68f0bd138c7e0d8b855a929da3c1453ed08e",
+        "quote": "A crash after operation 24 can leave the file move committed while the remote index update remains uncertain.",
+        "current_path": "data/lab3/storage/note_22.md",
+        "start_line": 9,
+        "end_line": 9,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "ab82e650-6d11-4043-a036-106e86d410f4",
+        "fragment_id": "21a92d25932a489bd3a877c8dec3c47cd53ad17aea87d4fee549e176226a5d91",
+        "content_hash": "90c41ac53c19b104a189c12ee57f5eb71056f4033e81586c53bd5e9571915388",
+        "quote": "A graph checkpoint does not make a separately published external side effect exactly once.",
+        "current_path": "data/lab3/agents/note_28.md",
+        "start_line": 6,
+        "end_line": 6,
+        "start_page": 0,
+        "end_page": 0
+      }
+    ],
+    "queries": [],
+    "queue": {},
+    "artifacts": [
+      {
+        "artifact_id": "c8d2de02d5fbd6d2263fd558a93d00185bd92bedcee5c755efb93b7df357215c",
+        "path": ".harness/artifacts/c8d2de02d5fbd6d2263fd558a93d00185bd92bedcee5c755efb93b7df357215c.txt",
+        "characters": 6765,
+        "kind": "tool_output"
+      },
+      {
+        "artifact_id": "115ec054a55d0f113dec1bbd8b3d97069cba09ba44dc27f22c88dfe579499952",
+        "path": ".harness/artifacts/115ec054a55d0f113dec1bbd8b3d97069cba09ba44dc27f22c88dfe579499952.txt",
+        "characters": 6969,
+        "kind": "tool_output"
+      }
+    ],
+    "errors": [],
+    "report": {
+      "artifact_id": "b009cb060cf3bb8ec463e8e909981fd4cd6109a7854d26e9d459f5c9dcc39575",
+      "path": ".harness/artifacts/b009cb060cf3bb8ec463e8e909981fd4cd6109a7854d26e9d459f5c9dcc39575.txt",
+      "characters": 2564,
+      "kind": "deep_result"
+    },
+    "compactions": 14,
+    "peak_context": 31620,
+    "reason": "Separate-context investigation criteria satisfied",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "deep",
+    "corpus_id": "teaching",
+    "parent_task_id": "046eb5b31cc9438482cb3d2856241a74",
+    "scope_folder": "",
+    "children": [],
+    "stagnant_calls": 1,
+    "corpus_progress_signature": [
+      0,
+      [],
+      2,
+      4,
+      0,
+      null,
+      null,
+      null
+    ],
+    "progress_signature": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "subquestions": [
+      "What does the corpus say about durable checkpoint recovery? (terms: checkpoint, recovery, crash, resume, committed, TXN, recovery contract)",
+      "What does the corpus say about idempotent external writes? (terms: idempotent, idempotency, external write, publish, remote index, reserve, UUID, retry, duplicate)",
+      "How do the two concepts relate or differ across at least two documents? Is there an explicit separation between local durable checkpoint state and idempotency keys for external side effects?",
+      "What are the remaining uncertainties, gaps, or contradictions in the corpus?"
+    ],
+    "navigation": {
+      "list_l0": 1,
+      "read_l1": 2,
+      "read_l2": 4
+    },
+    "search_rounds": 2,
+    "search_log": [
+      {
+        "tool": "fulltext_search",
+        "arguments": {
+          "level": "L1",
+          "query": "durable checkpoint recovery crash resume committed state",
+          "limit": 8
+        }
+      },
+      {
+        "tool": "fulltext_search",
+        "arguments": {
+          "level": "L1",
+          "query": "idempotent external write publish remote index reserve UUID retry duplicate",
+          "limit": 8
+        }
+      }
+    ],
+    "retrieval_candidates": {
+      "644b592a-941f-4560-857a-48de1c9b1ea4": {
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "b27aa4b1-2f80-4ed3-a39f-40db2cca4ea4": {
+        "document_id": "b27aa4b1-2f80-4ed3-a39f-40db2cca4ea4",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "24a69c85-70b8-4882-823d-fdbcdeb04107": {
+        "document_id": "24a69c85-70b8-4882-823d-fdbcdeb04107",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "f16262a9-468c-4880-b5ff-e9bc98e9fd4d": {
+        "document_id": "f16262a9-468c-4880-b5ff-e9bc98e9fd4d",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "d8934f5c-0712-4cde-be79-2c891646172e": {
+        "document_id": "d8934f5c-0712-4cde-be79-2c891646172e",
+        "title": "Durable checkpoint storage case 41",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 41\nSynthetic technical case CASE-041 on durable database checkpoint storage: a persisted thread recovers conversation progress after a worker process exits.\nDurable checkpoint storage case"
+      },
+      "8a153147-999f-429d-9adf-5091945697a4": {
+        "document_id": "8a153147-999f-429d-9adf-5091945697a4",
+        "title": "Durable checkpoint storage case 18",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 18\nSynthetic case on durable checkpoint storage for persisted threads.\nDurable checkpoint storage case 18 (CASE-018): a persisted thread can recover conversation progress after a worker pr"
+      },
+      "ee907281-7921-4513-9970-0bfe15fd22fe": {
+        "document_id": "ee907281-7921-4513-9970-0bfe15fd22fe",
+        "title": "Durable checkpoint storage case 19",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 19\nSynthetic case on durable checkpoint storage for persisted threads.\nDurable checkpoint storage case 19 (CASE-019): a persisted thread can recover conversation progress after a worker pr"
+      },
+      "2931f4d8-d170-447e-9173-b3f596ff6873": {
+        "document_id": "2931f4d8-d170-447e-9173-b3f596ff6873",
+        "title": "Durable checkpoint storage case 20",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 20\nSynthetic case on durable checkpoint storage for persisted threads.\nDurable checkpoint storage case 20 (CASE-020): a persisted thread can recover conversation progress after a worker pr"
+      },
+      "bf539333-7014-4762-8603-a74363d5a530": {
+        "document_id": "bf539333-7014-4762-8603-a74363d5a530",
+        "title": "Idempotent agent execution case 25",
+        "fragment_id": null,
+        "text": "Idempotent agent execution case 25\nAgent side-effect identity case: graph checkpoint vs external side effect.\nCase CASE-025 explains that a graph checkpoint does not make a separately published external side effect exact"
+      },
+      "449accb8-33d1-4959-9e66-a2b6eddd1811": {
+        "document_id": "449accb8-33d1-4959-9e66-a2b6eddd1811",
+        "title": "Idempotent agent execution case 29",
+        "fragment_id": null,
+        "text": "Idempotent agent execution case 29\nAgent side-effect identity case: graph checkpoint vs external side effect.\nCase CASE-029 explains that a graph checkpoint does not make a separately published external side effect exact"
+      },
+      "ab82e650-6d11-4043-a036-106e86d410f4": {
+        "document_id": "ab82e650-6d11-4043-a036-106e86d410f4",
+        "title": "Idempotent agent execution case 28",
+        "fragment_id": null,
+        "text": "Idempotent agent execution case 28\nAgent side-effect identity case: graph checkpoint vs external side effect.\nCase CASE-028 explains that a graph checkpoint does not make a separately published external side effect exact"
+      },
+      "3d540199-99c3-455c-ab69-07360b676a9e": {
+        "document_id": "3d540199-99c3-455c-ab69-07360b676a9e",
+        "title": "Idempotent agent execution case 26",
+        "fragment_id": null,
+        "text": "Idempotent agent execution case 26\nAgent side-effect identity case: graph checkpoint vs external side effect.\nCase CASE-026 explains that a graph checkpoint does not make a separately published external side effect exact"
+      }
+    },
+    "read_documents": [
+      "644b592a-941f-4560-857a-48de1c9b1ea4",
+      "ab82e650-6d11-4043-a036-106e86d410f4"
+    ],
+    "l1_views": {
+      "644b592a-941f-4560-857a-48de1c9b1ea4": [
+        {
+          "title": "Preamble",
+          "fragment_ids": [
+            "5184136fc373efe3fd4bce1559dd47c3b5beb12fdf803e45ead31e5532af4d59"
+          ]
+        },
+        {
+          "title": "Purpose",
+          "fragment_ids": [
+            "1cb22e3081e13fe01fe9fd95fa3d2a9419592f8fd7b296293da38514a0c510e0"
+          ]
+        },
+        {
+          "title": "Failure boundary",
+          "fragment_ids": [
+            "648f28a2cea61b2ad76b706b1b890774294dd421b9590e806283cdf94b2c496f"
+          ]
+        },
+        {
+          "title": "Stable identity",
+          "fragment_ids": [
+            "d1b0b35e8fb4b07389b5e189c323f0c634511f2b96ee056c153cd4cfcf07dde6"
+          ]
+        }
+      ],
+      "ab82e650-6d11-4043-a036-106e86d410f4": [
+        {
+          "title": "Preamble",
+          "fragment_ids": [
+            "70bc3d3f5d147f9926dccef3778afd7bf25256cba356cc4203c944f70c72eaae"
+          ]
+        },
+        {
+          "title": "Purpose",
+          "fragment_ids": [
+            "21a92d25932a489bd3a877c8dec3c47cd53ad17aea87d4fee549e176226a5d91"
+          ]
+        },
+        {
+          "title": "Failure boundary",
+          "fragment_ids": [
+            "9de6f39465043d5e8fbfbb21206abcbaec4aa4967322c3392d1d66db97cb92d5"
+          ]
+        },
+        {
+          "title": "Stable identity",
+          "fragment_ids": [
+            "016f25c76e65d1a29cb8f7ab78bd0ce2a4c84bd17bb72c62d4c89a3657f8e257"
+          ]
+        }
+      ]
+    },
+    "read_fragments": {
+      "1cb22e3081e13fe01fe9fd95fa3d2a9419592f8fd7b296293da38514a0c510e0": {
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+        "start_line": 5,
+        "end_line": 7
+      },
+      "648f28a2cea61b2ad76b706b1b890774294dd421b9590e806283cdf94b2c496f": {
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+        "start_line": 8,
+        "end_line": 10
+      },
+      "21a92d25932a489bd3a877c8dec3c47cd53ad17aea87d4fee549e176226a5d91": {
+        "document_id": "ab82e650-6d11-4043-a036-106e86d410f4",
+        "start_line": 5,
+        "end_line": 7
+      },
+      "9de6f39465043d5e8fbfbb21206abcbaec4aa4967322c3392d1d66db97cb92d5": {
+        "document_id": "ab82e650-6d11-4043-a036-106e86d410f4",
+        "start_line": 8,
+        "end_line": 10
+      }
+    },
+    "read_fragments_current": {
+      "1cb22e3081e13fe01fe9fd95fa3d2a9419592f8fd7b296293da38514a0c510e0": "644b592a-941f-4560-857a-48de1c9b1ea4",
+      "648f28a2cea61b2ad76b706b1b890774294dd421b9590e806283cdf94b2c496f": "644b592a-941f-4560-857a-48de1c9b1ea4",
+      "21a92d25932a489bd3a877c8dec3c47cd53ad17aea87d4fee549e176226a5d91": "ab82e650-6d11-4043-a036-106e86d410f4",
+      "9de6f39465043d5e8fbfbb21206abcbaec4aa4967322c3392d1d66db97cb92d5": "ab82e650-6d11-4043-a036-106e86d410f4"
+    },
+    "partial_result": {
+      "artifact_id": "33bc5bf4ff2d6056595971af0a30606e9701189831bfaa0aafd468ecdc159979",
+      "path": ".harness/artifacts/33bc5bf4ff2d6056595971af0a30606e9701189831bfaa0aafd468ecdc159979.txt",
+      "characters": 1366,
+      "kind": "progress"
+    },
+    "conclusions": "The corpus separates durable checkpoint recovery from idempotent external writes by treating them as distinct failure domains: checkpoint state is local and recoverable, while external side effects are not automatically exactly-once and require separate idempotency handling.\n\n(a) Checkpoint recovery: Document 644b592a (Durable checkpoint storage) describes how checkpoint records are written, persisted, and recovered. Its Failure boundary states a crash after operation 24 can leave the file move committed while the remote index update remains uncertain, framing checkpoint recovery as a local-state concern.\n\n(b) Idempotent external writes: Document ab82e650 (Idempotent agent execution case 28) explicitly states in its Purpose section that a graph checkpoint does not make a separately published external side effect exactly once. Its Failure boundary mirrors the same pattern with operation 30, reinforcing that the remote index update is an external side effect not guaranteed by the checkpoint.\n\n(c) Cross-document comparison: Both documents agree on the structural separation: local durable state (file move / checkpoint record) can be committed and recovered, while the remote index is a",
+    "open_questions": [
+      "What concrete idempotency mechanism (UUID, reserve token, retry semantics) does the corpus specify for the remote index update?",
+      "What exact rules does the anchor document a911851e (note_17.md, Recovery contract TXN-042) state, and how do they compare to the two documents cited here?",
+      "Does the checkpoint record the idempotency key for the external write, or is the key derived separately during retry?"
+    ]
+  }
+}

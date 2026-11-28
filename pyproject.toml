@@ -1,0 +1,35 @@
+[project]
+name = "itmo-file-organizer"
+version = "0.1.0"
+description = "Lab 1: conversational file organization and excerpt indexing over MCP"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "langgraph==0.6.7",
+  "langchain-openai==0.3.33",
+  "langchain-mcp-adapters==0.1.11",
+  "mcp==1.13.1",
+  "elasticsearch==9.1.1",
+  "httpx==0.28.1",
+  "python-dotenv==1.1.1",
+  "pydantic==2.11.7",
+  "filelock==3.19.1",
+  "langgraph-checkpoint-sqlite==2.0.11",
+  "aiosqlite==0.21.0",
+  "fastembed==0.7.3",
+  "temporalio==1.37.0",
+]
+
+[dependency-groups]
+dev = ["pytest==8.4.2", "pytest-asyncio==1.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = ["integration: requires the local Elasticsearch service"]
+
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["lab1", "lab2", "lab3", "lab4"]

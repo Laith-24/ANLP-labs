@@ -1,0 +1,4 @@
+Backup procedure
+Keep an offline copy of original documents before changing storage systems.
+Verify file hashes after restoring a collection.
+Do not place API keys or passwords in shared archives.

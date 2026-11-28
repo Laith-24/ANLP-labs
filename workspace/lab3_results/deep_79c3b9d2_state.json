@@ -1,0 +1,311 @@
+{
+  "id": "79c3b9d24c4f479890ebd8e67feec221",
+  "status": "failed",
+  "limits": {
+    "tokens": 303477,
+    "steps": 160,
+    "tools": 240,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1600,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 900,
+    "request_timeout": 20.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 92469,
+    "steps": 20,
+    "tools": 10,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 15947,
+    "failed_attempts": 2,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Resume deep task 3d0ab199b15d44eda4ef781668697c78. The assignment is: \"Investigate how this corpus separates durable checkpoint recovery from idempotent external writes.\"\n\nContext so far:\n- We already have two L2 citations from document a911851e-7ece-46ec-8124-7c908285a7a6 (note_17.md):\n  1. Line 12: \"TXN-042: reserve the document UUID before publishing excerpt records.\" (fragment 0fc6a7d1d6458e5683cbf42efee78a894492e6256923218ef7d772aea3c86367)\n  2. Line 9: \"A crash after operation 19 can leave the file move committed while the remote index update remains uncertain.\" (fragment cc4d0354e49864f47b6a14696994a06b7db2941849aa4aea4e70485ebc0546b8)\n\nWhat I need you to do:\n1. Search the teaching corpus (data/lab3/storage/) for at least one OTHER document (different document_id) that discusses either checkpoint recovery, crash recovery, idempotent writes, idempotency keys, external side effects, or retry semantics. Use terms like \"checkpoint\", \"recovery\", \"crash\", \"idempotent\", \"idempotency\", \"external write\", \"retry\", \"duplicate\", \"committed\", \"operation\", \"TXN\", \"resume\", \"state\".\n2. Read the relevant L2 fragments in full.\n3. Return: (a) the document_id, fragment_id, exact quote, and line numbers for at least one substantive citation from a DIFFERENT document than a911851e; (b) a brief note on how that document's content relates to or contrasts with note_17.md's recovery contract; (c) any remaining uncertainties or gaps.\n\nThe final answer I will save must have exactly two substantive citations from two different documents, a short conclusion, and short open questions. So I need you to find that second document and give me the exact L2 evidence.",
+    "mode": "deep",
+    "constraints": [],
+    "summary": "**Research Activity Summary**\n\n**Task ID:** 3d0ab199b15d44eda4ef781668697c78\n**Objective:** Identify a second document (distinct from `a911851e-7ece-46ec-8124-7c908285a7a6`) in `data/lab3/storage/` containing L2 evidence on checkpoint recovery, crash recovery, or idempotent external writes.\n\n**Completed Actions:**\n1.  **Context Verification:** Confirmed existing L2 citations from `note_17.md` (Doc ID: `a911851e-7ece-46ec-8124-7c908285a7a6`):\n    *   Line 12: \"TXN-042: reserve the document UUID before publishing excerpt records.\" (Fragment: `0fc6a7d1d6458e5683cbf42efee78a894492e6256923218ef7d772aea3c86367`)\n    *   Line 9: \"A crash after operation 19 can leave the file move committed while the remote index update remains uncertain.\" (Fragment: `cc4d0354e49864f47b6a14696994a06b7db2941849aa4aea4e70485",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "plan_deep",
+        "operation": "plan_deep:b1fdc0e941e152bbf3e844e1f65359591d215fdb94f0d76426429f4fba07ccdd"
+      },
+      {
+        "tool": "list_l0",
+        "operation": "list_l0:c45292109be558cabc90690947f713f1f0dc49723bd19bff104e9e6ae631220b"
+      },
+      {
+        "tool": "fulltext_search",
+        "operation": "fulltext_search:2d9c0cc7ba93461f352a6001c9c2ce7a41c1af0c30ff9b5e25e2fd53577419df"
+      },
+      {
+        "tool": "fulltext_search",
+        "operation": "fulltext_search:c204e59a6028dc8902d1d4f99ee4f7731729e74cd96bdd92a1e533c779be909f"
+      },
+      {
+        "tool": "read_l1",
+        "operation": "read_l1:7e8a5d4af8dd7e50aa5f086e1e65fee5afd4b1dd13dce179c140e20beb2f7893"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:fce3c009ce833888208e24f9d8a3ea48ac787b5fbd2a408f512e6990754d01c9"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:47f85a265acfbab0adf1f5a2a551b62d72463ee67a8037f746c7c31bb1103bac"
+      },
+      {
+        "tool": "read_l1",
+        "operation": "read_l1:6b5df8fb3dde293da340459cdd722553f97ff0c1c538b414fb28e89475b84c66"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:3ad41a53c561a7cd30c897a002c23545d701b8f22b59fec5332369c7f76382a5"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:8164fc9e5cb68b45b0c6820893ae3b55435656be6ce21f82915f7af51f49a63f"
+      }
+    ],
+    "ranges": {},
+    "evidence": [],
+    "queries": [],
+    "queue": {},
+    "artifacts": [
+      {
+        "artifact_id": "54ac6bbf8300071dbeb5e84fda724e970d42f822c5d8956969c8eb0d008c9812",
+        "path": ".harness/artifacts/54ac6bbf8300071dbeb5e84fda724e970d42f822c5d8956969c8eb0d008c9812.txt",
+        "characters": 6769,
+        "kind": "tool_output"
+      }
+    ],
+    "errors": [
+      {
+        "type": "APITimeoutError",
+        "message": "Request timed out."
+      }
+    ],
+    "report": null,
+    "compactions": 2,
+    "peak_context": 31225,
+    "reason": "APITimeoutError: Request timed out.",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "deep",
+    "corpus_id": "teaching",
+    "parent_task_id": "046eb5b31cc9438482cb3d2856241a74",
+    "scope_folder": "",
+    "children": [],
+    "stagnant_calls": 0,
+    "corpus_progress_signature": [
+      0,
+      [],
+      2,
+      4,
+      0,
+      null,
+      null,
+      null
+    ],
+    "progress_signature": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "subquestions": [
+      "Which other document in the teaching corpus discusses checkpoint recovery, crash recovery, or durable state resumption, and what exact L2 text does it contain?",
+      "Which other document in the teaching corpus discusses idempotent external writes, idempotency keys, retry semantics, or duplicate side effects, and what exact L2 text does it contain?",
+      "How do the recovery/idempotency concepts in the second document relate to or contrast with note_17.md's TXN-042 and operation-19 crash-recovery contract?"
+    ],
+    "navigation": {
+      "list_l0": 1,
+      "read_l1": 2,
+      "read_l2": 4
+    },
+    "search_rounds": 2,
+    "search_log": [
+      {
+        "tool": "fulltext_search",
+        "arguments": {
+          "level": "L1",
+          "query": "idempotent external write idempotency key retry duplicate side effect",
+          "folder": "data/lab3/storage/",
+          "limit": 8
+        }
+      },
+      {
+        "tool": "fulltext_search",
+        "arguments": {
+          "level": "L1",
+          "query": "checkpoint recovery crash resume durable state",
+          "folder": "data/lab3/storage/",
+          "limit": 8
+        }
+      }
+    ],
+    "retrieval_candidates": {
+      "644b592a-941f-4560-857a-48de1c9b1ea4": {
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "b27aa4b1-2f80-4ed3-a39f-40db2cca4ea4": {
+        "document_id": "b27aa4b1-2f80-4ed3-a39f-40db2cca4ea4",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "24a69c85-70b8-4882-823d-fdbcdeb04107": {
+        "document_id": "24a69c85-70b8-4882-823d-fdbcdeb04107",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "f16262a9-468c-4880-b5ff-e9bc98e9fd4d": {
+        "document_id": "f16262a9-468c-4880-b5ff-e9bc98e9fd4d",
+        "title": "Durable checkpoint storage",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage\nCheckpoint storage design note for durable database state.\nThe note describes durable checkpoint storage for a database, covering how checkpoint records are written, persisted, and recovered so"
+      },
+      "d8934f5c-0712-4cde-be79-2c891646172e": {
+        "document_id": "d8934f5c-0712-4cde-be79-2c891646172e",
+        "title": "Durable checkpoint storage case 41",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 41\nSynthetic technical case CASE-041 on durable database checkpoint storage: a persisted thread recovers conversation progress after a worker process exits.\nDurable checkpoint storage case"
+      },
+      "8a153147-999f-429d-9adf-5091945697a4": {
+        "document_id": "8a153147-999f-429d-9adf-5091945697a4",
+        "title": "Durable checkpoint storage case 18",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 18\nSynthetic case on durable checkpoint storage for persisted threads.\nDurable checkpoint storage case 18 (CASE-018): a persisted thread can recover conversation progress after a worker pr"
+      },
+      "ee907281-7921-4513-9970-0bfe15fd22fe": {
+        "document_id": "ee907281-7921-4513-9970-0bfe15fd22fe",
+        "title": "Durable checkpoint storage case 19",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 19\nSynthetic case on durable checkpoint storage for persisted threads.\nDurable checkpoint storage case 19 (CASE-019): a persisted thread can recover conversation progress after a worker pr"
+      },
+      "2931f4d8-d170-447e-9173-b3f596ff6873": {
+        "document_id": "2931f4d8-d170-447e-9173-b3f596ff6873",
+        "title": "Durable checkpoint storage case 20",
+        "fragment_id": null,
+        "text": "Durable checkpoint storage case 20\nSynthetic case on durable checkpoint storage for persisted threads.\nDurable checkpoint storage case 20 (CASE-020): a persisted thread can recover conversation progress after a worker pr"
+      }
+    },
+    "read_documents": [
+      "644b592a-941f-4560-857a-48de1c9b1ea4",
+      "d8934f5c-0712-4cde-be79-2c891646172e"
+    ],
+    "l1_views": {
+      "644b592a-941f-4560-857a-48de1c9b1ea4": [
+        {
+          "title": "Preamble",
+          "fragment_ids": [
+            "5184136fc373efe3fd4bce1559dd47c3b5beb12fdf803e45ead31e5532af4d59"
+          ]
+        },
+        {
+          "title": "Purpose",
+          "fragment_ids": [
+            "1cb22e3081e13fe01fe9fd95fa3d2a9419592f8fd7b296293da38514a0c510e0"
+          ]
+        },
+        {
+          "title": "Failure boundary",
+          "fragment_ids": [
+            "648f28a2cea61b2ad76b706b1b890774294dd421b9590e806283cdf94b2c496f"
+          ]
+        },
+        {
+          "title": "Stable identity",
+          "fragment_ids": [
+            "d1b0b35e8fb4b07389b5e189c323f0c634511f2b96ee056c153cd4cfcf07dde6"
+          ]
+        }
+      ],
+      "d8934f5c-0712-4cde-be79-2c891646172e": [
+        {
+          "title": "Preamble",
+          "fragment_ids": [
+            "c18c1ccc30e7fa3623cf210446175374f9404f18dfc396413a6d70152fc7e63e"
+          ]
+        },
+        {
+          "title": "Purpose",
+          "fragment_ids": [
+            "53e6dac24e1e04a29b993426539a45a9c865047b79777a2fd4705a91e77cec5e"
+          ]
+        },
+        {
+          "title": "Failure boundary",
+          "fragment_ids": [
+            "720a375370c2fe37bc3edb54954d2b6bd6dc3ee91875f382ae58f51eb792ab9d"
+          ]
+        },
+        {
+          "title": "Stable identity",
+          "fragment_ids": [
+            "0bfe41cadefd0b5fb586efa7eb5a1db12755d4b023a0fa034b159e90543b4bb4"
+          ]
+        }
+      ]
+    },
+    "read_fragments": {
+      "1cb22e3081e13fe01fe9fd95fa3d2a9419592f8fd7b296293da38514a0c510e0": {
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+        "start_line": 5,
+        "end_line": 7
+      },
+      "648f28a2cea61b2ad76b706b1b890774294dd421b9590e806283cdf94b2c496f": {
+        "document_id": "644b592a-941f-4560-857a-48de1c9b1ea4",
+        "start_line": 8,
+        "end_line": 10
+      },
+      "53e6dac24e1e04a29b993426539a45a9c865047b79777a2fd4705a91e77cec5e": {
+        "document_id": "d8934f5c-0712-4cde-be79-2c891646172e",
+        "start_line": 5,
+        "end_line": 7
+      },
+      "720a375370c2fe37bc3edb54954d2b6bd6dc3ee91875f382ae58f51eb792ab9d": {
+        "document_id": "d8934f5c-0712-4cde-be79-2c891646172e",
+        "start_line": 8,
+        "end_line": 10
+      }
+    },
+    "read_fragments_current": {
+      "1cb22e3081e13fe01fe9fd95fa3d2a9419592f8fd7b296293da38514a0c510e0": "644b592a-941f-4560-857a-48de1c9b1ea4",
+      "648f28a2cea61b2ad76b706b1b890774294dd421b9590e806283cdf94b2c496f": "644b592a-941f-4560-857a-48de1c9b1ea4",
+      "53e6dac24e1e04a29b993426539a45a9c865047b79777a2fd4705a91e77cec5e": "d8934f5c-0712-4cde-be79-2c891646172e",
+      "720a375370c2fe37bc3edb54954d2b6bd6dc3ee91875f382ae58f51eb792ab9d": "d8934f5c-0712-4cde-be79-2c891646172e"
+    },
+    "partial_result": {
+      "artifact_id": "a2e85f269b739848206860faa1c4f3479a03bafda439680c8fab57239a1af378",
+      "path": ".harness/artifacts/a2e85f269b739848206860faa1c4f3479a03bafda439680c8fab57239a1af378.txt",
+      "characters": 322,
+      "kind": "progress"
+    }
+  }
+}

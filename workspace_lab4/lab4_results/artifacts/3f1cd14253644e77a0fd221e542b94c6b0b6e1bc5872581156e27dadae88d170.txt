@@ -1,0 +1,17 @@
+{
+  "status": "paused",
+  "reason": "Stopped after durable tool checkpoint",
+  "evidence": [],
+  "ranges": {},
+  "queue": {},
+  "usage": {
+    "tokens": 1510,
+    "steps": 1,
+    "tools": 2,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 0,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  }
+}

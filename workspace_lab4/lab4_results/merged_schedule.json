@@ -1,0 +1,12 @@
+{
+  "schedule_id": "itmo-lab4-demo-merged",
+  "paused": true,
+  "actions": 1,
+  "overlap_skipped": 0,
+  "recent_actions": [
+    {
+      "workflow_id": "itmo-lab4-demo-merged-run-2026-11-28T02:14:00Z",
+      "scheduled_at": "2026-11-28T02:14:00+00:00"
+    }
+  ]
+}

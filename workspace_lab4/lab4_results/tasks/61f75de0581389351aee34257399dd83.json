@@ -1,0 +1,142 @@
+{
+  "id": "61f75de0581389351aee34257399dd83",
+  "status": "completed",
+  "limits": {
+    "tokens": 400000,
+    "steps": 160,
+    "tools": 240,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1800,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 7200,
+    "request_timeout": 60.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 3444,
+    "steps": 3,
+    "tools": 5,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 0,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Inspect the allowed input, organize by actual contents, preserve bytes and index complete L0/L1/L2.",
+    "mode": "ingest",
+    "constraints": [],
+    "summary": "",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:16f2c0d7bcc946fbae1d123a4adcaadd78352010eb9d68e905b1388fdc385380"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:4ee2fb1240ee64de9576f7ed5d5b0cef739630508ef536ce222bb1e7148e74f2"
+      }
+    ],
+    "ranges": {},
+    "evidence": [],
+    "queries": [],
+    "queue": {},
+    "artifacts": [],
+    "errors": [
+      {
+        "type": "RemoteProtocolError",
+        "message": "Server disconnected without sending a response."
+      },
+      {
+        "type": "RemoteProtocolError",
+        "message": "Server disconnected without sending a response."
+      },
+      {
+        "type": "RemoteProtocolError",
+        "message": "Server disconnected without sending a response."
+      },
+      {
+        "tool": "ingest_batch",
+        "error": {
+          "type": "ValueError",
+          "message": "Lab 3 documents must be organized inside data/lab3."
+        }
+      }
+    ],
+    "report": null,
+    "compactions": 0,
+    "peak_context": 13697,
+    "reason": "All allowed incoming documents have complete L1/L2 records",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "ingest",
+    "corpus_id": "lab4_demo",
+    "incoming_folder": "input",
+    "ingestion_inputs": [
+      {
+        "source": "input/identity.md",
+        "hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe"
+      }
+    ],
+    "ingested": {
+      "input/identity.md": {
+        "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "fragments": 4,
+        "current_path": "data/lab3/agents",
+        "status": "indexed"
+      }
+    },
+    "inspected": [
+      "input/identity.md"
+    ],
+    "children": [],
+    "stagnant_calls": 1,
+    "partial_result": {
+      "artifact_id": "5fc279f13ea5b99f538d58e4ef0fc30d60589ba93ec1ce59bf920e509fa6d12b",
+      "path": ".harness/artifacts/5fc279f13ea5b99f538d58e4ef0fc30d60589ba93ec1ce59bf920e509fa6d12b.txt",
+      "characters": 341,
+      "kind": "progress"
+    },
+    "corpus_progress_signature": [
+      1,
+      [
+        "input/identity.md"
+      ],
+      0,
+      0,
+      0,
+      null,
+      null,
+      null
+    ],
+    "progress_signature": null,
+    "moved_inputs": {
+      "input/identity.md": {
+        "destination": "data/lab3/agents",
+        "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Agent systems seminar
+A ReAct agent alternates model reasoning and tool execution.
+LangGraph routes a tool-call response to the tools node and then back to the model.
+Stop when the assistant returns an answer without tool calls.

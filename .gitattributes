@@ -1,0 +1,4 @@
+# Source hashes refer to exact document bytes on every platform.
+workspace/** -text
+workspace_lab4/** -text
+fixtures/** -text

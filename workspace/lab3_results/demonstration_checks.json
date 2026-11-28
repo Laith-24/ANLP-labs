@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "documents": 42,
+  "fragments": 378,
+  "deep_substantive_source_documents": 2,
+  "exhaustive": {
+    "delegated": {
+      "documents_checked": 8,
+      "documents_total": 8,
+      "fragments_checked": 72,
+      "fragments_total": 72,
+      "complete": true
+    },
+    "resumed": {
+      "documents_checked": 8,
+      "documents_total": 8,
+      "fragments_checked": 72,
+      "fragments_total": 72,
+      "complete": true
+    }
+  },
+  "expected_mentions_per_scan": 24,
+  "partial_before_resume_fragments": 4,
+  "usage_retained": true,
+  "parent_covers_child_usage": true,
+  "repeat_ingestion_no_duplicates": true,
+  "main_answer_retains_all_findings": true
+}

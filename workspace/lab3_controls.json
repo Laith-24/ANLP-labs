@@ -1,0 +1,409 @@
+{
+  "initial_documents": [
+    {
+      "original_path": "input/lab3_initial/note_01.md",
+      "expected_category": "audit",
+      "hash": "4e94bdde14cd17f5f44b6be41638a901d9a7a9b4c02d2bff23f7d8a40b1d125d",
+      "title": "Retention audit case 01"
+    },
+    {
+      "original_path": "input/lab3_initial/note_02.md",
+      "expected_category": "audit",
+      "hash": "a9f740dfdb18f17fc1f18c9759e235c4e5d5d7bc0748c54ae88de438996bcf2b",
+      "title": "Retention audit case 02"
+    },
+    {
+      "original_path": "input/lab3_initial/note_03.md",
+      "expected_category": "audit",
+      "hash": "a3b06b503e3904e0033771dbde72c8285e909dfd2a34798629b83648abea2ceb",
+      "title": "Retention audit case 03"
+    },
+    {
+      "original_path": "input/lab3_initial/note_04.md",
+      "expected_category": "audit",
+      "hash": "b8b03ea3b27987c7247189e7359cb8ddeb75fc92ba55bcf54946b59aee86802b",
+      "title": "Retention audit case 04"
+    },
+    {
+      "original_path": "input/lab3_initial/note_05.md",
+      "expected_category": "audit",
+      "hash": "b84b8c324eea82964cf06c57d1db28fed524e6556e5fb090819ac8ba5015c902",
+      "title": "Retention audit case 05"
+    },
+    {
+      "original_path": "input/lab3_initial/note_06.md",
+      "expected_category": "audit",
+      "hash": "7f0df22be2f902aecda76889f24a2aabe93afd5d784bfac46f7cde952b8c92cd",
+      "title": "Retention audit case 06"
+    },
+    {
+      "original_path": "input/lab3_initial/note_07.md",
+      "expected_category": "audit",
+      "hash": "b697cf7e14c3f6023165c227035de6055c12a952abb7b8c88f6efad323514c85",
+      "title": "Retention audit case 07"
+    },
+    {
+      "original_path": "input/lab3_initial/note_08.md",
+      "expected_category": "audit",
+      "hash": "a56df8edc4bd824d4956e496f9f206b9bd4b3cbbe3d3a97ee97b0d637b618a63",
+      "title": "Retention audit case 08"
+    },
+    {
+      "original_path": "input/lab3_initial/note_09.md",
+      "expected_category": "retrieval",
+      "hash": "d288901729dc1a6b7d64bfdbe04b59b61586dbf69826c8506453651a3e2f5408",
+      "title": "Retrieval engineering case 09"
+    },
+    {
+      "original_path": "input/lab3_initial/note_10.md",
+      "expected_category": "retrieval",
+      "hash": "abba49e94cbc4e6da45e38d1969f621e442add79836e9643c9af52dfca3f79ed",
+      "title": "Retrieval engineering case 10"
+    },
+    {
+      "original_path": "input/lab3_initial/note_11.md",
+      "expected_category": "retrieval",
+      "hash": "cc9e00b77bbe02525df4fd320c441cc0de54a9c33948259481b46b0d21c0de73",
+      "title": "Retrieval engineering case 11"
+    },
+    {
+      "original_path": "input/lab3_initial/note_12.md",
+      "expected_category": "retrieval",
+      "hash": "071a1df3319caf4366bcedff25e1090c5666dae34f79d69dd2627a26d90c5e04",
+      "title": "Retrieval engineering case 12"
+    },
+    {
+      "original_path": "input/lab3_initial/note_13.md",
+      "expected_category": "retrieval",
+      "hash": "eab7c0d78a012949b5089f21d5fd60bb5dcc7ae7c171815dd8b87d23edec1b06",
+      "title": "Retrieval engineering case 13"
+    },
+    {
+      "original_path": "input/lab3_initial/note_14.md",
+      "expected_category": "retrieval",
+      "hash": "6ee402e2c01aad38a5f8f4307ba2fd87180ca3f98910c0eeb28f798bee8abe94",
+      "title": "Retrieval engineering case 14"
+    },
+    {
+      "original_path": "input/lab3_initial/note_15.md",
+      "expected_category": "retrieval",
+      "hash": "016347cdbfbe6503b3c8fda12d1a027f4c668434e8c34a85c65f7453ac3476bc",
+      "title": "Retrieval engineering case 15"
+    },
+    {
+      "original_path": "input/lab3_initial/note_16.md",
+      "expected_category": "retrieval",
+      "hash": "eb1bc01575d6ecf706a7d7ba7bfcbe34461f0080113c9394d3be9bd9d467c3d2",
+      "title": "Retrieval engineering case 16"
+    },
+    {
+      "original_path": "input/lab3_initial/note_17.md",
+      "expected_category": "storage",
+      "hash": "1a68e12603b0add7b09f882fb597f4b89d25a8c5b13263ac423752b820805ccb",
+      "title": "Durable checkpoint storage case 17"
+    },
+    {
+      "original_path": "input/lab3_initial/note_18.md",
+      "expected_category": "storage",
+      "hash": "8a489d324e45587e4d61c46c51806e090eab318b26a31e1ec13545cd4cfcc54b",
+      "title": "Durable checkpoint storage case 18"
+    },
+    {
+      "original_path": "input/lab3_initial/note_19.md",
+      "expected_category": "storage",
+      "hash": "7083bff6b432de42dc28d4e259ec9391e4a1ddc2a197536878bf2ae23845f14a",
+      "title": "Durable checkpoint storage case 19"
+    },
+    {
+      "original_path": "input/lab3_initial/note_20.md",
+      "expected_category": "storage",
+      "hash": "61b4c20c1d3fc81e27b8c24e65e89f2e98589dd6ee62e3a793cd29eb7bc753f8",
+      "title": "Durable checkpoint storage case 20"
+    },
+    {
+      "original_path": "input/lab3_initial/note_21.md",
+      "expected_category": "storage",
+      "hash": "b7210b1d4ac796aafd2fd13ddc5cfda7224e779c15c5a496d6220c066e0204fc",
+      "title": "Durable checkpoint storage case 21"
+    },
+    {
+      "original_path": "input/lab3_initial/note_22.md",
+      "expected_category": "storage",
+      "hash": "f8b3d1f23f7728f5a61a4977b70a68f0bd138c7e0d8b855a929da3c1453ed08e",
+      "title": "Durable checkpoint storage case 22"
+    },
+    {
+      "original_path": "input/lab3_initial/note_23.md",
+      "expected_category": "storage",
+      "hash": "e3523e02f251c50d73cb1b67ecf4810089c47c31f3000d5e7e5c3f4047c686ca",
+      "title": "Durable checkpoint storage case 23"
+    },
+    {
+      "original_path": "input/lab3_initial/note_24.md",
+      "expected_category": "storage",
+      "hash": "8aa976ab0f147ddc2dd479b8ed8f82de7ba7688b9039f5b823e8a396694d0035",
+      "title": "Durable checkpoint storage case 24"
+    },
+    {
+      "original_path": "input/lab3_initial/note_25.md",
+      "expected_category": "agents",
+      "hash": "76e47980b90dd2160551cdddc04f630cfce4295f4e4366a60206113e6d241f8d",
+      "title": "Idempotent agent execution case 25"
+    },
+    {
+      "original_path": "input/lab3_initial/note_26.md",
+      "expected_category": "agents",
+      "hash": "be86ebbd86ca9f5d5d53f1739e4a1766c76c15e4f55acab3be7a83770ee71b56",
+      "title": "Idempotent agent execution case 26"
+    },
+    {
+      "original_path": "input/lab3_initial/note_27.md",
+      "expected_category": "agents",
+      "hash": "dca6e15c5ac702f527854004f1c4e4ab36f1ee7c4cab9e9e06538dfff5ae7850",
+      "title": "Idempotent agent execution case 27"
+    },
+    {
+      "original_path": "input/lab3_initial/note_28.md",
+      "expected_category": "agents",
+      "hash": "90c41ac53c19b104a189c12ee57f5eb71056f4033e81586c53bd5e9571915388",
+      "title": "Idempotent agent execution case 28"
+    },
+    {
+      "original_path": "input/lab3_initial/note_29.md",
+      "expected_category": "agents",
+      "hash": "dc9977cbb5907bcef89bc3c92b59b62cbd206e74ce94889e0b99543c493761f0",
+      "title": "Idempotent agent execution case 29"
+    },
+    {
+      "original_path": "input/lab3_initial/note_30.md",
+      "expected_category": "agents",
+      "hash": "f30a492ede10ed7969dfbf388ca0f23310945b00fc878e4e1a0433bf979691f6",
+      "title": "Idempotent agent execution case 30"
+    },
+    {
+      "original_path": "input/lab3_initial/note_31.md",
+      "expected_category": "agents",
+      "hash": "e4a377dcd6c1fc458f52dc967e37948bf4b8d66630ae4ad027a2c90bf1e7de99",
+      "title": "Idempotent agent execution case 31"
+    },
+    {
+      "original_path": "input/lab3_initial/note_32.md",
+      "expected_category": "agents",
+      "hash": "db63713375039065afe6b831b56c0a3cd6a89c78297ada3ddc7eb805a44dde7e",
+      "title": "Idempotent agent execution case 32"
+    },
+    {
+      "original_path": "input/lab3_initial/note_33.md",
+      "expected_category": "operations",
+      "hash": "c9e94fddfad84f79cfb64cbaf3629a7820b710d6b15536c2f3918cc06f7e3352",
+      "title": "Service recovery case 33"
+    },
+    {
+      "original_path": "input/lab3_initial/note_34.md",
+      "expected_category": "operations",
+      "hash": "f2fb27421c8fe8be9feb134697111b3355101de39ab3cc4dfa3ab2cefe34429f",
+      "title": "Service recovery case 34"
+    },
+    {
+      "original_path": "input/lab3_initial/note_35.md",
+      "expected_category": "operations",
+      "hash": "9e7c01ac2a481e832365dfb303e5c3fa84d4e612e394fe30def9e5e15b1f8dee",
+      "title": "Service recovery case 35"
+    },
+    {
+      "original_path": "input/lab3_initial/note_36.md",
+      "expected_category": "operations",
+      "hash": "7add146f268b25eb8f162463429d41f7a04ca077d4238afc5e02ab484cbe3992",
+      "title": "Service recovery case 36"
+    },
+    {
+      "original_path": "input/lab3_initial/note_37.md",
+      "expected_category": "operations",
+      "hash": "a5d0ca65967eaebcaf1a7921c80dad3a6c158ccdc372bf395edfecdec699e483",
+      "title": "Service recovery case 37"
+    },
+    {
+      "original_path": "input/lab3_initial/note_38.md",
+      "expected_category": "operations",
+      "hash": "bbefeda8ebde431dccf70c2ad63978de6c5ef63c608ea3e30c3f5ed0c9df8569",
+      "title": "Service recovery case 38"
+    },
+    {
+      "original_path": "input/lab3_initial/note_39.md",
+      "expected_category": "operations",
+      "hash": "edebea61ddf9b02f117bc05e6d3ef8e976edd12f0bd2f8956a59628bde9fbbf2",
+      "title": "Service recovery case 39"
+    },
+    {
+      "original_path": "input/lab3_initial/note_40.md",
+      "expected_category": "operations",
+      "hash": "f9df6d05d04050d28036676c608b01568f4954282cf1c9c2e90d57d665408cf8",
+      "title": "Service recovery case 40"
+    }
+  ],
+  "new_documents": [
+    {
+      "original_path": "arrivals/lab3_new/note_41.md",
+      "expected_category": "storage",
+      "hash": "a3b241e9a20bfba3841c532c23d559afe6f5e51df45fbdac6afb413848622aa2",
+      "title": "Durable checkpoint storage case 41"
+    },
+    {
+      "original_path": "arrivals/lab3_new/note_42.md",
+      "expected_category": "retrieval",
+      "hash": "72b832fad0d4f3b3b6fec91863987793dd90c12b80fe608a7882191d6d277a24",
+      "title": "Retrieval engineering case 42"
+    }
+  ],
+  "expected_audit_mentions": [
+    {
+      "code": "LIMIT-A01-2",
+      "quote": "LIMIT-A01-2: case 01 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 9,
+      "original_path": "input/lab3_initial/note_01.md"
+    },
+    {
+      "code": "LIMIT-A01-5",
+      "quote": "LIMIT-A01-5: case 01 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 18,
+      "original_path": "input/lab3_initial/note_01.md"
+    },
+    {
+      "code": "LIMIT-A01-8",
+      "quote": "LIMIT-A01-8: case 01 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 27,
+      "original_path": "input/lab3_initial/note_01.md"
+    },
+    {
+      "code": "LIMIT-A02-2",
+      "quote": "LIMIT-A02-2: case 02 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 9,
+      "original_path": "input/lab3_initial/note_02.md"
+    },
+    {
+      "code": "LIMIT-A02-5",
+      "quote": "LIMIT-A02-5: case 02 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 18,
+      "original_path": "input/lab3_initial/note_02.md"
+    },
+    {
+      "code": "LIMIT-A02-8",
+      "quote": "LIMIT-A02-8: case 02 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 27,
+      "original_path": "input/lab3_initial/note_02.md"
+    },
+    {
+      "code": "LIMIT-A03-2",
+      "quote": "LIMIT-A03-2: case 03 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 9,
+      "original_path": "input/lab3_initial/note_03.md"
+    },
+    {
+      "code": "LIMIT-A03-5",
+      "quote": "LIMIT-A03-5: case 03 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 18,
+      "original_path": "input/lab3_initial/note_03.md"
+    },
+    {
+      "code": "LIMIT-A03-8",
+      "quote": "LIMIT-A03-8: case 03 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 27,
+      "original_path": "input/lab3_initial/note_03.md"
+    },
+    {
+      "code": "LIMIT-A04-2",
+      "quote": "LIMIT-A04-2: case 04 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 9,
+      "original_path": "input/lab3_initial/note_04.md"
+    },
+    {
+      "code": "LIMIT-A04-5",
+      "quote": "LIMIT-A04-5: case 04 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 18,
+      "original_path": "input/lab3_initial/note_04.md"
+    },
+    {
+      "code": "LIMIT-A04-8",
+      "quote": "LIMIT-A04-8: case 04 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 27,
+      "original_path": "input/lab3_initial/note_04.md"
+    },
+    {
+      "code": "LIMIT-A05-2",
+      "quote": "LIMIT-A05-2: case 05 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 9,
+      "original_path": "input/lab3_initial/note_05.md"
+    },
+    {
+      "code": "LIMIT-A05-5",
+      "quote": "LIMIT-A05-5: case 05 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 18,
+      "original_path": "input/lab3_initial/note_05.md"
+    },
+    {
+      "code": "LIMIT-A05-8",
+      "quote": "LIMIT-A05-8: case 05 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 27,
+      "original_path": "input/lab3_initial/note_05.md"
+    },
+    {
+      "code": "LIMIT-A06-2",
+      "quote": "LIMIT-A06-2: case 06 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 9,
+      "original_path": "input/lab3_initial/note_06.md"
+    },
+    {
+      "code": "LIMIT-A06-5",
+      "quote": "LIMIT-A06-5: case 06 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 18,
+      "original_path": "input/lab3_initial/note_06.md"
+    },
+    {
+      "code": "LIMIT-A06-8",
+      "quote": "LIMIT-A06-8: case 06 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 27,
+      "original_path": "input/lab3_initial/note_06.md"
+    },
+    {
+      "code": "LIMIT-A07-2",
+      "quote": "LIMIT-A07-2: case 07 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 9,
+      "original_path": "input/lab3_initial/note_07.md"
+    },
+    {
+      "code": "LIMIT-A07-5",
+      "quote": "LIMIT-A07-5: case 07 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 18,
+      "original_path": "input/lab3_initial/note_07.md"
+    },
+    {
+      "code": "LIMIT-A07-8",
+      "quote": "LIMIT-A07-8: case 07 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 27,
+      "original_path": "input/lab3_initial/note_07.md"
+    },
+    {
+      "code": "LIMIT-A08-2",
+      "quote": "LIMIT-A08-2: case 08 requires checking source section 2; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 9,
+      "original_path": "input/lab3_initial/note_08.md"
+    },
+    {
+      "code": "LIMIT-A08-5",
+      "quote": "LIMIT-A08-5: case 08 requires checking source section 5; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 18,
+      "original_path": "input/lab3_initial/note_08.md"
+    },
+    {
+      "code": "LIMIT-A08-8",
+      "quote": "LIMIT-A08-8: case 08 requires checking source section 8; a first-page or top-ranked sample cannot establish complete coverage.",
+      "line": 27,
+      "original_path": "input/lab3_initial/note_08.md"
+    }
+  ],
+  "exact_control": {
+    "code": "TXN-042",
+    "original_path": "input/lab3_initial/note_17.md"
+  },
+  "semantic_query": "recover a conversation after the worker is killed"
+}

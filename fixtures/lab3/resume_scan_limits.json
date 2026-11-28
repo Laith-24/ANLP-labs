@@ -1,0 +1,7 @@
+{
+  "tokens": 400000,
+  "steps": 180,
+  "tools": 240,
+  "working_context": 32000,
+  "deadline_seconds": 7200
+}

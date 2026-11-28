@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-19",
+  "passed": true,
+  "scope": "Assignment requirements, source/evidence integrity, all regression tests, clean index reconstruction and saved Temporal history replay. Existing agent demonstrations revalidated; no new model research performed during this audit.",
+  "regressions": {
+    "passed": 49,
+    "failed": 0,
+    "skipped": 0,
+    "warning": "LangChain pending deprecation for checkpoint serializer defaults"
+  },
+  "dependency_lock": "uv lock --check --offline passed",
+  "source_and_documentation_checks": {
+    "tracked_json_syntax": {
+      "passed": true,
+      "details": {
+        "parsed_files": 154
+      }
+    },
+    "documentation_links": {
+      "passed": true,
+      "details": {
+        "local_links": 43
+      }
+    },
+    "private_files_and_current_key": {
+      "passed": true,
+      "details": {
+        "tracked_private_env_files": 0,
+        "configured_api_key_matches": 0
+      }
+    },
+    "labs_1_3_catalog": {
+      "passed": true,
+      "details": {
+        "ok": true,
+        "documents": 59,
+        "errors": []
+      }
+    },
+    "lab4_catalog": {
+      "passed": true,
+      "details": {
+        "ok": true,
+        "documents": 11,
+        "errors": []
+      }
+    },
+    "lab1_exported_excerpts": {
+      "passed": true,
+      "details": {
+        "exact_excerpts": 3,
+        "indexed_documents": 3
+      }
+    },
+    "lab1_original_fixtures": {
+      "passed": true,
+      "details": {
+        "original_fixtures_unchanged": 14
+      }
+    },
+    "lab2_local_comparison_evidence": {
+      "passed": true,
+      "details": {
+        "verified_control_facts": 5,
+        "verified_source_records": 14,
+        "comparison_sample_pages": {
+          "data/lab2/systems_review.md": [
+            1,
+            30,
+            60
+          ],
+          "data/lab2/retrieval_critique.md": [
+            1,
+            20,
+            40
+          ]
+        }
+      }
+    },
+    "lab2_saved_web_evidence": {
+      "passed": true,
+      "details": {
+        "queries": 4,
+        "pages_read": 7,
+        "quotes_checked_against_saved_full_pages": 5,
+        "scope": "Saved public-page copies checked; no new web/model research performed."
+      }
+    },
+    "lab3_complete_source_partition": {
+      "passed": true,
+      "details": {
+        "documents": 42,
+        "fragments": 378,
+        "all_source_hashes_and_ranges_match": true
+      }
+    },
+    "lab4_complete_source_partition": {
+      "passed": true,
+      "details": {
+        "documents": 7,
+        "fragments": 28,
+        "all_source_hashes_and_ranges_match": true
+      }
+    }
+  },
+  "lab1": {
+    "original_fixture_hashes_checked": 14,
+    "saved_indexed_documents": 3,
+    "shared_excerpt_rebuild": {
+      "ok": true,
+      "excerpts": 25,
+      "indexed_documents": 6,
+      "errors": []
+    }
+  },
+  "lab2": {
+    "comparison": "workspace/lab2_results/local_comparison_verification.json",
+    "web": "workspace/lab2_results/verification.json",
+    "scope": "Five local control facts and 14 source records checked; five web quotes checked against saved full-page copies. Body comparison remains sampled."
+  },
+  "lab3": {
+    "reconstruction": {
+      "input": "Tracked source, catalog and exported records; no runtime database copied.",
+      "model_cache": "Existing fingerprint-verified encoder files reused; no model calls.",
+      "reindex": {
+        "documents": 42,
+        "fragments": 378
+      },
+      "excerpt_index": {
+        "ok": true,
+        "excerpts": 25,
+        "indexed_documents": 6,
+        "errors": []
+      },
+      "functional_checks": {
+        "documents": 42,
+        "L1": 42,
+        "L2": 378,
+        "six_combinations": [
+          {
+            "level": "L1",
+            "method": "fulltext",
+            "control_match": true
+          },
+          {
+            "level": "L1",
+            "method": "grep",
+            "control_match": true
+          },
+          {
+            "level": "L1",
+            "method": "vector",
+            "control_match": true
+          },
+          {
+            "level": "L2",
+            "method": "fulltext",
+            "control_match": true
+          },
+          {
+            "level": "L2",
+            "method": "grep",
+            "control_match": true
+          },
+          {
+            "level": "L2",
+            "method": "vector",
+            "control_match": true
+          }
+        ],
+        "complete_l0_pages": 14,
+        "audit_mentions": 24,
+        "audit_grep_pages": 12,
+        "source_integrity": true,
+        "complete_unranked_fulltext": {}
+      },
+      "es_counts": {
+        "L1": 42,
+        "L2": 378
+      },
+      "passed": true
+    },
+    "saved_agent_checks": {
+      "passed": true,
+      "documents": 42,
+      "fragments": 378,
+      "deep_substantive_source_documents": 2,
+      "exhaustive": {
+        "delegated": {
+          "documents_checked": 8,
+          "documents_total": 8,
+          "fragments_checked": 72,
+          "fragments_total": 72,
+          "complete": true
+        },
+        "resumed": {
+          "documents_checked": 8,
+          "documents_total": 8,
+          "fragments_checked": 72,
+          "fragments_total": 72,
+          "complete": true
+        }
+      },
+      "expected_mentions_per_scan": 24,
+      "partial_before_resume_fragments": 4,
+      "usage_retained": true,
+      "parent_covers_child_usage": true,
+      "repeat_ingestion_no_duplicates": true,
+      "main_answer_retains_all_findings": true
+    }
+  },
+  "lab4": {
+    "reconstruction": {
+      "input": "Tracked source, catalog and exported records; no runtime database copied.",
+      "model_cache": "Existing fingerprint-verified encoder files reused; no model calls.",
+      "reindex": {
+        "documents": 7,
+        "fragments": 28
+      },
+      "report_navigation": {
+        "reports": 4,
+        "all_mcp_pages_and_ranges_match": true,
+        "latest_report": "22b4640d-9ca9-5431-b482-b84538764ebb"
+      },
+      "es_counts": {
+        "L1": 7,
+        "L2": 28
+      },
+      "passed": true
+    },
+    "saved_agent_checks": {
+      "passed": true,
+      "source_documents": 7,
+      "l2_fragments": 28,
+      "complete_scheduled_reports": 3,
+      "first_scope": 6,
+      "second_scope": 7,
+      "partial_reports": 1,
+      "worker_restart_retained_task_and_usage": true,
+      "publication_retry_no_duplicates": true,
+      "generated_reports_excluded": true,
+      "new_topic_in_next_period": true,
+      "automatic_ingestion": true,
+      "l0_report_navigation": true,
+      "schedule_paused_after_demo": true,
+      "related_source_topics_merged": true
+    },
+    "deterministic_replay": {
+      "histories": 26,
+      "replayed": 26,
+      "passed": true
+    }
+  },
+  "corrections": [
+    "Updated current regression counts to 49.",
+    "Linked the latest Lab 2 comparison evidence from the repository overview.",
+    "Documented reconstruction of all 25 shared catalog excerpts, not only the original three.",
+    "Clarified LLM variable precedence over OpenAI aliases.",
+    "Fixed relative test-evidence paths so tests changing cwd still write to the central audit log.",
+    "Replaced machine-specific Elasticsearch setup wording with both supported startup options."
+  ],
+  "limits": [
+    "Embedding binaries were reused from the existing fingerprint-verified cache; a fresh network download was not repeated.",
+    "Temporal replay checks coordination determinism; it does not rerun Activities or create new scheduled reports.",
+    "Synthetic corpora and functional coverage do not establish production answer quality."
+  ]
+}

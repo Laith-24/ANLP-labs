@@ -1,0 +1,478 @@
+{
+  "id": "505c3577501f6b2469ae2d49aafd97f4",
+  "status": "completed",
+  "limits": {
+    "tokens": 400000,
+    "steps": 160,
+    "tools": 240,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1800,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 7200,
+    "request_timeout": 60.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 137929,
+    "steps": 32,
+    "tools": 25,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 24270,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Read L1 for EVERY frozen source document, derive related topics, read L2 evidence, merge related topics and save a source-backed corpus topic report. Generated reports are excluded.",
+    "mode": "topics",
+    "constraints": [],
+    "summary": "**Activity:** Source-backed corpus topic report generation (L1/L2 processing).\n**Status:** In progress (L1 retrieval for Doc `f2264103...` completed; next fragment pending).\n**Decisions:**\n- Excluded generated reports from the corpus.\n- Required complete audit coverage across all parts of the frozen scope; single-page checks are insufficient.\n- Retention audits must inspect every source part within a frozen scope.\n- Service recovery retries must reuse operation identity and inspect destination state before acting.\n- Timed-out publications may have committed remotely even if the client saw no response.\n- Document `96981814...` is a synthetic teaching note, not a measured production result.\n- Graph checkpoints do not guarantee exactly-once semantics for separately published external side effects.\n- Document `9bdd0174...` is a synthetic teaching example, not a measured production result.\n- Semantic vectors are used for paraphrase discovery, while literal grep is used for exact code matching.\n- Checkpoint resource accounting requires reserving input/output tokens before each model request (including compaction) to retain cumulative spending upon restart.\n**Evidence:**\n- **Doc ID:** `6ad66e0d-cf6c-4b9a-a2b9-b8160295350d`\n  - **Title:** Retention audit coverage\n  - **Path:** `data/lab3/audit/audit.md`\n  - **Hash:** `83f960869aa60f845ad4c7b40ef765",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:a445f63b1ec2661e2cb0821670acb4c099c1eb53c713991224eb9f4db3392cbe"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:be395fde6bf157328c8d47ef57077592d925dbe19558f65ce44c4402496aeb9c"
+      },
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:a0c3ee6029941e3a3d28a445d27a6ac4cd681888a61e6f2a44c7e2974c623eb0"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:60785f9a866a27c3347b42d281ca54564437aed4665f14558888f6955eb678f2"
+      },
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:b735dcc303bfdb0758c76d1d404d6c54c50d9230b795c5d82f58c5efe28772ac"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:d6e7f010a596dc2179d077f6ef38660434533aac9ca23febd002e6eeded76bcb"
+      },
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:4ae108db55d43665751577bfb793d33f258ec9603ffa7cfdc2075893acb2cc42"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:6911a72ac73ea88cc4ff6c769a43ceaed82363cb66d292a3ad0882a3084b8720"
+      },
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:2653bf10faf79d01aac558092b49686bd725aac174a4f5a704cc0b4daf3200d5"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:072ba1e5d0c91f9e2b2152f57801af90218c62c84c203549537aa1486f535121"
+      },
+      {
+        "tool": "topic_next",
+        "operation": "topic_next:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "read_l2",
+        "operation": "read_l2:f005be5ea9649d988bffb27fe5f6a16f6dd04229c4a6349f620b7bf556d71be0"
+      },
+      {
+        "tool": "assess_topic",
+        "operation": "assess_topic:5cd7009cc817661a313d2eef6b979e15c734646d675cb371f54be8b320d5632e"
+      },
+      {
+        "tool": "finish_topics",
+        "operation": "finish_topics:e8214f47cf162eb8721050fee6553742e6b51be7b933eb54048ec14c994ad3a6"
+      }
+    ],
+    "ranges": {},
+    "evidence": [
+      {
+        "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+        "fragment_id": "c5e4a5f9211705d229820726e29b61e847576945e306533bc0f772958e74305a",
+        "content_hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08",
+        "quote": "A retention audit must inspect every source part in its frozen scope.",
+        "current_path": "data/lab3/audit/audit.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+        "fragment_id": "7200f2233dd40ba9a97bd0451d33c6ab503dd42457d0979109eb6c6519270455",
+        "content_hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef",
+        "quote": "A timed-out publication can have committed remotely even when the client saw no response.",
+        "current_path": "data/lab3/operations/arrival_retry.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "fragment_id": "45f736c1e2592a87010e4933128b7ef1625340f4c51615d2a381bb90995706a0",
+        "content_hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe",
+        "quote": "A graph checkpoint does not make a separately published external side effect exactly once.",
+        "current_path": "data/lab3/agents/identity.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+        "fragment_id": "1220b57fdaab2e42331b100d382a688fb2f6ee865c78c13d993b1a144bab07a6",
+        "content_hash": "b62bb51ceeaf5de64157aa5ed469cf336fd89e1cfedbedb3b4e8a896d48825cf",
+        "quote": "A persisted thread recovers conversation progress after a worker process exits.",
+        "current_path": "data/lab3/operations/checkpoint.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+        "fragment_id": "a577238fa25397c3d8c6bcdb777ab7be0ab5fae4658ba4215af9aa05a184d392",
+        "content_hash": "bfffde5c879cca2777cef7feb38f32c6a7817fb868ecc1355992e697c56a7546",
+        "quote": "Semantic vectors help discover paraphrases, while literal grep preserves exact code matching.",
+        "current_path": "data/lab3/retrieval/retrieval.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      },
+      {
+        "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+        "fragment_id": "c8aa0a99f946aa5bfcb5562edf92e77f2bf787e766f6fe577fe9e67adaf8d1ed",
+        "content_hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987",
+        "quote": "Restarting a checkpointed task retains its cumulative model and tool spending.",
+        "current_path": "data/lab3/storage/arrival_checkpoint.md",
+        "start_line": 5,
+        "end_line": 5,
+        "start_page": 0,
+        "end_page": 0
+      }
+    ],
+    "queries": [],
+    "queue": {},
+    "artifacts": [],
+    "errors": [],
+    "report": {
+      "artifact_id": "8029edecab2be7d4a7d0e7d7d9a5ed42d02a30428edd42cbb24106ded761fa6b",
+      "path": ".harness/artifacts/8029edecab2be7d4a7d0e7d7d9a5ed42d02a30428edd42cbb24106ded761fa6b.txt",
+      "characters": 7218,
+      "kind": "topic_report"
+    },
+    "compactions": 3,
+    "peak_context": 31315,
+    "reason": "Every frozen L1 assessed and merged into source-backed topics",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "topics",
+    "corpus_id": "lab4_demo",
+    "frozen_documents": [
+      {
+        "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+        "current_path": "data/lab3/audit/audit.md",
+        "title": "Retention audit coverage",
+        "content_hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08"
+      },
+      {
+        "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+        "current_path": "data/lab3/operations/arrival_retry.md",
+        "title": "Service recovery after a timeout",
+        "content_hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef"
+      },
+      {
+        "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "current_path": "data/lab3/agents/identity.md",
+        "title": "Idempotent external publication",
+        "content_hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe"
+      },
+      {
+        "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+        "current_path": "data/lab3/operations/checkpoint.md",
+        "title": "Durable checkpoint recovery",
+        "content_hash": "b62bb51ceeaf5de64157aa5ed469cf336fd89e1cfedbedb3b4e8a896d48825cf"
+      },
+      {
+        "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+        "current_path": "data/lab3/retrieval/retrieval.md",
+        "title": "Semantic search navigation",
+        "content_hash": "bfffde5c879cca2777cef7feb38f32c6a7817fb868ecc1355992e697c56a7546"
+      },
+      {
+        "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+        "current_path": "data/lab3/storage/arrival_checkpoint.md",
+        "title": "Checkpoint resource accounting",
+        "content_hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987"
+      }
+    ],
+    "period": "2026-11-28T02:06:00.124674+00:00",
+    "workflow_id": "itmo-lab4-demo-period-2026-11-28T02:06:00Z",
+    "assessments": {
+      "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d": {
+        "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+        "topic": "Retention audit coverage",
+        "description": "Retention audits must inspect every source part within a frozen scope; a single-page check is insufficient.",
+        "evidence": {
+          "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+          "fragment_id": "c5e4a5f9211705d229820726e29b61e847576945e306533bc0f772958e74305a",
+          "content_hash": "83f960869aa60f845ad4c7b40ef7654b13f2143ea6d2d3832a266410caa20f08",
+          "quote": "A retention audit must inspect every source part in its frozen scope.",
+          "current_path": "data/lab3/audit/audit.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      },
+      "96981814-58f5-464a-b12a-70c9048e24e1": {
+        "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+        "topic": "Service recovery after a timeout",
+        "description": "A timed-out publication may have committed remotely; retries must reuse the operation identity and inspect destination state before acting.",
+        "evidence": {
+          "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+          "fragment_id": "7200f2233dd40ba9a97bd0451d33c6ab503dd42457d0979109eb6c6519270455",
+          "content_hash": "9c63722eaad3a9a96ad9d7d09877470cd4c878b91a3709f0b94883ec94822bef",
+          "quote": "A timed-out publication can have committed remotely even when the client saw no response.",
+          "current_path": "data/lab3/operations/arrival_retry.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      },
+      "9b275901-e01a-40fe-9936-fb31e82f9548": {
+        "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "topic": "Idempotent external publication",
+        "description": "A graph checkpoint does not make a separately published external side effect exactly once.",
+        "evidence": {
+          "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+          "fragment_id": "45f736c1e2592a87010e4933128b7ef1625340f4c51615d2a381bb90995706a0",
+          "content_hash": "5a69b5fc02bfe0f9f2bdf30a0409b2f6a1bf8e7dd70d05e5db7f7ecf82daebfe",
+          "quote": "A graph checkpoint does not make a separately published external side effect exactly once.",
+          "current_path": "data/lab3/agents/identity.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      },
+      "9bdd0174-0251-4c1d-923b-5d3209afe84f": {
+        "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+        "topic": "Durable checkpoint recovery",
+        "description": "A persisted thread recovers conversation progress after a worker process exits.",
+        "evidence": {
+          "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+          "fragment_id": "1220b57fdaab2e42331b100d382a688fb2f6ee865c78c13d993b1a144bab07a6",
+          "content_hash": "b62bb51ceeaf5de64157aa5ed469cf336fd89e1cfedbedb3b4e8a896d48825cf",
+          "quote": "A persisted thread recovers conversation progress after a worker process exits.",
+          "current_path": "data/lab3/operations/checkpoint.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      },
+      "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0": {
+        "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+        "topic": "Semantic search navigation",
+        "description": "Semantic vectors help discover paraphrases, while literal grep preserves exact code matching.",
+        "evidence": {
+          "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+          "fragment_id": "a577238fa25397c3d8c6bcdb777ab7be0ab5fae4658ba4215af9aa05a184d392",
+          "content_hash": "bfffde5c879cca2777cef7feb38f32c6a7817fb868ecc1355992e697c56a7546",
+          "quote": "Semantic vectors help discover paraphrases, while literal grep preserves exact code matching.",
+          "current_path": "data/lab3/retrieval/retrieval.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      },
+      "f2264103-21fc-4545-b24f-0c4c47e5fcd7": {
+        "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+        "topic": "Checkpoint resource accounting",
+        "description": "Restarting a checkpointed task retains its cumulative model and tool spending; input and output tokens are reserved before each model request, including compaction.",
+        "evidence": {
+          "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+          "fragment_id": "c8aa0a99f946aa5bfcb5562edf92e77f2bf787e766f6fe577fe9e67adaf8d1ed",
+          "content_hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987",
+          "quote": "Restarting a checkpointed task retains its cumulative model and tool spending.",
+          "current_path": "data/lab3/storage/arrival_checkpoint.md",
+          "start_line": 5,
+          "end_line": 5,
+          "start_page": 0,
+          "end_page": 0
+        }
+      }
+    },
+    "issued_document": null,
+    "l1_examined": [
+      "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+      "96981814-58f5-464a-b12a-70c9048e24e1",
+      "9b275901-e01a-40fe-9936-fb31e82f9548",
+      "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+      "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+      "f2264103-21fc-4545-b24f-0c4c47e5fcd7"
+    ],
+    "children": [],
+    "stagnant_calls": 0,
+    "topic_progress_signature": [
+      6,
+      null,
+      6
+    ],
+    "progress_signature": [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    "corpus_progress_signature": [
+      0,
+      [],
+      0,
+      6,
+      0,
+      null,
+      null,
+      null
+    ],
+    "issued_l1": null,
+    "partial_result": {
+      "artifact_id": "e4de2815078186105a6f2e115655b7cf9e23f357552070637efedc7aea13e20b",
+      "path": ".harness/artifacts/e4de2815078186105a6f2e115655b7cf9e23f357552070637efedc7aea13e20b.txt",
+      "characters": 3356,
+      "kind": "progress"
+    },
+    "navigation": {
+      "read_l2": 6
+    },
+    "read_fragments": {
+      "c5e4a5f9211705d229820726e29b61e847576945e306533bc0f772958e74305a": {
+        "document_id": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+        "start_line": 4,
+        "end_line": 6
+      },
+      "7200f2233dd40ba9a97bd0451d33c6ab503dd42457d0979109eb6c6519270455": {
+        "document_id": "96981814-58f5-464a-b12a-70c9048e24e1",
+        "start_line": 4,
+        "end_line": 6
+      },
+      "45f736c1e2592a87010e4933128b7ef1625340f4c51615d2a381bb90995706a0": {
+        "document_id": "9b275901-e01a-40fe-9936-fb31e82f9548",
+        "start_line": 4,
+        "end_line": 6
+      },
+      "1220b57fdaab2e42331b100d382a688fb2f6ee865c78c13d993b1a144bab07a6": {
+        "document_id": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+        "start_line": 4,
+        "end_line": 6
+      },
+      "a577238fa25397c3d8c6bcdb777ab7be0ab5fae4658ba4215af9aa05a184d392": {
+        "document_id": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+        "start_line": 4,
+        "end_line": 6
+      },
+      "c8aa0a99f946aa5bfcb5562edf92e77f2bf787e766f6fe577fe9e67adaf8d1ed": {
+        "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+        "start_line": 4,
+        "end_line": 6
+      }
+    },
+    "read_fragments_current": {
+      "c5e4a5f9211705d229820726e29b61e847576945e306533bc0f772958e74305a": "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d",
+      "7200f2233dd40ba9a97bd0451d33c6ab503dd42457d0979109eb6c6519270455": "96981814-58f5-464a-b12a-70c9048e24e1",
+      "45f736c1e2592a87010e4933128b7ef1625340f4c51615d2a381bb90995706a0": "9b275901-e01a-40fe-9936-fb31e82f9548",
+      "1220b57fdaab2e42331b100d382a688fb2f6ee865c78c13d993b1a144bab07a6": "9bdd0174-0251-4c1d-923b-5d3209afe84f",
+      "a577238fa25397c3d8c6bcdb777ab7be0ab5fae4658ba4215af9aa05a184d392": "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0",
+      "c8aa0a99f946aa5bfcb5562edf92e77f2bf787e766f6fe577fe9e67adaf8d1ed": "f2264103-21fc-4545-b24f-0c4c47e5fcd7"
+    },
+    "topics": [
+      {
+        "title": "Retention audit coverage",
+        "description": "Retention audits must inspect every source part within a frozen scope; a single-page check is insufficient.",
+        "document_ids": [
+          "6ad66e0d-cf6c-4b9a-a2b9-b8160295350d"
+        ]
+      },
+      {
+        "title": "Service recovery after a timeout",
+        "description": "A timed-out publication may have committed remotely; retries must reuse the operation identity and inspect destination state before acting.",
+        "document_ids": [
+          "96981814-58f5-464a-b12a-70c9048e24e1"
+        ]
+      },
+      {
+        "title": "Idempotent external publication",
+        "description": "A graph checkpoint does not make a separately published external side effect exactly once.",
+        "document_ids": [
+          "9b275901-e01a-40fe-9936-fb31e82f9548"
+        ]
+      },
+      {
+        "title": "Durable checkpoint recovery",
+        "description": "A persisted thread recovers conversation progress after a worker process exits.",
+        "document_ids": [
+          "9bdd0174-0251-4c1d-923b-5d3209afe84f"
+        ]
+      },
+      {
+        "title": "Semantic search navigation",
+        "description": "Semantic vectors help discover paraphrases, while literal grep preserves exact code matching.",
+        "document_ids": [
+          "9ca6d6ae-8762-4b0c-ba62-7d6ae46089e0"
+        ]
+      },
+      {
+        "title": "Checkpoint resource accounting",
+        "description": "Restarting a checkpointed task retains its cumulative model and tool spending; input and output tokens are reserved before each model request, including compaction.",
+        "document_ids": [
+          "f2264103-21fc-4545-b24f-0c4c47e5fcd7"
+        ]
+      }
+    ]
+  }
+}

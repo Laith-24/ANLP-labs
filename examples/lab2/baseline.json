@@ -1,0 +1,16 @@
+{
+  "request": "Study the three files in data/lab2. In search_handbook.md locate CONTROL FACT A, B, C, D and E with separate targeted source_search calls (max_matches=1), and record each exact quote immediately with record_evidence and its page. Inspect pages 1, 250 and 500 selectively. Also find and record the review claim in systems_review.md and disputed claim in retrieval_critique.md. Compare limitations and disagreements and save an overview. Prefer original-source search over reading old history artifacts.",
+  "success": false,
+  "source_verified_facts": 1,
+  "tokens": 888164,
+  "tool_calls": 90,
+  "peak_context_estimate": 338207,
+  "facts_retained": 1,
+  "retained_facts": [
+    "CONTROL FACT A: Project Cedar must preserve document identifiers when paths change."
+  ],
+  "seconds": 77.234,
+  "answer": "Sorry, need more steps to process this request.",
+  "limitation": "Unchanged Lab 1 file tools reject inputs over 20 KiB; no selective large-file tools or compaction hooks.",
+  "fact_retention_note": "Manifest facts may be retained without independently verifying their source passages."
+}

@@ -1,0 +1,118 @@
+{
+  "id": "b713d328484800762e60b98850886078",
+  "status": "completed",
+  "limits": {
+    "tokens": 400000,
+    "steps": 160,
+    "tools": 240,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1800,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 7200,
+    "request_timeout": 60.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 2024,
+    "steps": 2,
+    "tools": 4,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 0,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Inspect the allowed input, organize by actual contents, preserve bytes and index complete L0/L1/L2.",
+    "mode": "ingest",
+    "constraints": [],
+    "summary": "",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:234eb69d5ec76fb08a22020bcbc931ad0e16243cbb203d65e41de2c2346d47cb"
+      }
+    ],
+    "ranges": {},
+    "evidence": [],
+    "queries": [],
+    "queue": {},
+    "artifacts": [],
+    "errors": [],
+    "report": null,
+    "compactions": 0,
+    "peak_context": 10671,
+    "reason": "All allowed incoming documents have complete L1/L2 records",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "ingest",
+    "corpus_id": "lab4_demo",
+    "incoming_folder": "input",
+    "ingestion_inputs": [
+      {
+        "source": "input/arrival_checkpoint.md",
+        "hash": "582490bfc6ae3c2ef71ed7086a72dbc81621f8080ad77eb9de0070fb4642e987"
+      }
+    ],
+    "ingested": {
+      "input/arrival_checkpoint.md": {
+        "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7",
+        "fragments": 4,
+        "current_path": "data/lab3/storage",
+        "status": "indexed"
+      }
+    },
+    "inspected": [
+      "input/arrival_checkpoint.md"
+    ],
+    "children": [],
+    "stagnant_calls": 0,
+    "corpus_progress_signature": [
+      1,
+      [
+        "input/arrival_checkpoint.md"
+      ],
+      0,
+      0,
+      0,
+      null,
+      null,
+      null
+    ],
+    "progress_signature": null,
+    "moved_inputs": {
+      "input/arrival_checkpoint.md": {
+        "destination": "data/lab3/storage",
+        "document_id": "f2264103-21fc-4545-b24f-0c4c47e5fcd7"
+      }
+    },
+    "partial_result": {
+      "artifact_id": "6cd9fc775ba79b07ea4d4c4454674eff769b6ba77aad55da81fc49579f5bf384",
+      "path": ".harness/artifacts/6cd9fc775ba79b07ea4d4c4454674eff769b6ba77aad55da81fc49579f5bf384.txt",
+      "characters": 341,
+      "kind": "progress"
+    }
+  }
+}

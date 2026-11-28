@@ -1,0 +1,122 @@
+{
+  "id": "fe7c6293bf7b4e46b45fbee3b9784b22",
+  "status": "completed",
+  "limits": {
+    "tokens": 800000,
+    "steps": 300,
+    "tools": 600,
+    "search_calls": 8,
+    "http_requests": 25,
+    "working_context": 32000,
+    "output_tokens": 1800,
+    "tool_chars": 4000,
+    "step_chars": 16000,
+    "calls_per_step": 4,
+    "deadline_seconds": 3600,
+    "request_timeout": 20.0,
+    "retries": 1,
+    "download_bytes": 524288
+  },
+  "usage": {
+    "tokens": 2497,
+    "steps": 2,
+    "tools": 2,
+    "search_calls": 0,
+    "http_requests": 0,
+    "compaction_tokens": 0,
+    "failed_attempts": 0,
+    "cache_hits": 0
+  },
+  "state": {
+    "goal": "Inspect and organize the allowed incoming folder arrivals/lab3_new. Derive document summaries and folders from contents, move files into data/lab3 and index all text into L0/L1/L2 through MCP. Preserve IDs and bytes.",
+    "mode": "ingest",
+    "constraints": [],
+    "summary": "",
+    "plan": [
+      "Discover scope/sources",
+      "Read selectively",
+      "Record verifiable evidence",
+      "Compare limitations",
+      "Save overview and omissions"
+    ],
+    "progress": [
+      {
+        "tool": "inspect_inputs",
+        "operation": "inspect_inputs:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "tool": "ingest_batch",
+        "operation": "ingest_batch:0ed70e4668fb096cddc733c730ff979be774b81ae09e633016e0338c3eba49ba"
+      }
+    ],
+    "ranges": {},
+    "evidence": [],
+    "queries": [],
+    "queue": {},
+    "artifacts": [],
+    "errors": [],
+    "report": null,
+    "compactions": 0,
+    "peak_context": 11441,
+    "reason": "All allowed incoming documents have complete L1/L2 records",
+    "model_metadata": {
+      "id": "qwen3.8-27b",
+      "object": "model",
+      "created": 1677610602,
+      "owned_by": "openai",
+      "max_input_tokens": 262144,
+      "max_output_tokens": 262144
+    },
+    "role": "ingest",
+    "corpus_id": "teaching",
+    "incoming_folder": "arrivals/lab3_new",
+    "ingestion_inputs": [
+      {
+        "source": "arrivals/lab3_new/note_41.md",
+        "hash": "a3b241e9a20bfba3841c532c23d559afe6f5e51df45fbdac6afb413848622aa2"
+      },
+      {
+        "source": "arrivals/lab3_new/note_42.md",
+        "hash": "72b832fad0d4f3b3b6fec91863987793dd90c12b80fe608a7882191d6d277a24"
+      }
+    ],
+    "ingested": {
+      "arrivals/lab3_new/note_41.md": {
+        "document_id": "d8934f5c-0712-4cde-be79-2c891646172e",
+        "status": "unchanged",
+        "current_path": "data/lab3/storage/note_41.md"
+      },
+      "arrivals/lab3_new/note_42.md": {
+        "document_id": "af31f5ec-35c0-423a-8496-2c4d22197c58",
+        "status": "unchanged",
+        "current_path": "data/lab3/retrieval/note_42.md"
+      }
+    },
+    "inspected": [
+      "arrivals/lab3_new/note_41.md",
+      "arrivals/lab3_new/note_42.md"
+    ],
+    "children": [],
+    "stagnant_calls": 0,
+    "corpus_progress_signature": [
+      2,
+      [
+        "arrivals/lab3_new/note_41.md",
+        "arrivals/lab3_new/note_42.md"
+      ],
+      0,
+      0,
+      0,
+      null,
+      null,
+      null
+    ],
+    "progress_signature": null,
+    "partial_result": {
+      "artifact_id": "e915f89ab62c6d5f09a9fde3a0419692f80ffa26ece592d8efdaf1f5d7d6655b",
+      "path": ".harness/artifacts/e915f89ab62c6d5f09a9fde3a0419692f80ffa26ece592d8efdaf1f5d7d6655b.txt",
+      "characters": 341,
+      "kind": "progress"
+    }
+  }
+}

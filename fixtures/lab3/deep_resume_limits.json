@@ -1,0 +1,6 @@
+{
+  "tokens": 500000,
+  "steps": 240,
+  "deadline_seconds": 2400,
+  "request_timeout": 60
+}
